@@ -1,0 +1,1264 @@
+id,id_componente,sistema,subsistema,componente,tipo_falla,modo_falla,causa_falla,aplica_a,origen
+MF0001,C0004,MOTOR_DIESEL,ADMISION,FILTRO_DE_AIRE,NP MECANICA,Restricción de admisión (pérdida de potencia),Saturación por polvo en suspensión,subsistema indicado,original
+MF0002,C0004,MOTOR_DIESEL,ADMISION,FILTRO_DE_AIRE,NP MECANICA,Restricción de admisión (pérdida de potencia),Cambio fuera de pauta,subsistema indicado,original
+MF0003,C0004,MOTOR_DIESEL,ADMISION,FILTRO_DE_AIRE,NP MECANICA,Restricción de admisión (pérdida de potencia),Sello del filtro dañado o mal montado,subsistema indicado,original
+MF0004,C0003,MOTOR_DIESEL,ADMISION,DUCTOS_DE_ADMISION,NP MECANICA,Ingreso de aire sin filtrar,Ducto roto por roce o vibración,subsistema indicado,original
+MF0005,C0003,MOTOR_DIESEL,ADMISION,DUCTOS_DE_ADMISION,NP MECANICA,Ingreso de aire sin filtrar,Abrazadera suelta,subsistema indicado,original
+MF0006,C0013,MOTOR_DIESEL,ESCAPE,SISTEMA_VENTURI,NP MECANICA,Obstrucción del escape / contrapresión alta,Acumulación de hollín,subsistema indicado,original
+MF0007,C0013,MOTOR_DIESEL,ESCAPE,SISTEMA_VENTURI,NP MECANICA,Obstrucción del escape / contrapresión alta,Combustión deficiente,subsistema indicado,original
+MF0008,C0014,MOTOR_DIESEL,ESCAPE,COLECTOR_DE_ESCAPE,NP MECANICA,Fuga de gases de escape,Fisura por fatiga térmica,subsistema indicado,original
+MF0009,C0014,MOTOR_DIESEL,ESCAPE,COLECTOR_DE_ESCAPE,NP MECANICA,Fuga de gases de escape,Empaquetadura quemada,subsistema indicado,original
+MF0010,C0014,MOTOR_DIESEL,ESCAPE,COLECTOR_DE_ESCAPE,NP MECANICA,Fuga de gases de escape,Pernos sueltos o cortados,subsistema indicado,original
+MF0011,C0025,MOTOR_DIESEL,COMBUSTIBLE,FILTRO_COMBUSTIBLE,NP MECANICA,Restricción de combustible (pérdida de potencia),Combustible contaminado con agua o partículas,subsistema indicado,original
+MF0012,C0025,MOTOR_DIESEL,COMBUSTIBLE,FILTRO_COMBUSTIBLE,NP MECANICA,Restricción de combustible (pérdida de potencia),Cambio fuera de pauta,subsistema indicado,original
+MF0013,C0027,MOTOR_DIESEL,COMBUSTIBLE,INYECTORES,NP MECANICA,"Inyección deficiente (humo, falla de cilindro)",Combustible contaminado,subsistema indicado,original
+MF0014,C0027,MOTOR_DIESEL,COMBUSTIBLE,INYECTORES,NP MECANICA,"Inyección deficiente (humo, falla de cilindro)",Desgaste de tobera,subsistema indicado,original
+MF0015,C0027,MOTOR_DIESEL,COMBUSTIBLE,INYECTORES,NP MECANICA,"Inyección deficiente (humo, falla de cilindro)",Horas de uso sobre vida útil,subsistema indicado,original
+MF0016,C0036,MOTOR_DIESEL,COMBUSTIBLE,SIN_COMBUSTIBLE,EQAC,Detención por falta de combustible,Equipo no abastecido a tiempo,subsistema indicado,original
+MF0017,C0036,MOTOR_DIESEL,COMBUSTIBLE,SIN_COMBUSTIBLE,EQAC,Detención por falta de combustible,Falla del sensor de nivel,subsistema indicado,original
+MF0018,C0057,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,RADIADOR,NP MECANICA,Sobretemperatura de motor,Panal obstruido por barro y polvo,subsistema indicado,original
+MF0019,C0057,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,RADIADOR,NP MECANICA,Sobretemperatura de motor,Fuga en panal o tanques,subsistema indicado,original
+MF0020,C0057,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,RADIADOR,NP MECANICA,Sobretemperatura de motor,Lavado de módulo fuera de pauta,subsistema indicado,original
+MF0021,C0057,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,RADIADOR,NP MECANICA,Fuga de refrigerante,Fisura por vibración,subsistema indicado,original
+MF0022,C0057,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,RADIADOR,NP MECANICA,Fuga de refrigerante,Corrosión del panal,subsistema indicado,original
+MF0023,C0052,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,BOMBA_DE_AGUA,NP MECANICA,Fuga de refrigerante / bajo caudal,Desgaste del sello mecánico,subsistema indicado,original
+MF0024,C0052,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,BOMBA_DE_AGUA,NP MECANICA,Fuga de refrigerante / bajo caudal,Rodamiento dañado,subsistema indicado,original
+MF0025,C0060,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,TERMOSTATO,NP MECANICA,Sobretemperatura o motor frío,Termostato pegado cerrado o abierto,subsistema indicado,original
+MF0026,C0064,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,MANGUITO,NP MECANICA,Fuga de refrigerante,Manguito agrietado por temperatura,subsistema indicado,original
+MF0027,C0064,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,MANGUITO,NP MECANICA,Fuga de refrigerante,Abrazadera suelta,subsistema indicado,original
+MF0028,C0056,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,MOTOR_DE_VENTILADOR,NP MECANICA,Ventilador no gira o gira lento,Desgaste interno del motor hidráulico,subsistema indicado,original
+MF0029,C0056,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,MOTOR_DE_VENTILADOR,NP MECANICA,Ventilador no gira o gira lento,Fuga en flexibles de alimentación,subsistema indicado,original
+MF0030,C0065,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,CORREA_VENTILADOR,NP MECANICA,Corte o deslizamiento de correa,Desgaste,subsistema indicado,original
+MF0031,C0065,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,CORREA_VENTILADOR,NP MECANICA,Corte o deslizamiento de correa,Tensión incorrecta,subsistema indicado,original
+MF0032,C0065,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,CORREA_VENTILADOR,NP MECANICA,Corte o deslizamiento de correa,Polea desalineada,subsistema indicado,original
+MF0033,C0073,MOTOR_DIESEL,LUBRICACION_MOTOR,ACEITE_MOTOR,NP MECANICA,Baja presión de aceite,Nivel bajo por fuga o consumo,subsistema indicado,original
+MF0034,C0073,MOTOR_DIESEL,LUBRICACION_MOTOR,ACEITE_MOTOR,NP MECANICA,Baja presión de aceite,Aceite diluido con combustible o refrigerante,subsistema indicado,original
+MF0035,C0075,MOTOR_DIESEL,LUBRICACION_MOTOR,CARTER,NP MECANICA,Fuga de aceite,Golpe en el cárter contra el piso,subsistema indicado,original
+MF0036,C0075,MOTOR_DIESEL,LUBRICACION_MOTOR,CARTER,NP MECANICA,Fuga de aceite,Empaquetadura dañada,subsistema indicado,original
+MF0037,C0079,MOTOR_DIESEL,LUBRICACION_MOTOR,SELLOS,NP MECANICA,Fuga de aceite,Sello retén desgastado,subsistema indicado,original
+MF0038,C0079,MOTOR_DIESEL,LUBRICACION_MOTOR,SELLOS,NP MECANICA,Fuga de aceite,Presión de cárter alta (blow-by),subsistema indicado,original
+MF0039,C0098,MOTOR_DIESEL,TURBO_COMPRESOR,EJE,NP MECANICA,Juego excesivo del eje / roce de álabes,Lubricación deficiente,subsistema indicado,original
+MF0040,C0098,MOTOR_DIESEL,TURBO_COMPRESOR,EJE,NP MECANICA,Juego excesivo del eje / roce de álabes,Aceite contaminado,subsistema indicado,original
+MF0041,C0098,MOTOR_DIESEL,TURBO_COMPRESOR,EJE,NP MECANICA,Juego excesivo del eje / roce de álabes,Apagado en caliente,subsistema indicado,original
+MF0042,C0095,MOTOR_DIESEL,TURBO_COMPRESOR,ALABES,NP MECANICA,Álabes dañados,Ingreso de objeto extraño,subsistema indicado,original
+MF0043,C0095,MOTOR_DIESEL,TURBO_COMPRESOR,ALABES,NP MECANICA,Álabes dañados,Aire sin filtrar,subsistema indicado,original
+MF0044,C0100,MOTOR_DIESEL,TURBO_COMPRESOR,MANGUITO,NP MECANICA,Pérdida de presión de sobrealimentación,Manguito roto o suelto,subsistema indicado,original
+MF0045,C0100,MOTOR_DIESEL,TURBO_COMPRESOR,MANGUITO,NP MECANICA,Pérdida de presión de sobrealimentación,Abrazadera dañada,subsistema indicado,original
+MF0046,C0046,MOTOR_DIESEL,ELECTRICO_MOTOR,MOTOR_DE_PARTIDA,NP ELECTRICA,Motor no da partida,Desgaste de escobillas o solenoide,subsistema indicado,original
+MF0047,C0046,MOTOR_DIESEL,ELECTRICO_MOTOR,MOTOR_DE_PARTIDA,NP ELECTRICA,Motor no da partida,Conexión floja,subsistema indicado,original
+MF0048,C0046,MOTOR_DIESEL,ELECTRICO_MOTOR,MOTOR_DE_PARTIDA,NP ELECTRICA,Motor no da partida,Ingreso de agua y barro,subsistema indicado,original
+MF0049,C0038,MOTOR_DIESEL,ELECTRICO_MOTOR,ALTERNADOR,NP ELECTRICA,No carga baterías,Regulador dañado,subsistema indicado,original
+MF0050,C0038,MOTOR_DIESEL,ELECTRICO_MOTOR,ALTERNADOR,NP ELECTRICA,No carga baterías,Rodamientos gastados,subsistema indicado,original
+MF0051,C0038,MOTOR_DIESEL,ELECTRICO_MOTOR,ALTERNADOR,NP ELECTRICA,No carga baterías,Correa suelta o cortada,subsistema indicado,original
+MF0052,C0040,MOTOR_DIESEL,ELECTRICO_MOTOR,BATERIA,NP ELECTRICA,Baja carga / sin partida,Fin de vida útil,subsistema indicado,original
+MF0053,C0040,MOTOR_DIESEL,ELECTRICO_MOTOR,BATERIA,NP ELECTRICA,Baja carga / sin partida,Falla de carga del alternador,subsistema indicado,original
+MF0054,C0040,MOTOR_DIESEL,ELECTRICO_MOTOR,BATERIA,NP ELECTRICA,Baja carga / sin partida,Bornes sulfatados,subsistema indicado,original
+MF0055,C0039,MOTOR_DIESEL,ELECTRICO_MOTOR,ARNES,NP ELECTRICA,Circuito abierto o cortocircuito,Roce contra estructura,subsistema indicado,original
+MF0056,C0039,MOTOR_DIESEL,ELECTRICO_MOTOR,ARNES,NP ELECTRICA,Circuito abierto o cortocircuito,Vibración,subsistema indicado,original
+MF0057,C0039,MOTOR_DIESEL,ELECTRICO_MOTOR,ARNES,NP ELECTRICA,Circuito abierto o cortocircuito,Ingreso de agua,subsistema indicado,original
+MF0058,C0047,MOTOR_DIESEL,ELECTRICO_MOTOR,SENSORES,NP ELECTRICA,Señal errónea / código activo,Conector suelto o sulfatado,subsistema indicado,original
+MF0059,C0047,MOTOR_DIESEL,ELECTRICO_MOTOR,SENSORES,NP ELECTRICA,Señal errónea / código activo,Sensor dañado por temperatura o vibración,subsistema indicado,original
+MF0060,C0044,MOTOR_DIESEL,ELECTRICO_MOTOR,ECM,NP ELECTRICA,Falla del módulo de control,Humedad,subsistema indicado,original
+MF0061,C0044,MOTOR_DIESEL,ELECTRICO_MOTOR,ECM,NP ELECTRICA,Falla del módulo de control,Sobrevoltaje,subsistema indicado,original
+MF0062,C0044,MOTOR_DIESEL,ELECTRICO_MOTOR,ECM,NP ELECTRICA,Falla del módulo de control,Conector dañado,subsistema indicado,original
+MF0063,C0107,MOTOR_DIESEL,CULATA,EMPAQUETADURA,NP MECANICA,Pérdida de compresión / mezcla aceite-refrigerante,Sobrecalentamiento del motor,subsistema indicado,original
+MF0064,C0107,MOTOR_DIESEL,CULATA,EMPAQUETADURA,NP MECANICA,Pérdida de compresión / mezcla aceite-refrigerante,Torque incorrecto de culata,subsistema indicado,original
+MF0065,C0123,TREN_DE_POTENCIA,TRANSMISION,VALVULA_MODULADORA,NP MECANICA,Cambios erráticos o no engrana marcha,Aceite contaminado,subsistema indicado,original
+MF0066,C0123,TREN_DE_POTENCIA,TRANSMISION,VALVULA_MODULADORA,NP MECANICA,Cambios erráticos o no engrana marcha,Solenoide dañado,subsistema indicado,original
+MF0067,C0123,TREN_DE_POTENCIA,TRANSMISION,VALVULA_MODULADORA,NP MECANICA,Cambios erráticos o no engrana marcha,Desgaste interno,subsistema indicado,original
+MF0068,C0110,TREN_DE_POTENCIA,TRANSMISION,BOMBA_TRANSMISION,NP MECANICA,Baja presión de transmisión,Desgaste interno de la bomba,subsistema indicado,original
+MF0069,C0110,TREN_DE_POTENCIA,TRANSMISION,BOMBA_TRANSMISION,NP MECANICA,Baja presión de transmisión,Filtro obstruido,subsistema indicado,original
+MF0070,C0110,TREN_DE_POTENCIA,TRANSMISION,BOMBA_TRANSMISION,NP MECANICA,Baja presión de transmisión,Nivel bajo de aceite,subsistema indicado,original
+MF0071,C0112,TREN_DE_POTENCIA,TRANSMISION,FILTROS,NP MECANICA,Restricción de flujo / contaminación,Partículas de desgaste interno,subsistema indicado,original
+MF0072,C0112,TREN_DE_POTENCIA,TRANSMISION,FILTROS,NP MECANICA,Restricción de flujo / contaminación,Cambio fuera de pauta,subsistema indicado,original
+MF0073,C0120,TREN_DE_POTENCIA,TRANSMISION,SENSOR_DE_VELOCIDAD,NP ELECTRICA,Señal errónea / bloqueo de marcha,Sensor sucio o dañado,subsistema indicado,original
+MF0074,C0120,TREN_DE_POTENCIA,TRANSMISION,SENSOR_DE_VELOCIDAD,NP ELECTRICA,Señal errónea / bloqueo de marcha,Conector suelto,subsistema indicado,original
+MF0075,C0132,TREN_DE_POTENCIA,TRANSMISION,ENFRIADOR_TRANSMISION,NP MECANICA,Sobretemperatura de transmisión,Enfriador obstruido,subsistema indicado,original
+MF0076,C0132,TREN_DE_POTENCIA,TRANSMISION,ENFRIADOR_TRANSMISION,NP MECANICA,Sobretemperatura de transmisión,Fuga interna,subsistema indicado,original
+MF0077,C0137,TREN_DE_POTENCIA,CONVERTIDOR,SELLOS,NP MECANICA,Fuga de aceite,Desgaste del sello,subsistema indicado,original
+MF0078,C0137,TREN_DE_POTENCIA,CONVERTIDOR,SELLOS,NP MECANICA,Fuga de aceite,Sobretemperatura,subsistema indicado,original
+MF0079,C0142,TREN_DE_POTENCIA,CONVERTIDOR,SENSOR_DE_TEMPERATURA,NP ELECTRICA,Alarma de sobretemperatura,Operación prolongada en calado (stall),subsistema indicado,original
+MF0080,C0142,TREN_DE_POTENCIA,CONVERTIDOR,SENSOR_DE_TEMPERATURA,NP ELECTRICA,Alarma de sobretemperatura,Sensor dañado,subsistema indicado,original
+MF0081,C0134,TREN_DE_POTENCIA,CONVERTIDOR,FLEX_PLATE,NP MECANICA,Rotura del flex plate,Pernos de unión sueltos,subsistema indicado,original
+MF0082,C0134,TREN_DE_POTENCIA,CONVERTIDOR,FLEX_PLATE,NP MECANICA,Rotura del flex plate,Fatiga por vibración torsional,subsistema indicado,original
+MF0083,C0143,TREN_DE_POTENCIA,CONVERTIDOR,LOCK_UP,NP MECANICA,Embrague de lock-up no acopla,Desgaste de discos,subsistema indicado,original
+MF0084,C0143,TREN_DE_POTENCIA,CONVERTIDOR,LOCK_UP,NP MECANICA,Embrague de lock-up no acopla,Baja presión de aceite,subsistema indicado,original
+MF0085,C0154,TREN_DE_POTENCIA,DIFERENCIALES,SELLOS,NP MECANICA,Fuga de aceite de diferencial,Desgaste del retén,subsistema indicado,original
+MF0086,C0154,TREN_DE_POTENCIA,DIFERENCIALES,SELLOS,NP MECANICA,Fuga de aceite de diferencial,Ingreso de barro y roca al sello,subsistema indicado,original
+MF0087,C0144,TREN_DE_POTENCIA,DIFERENCIALES,ACEITE_DIFERENCIAL,NP MECANICA,Aceite contaminado / nivel bajo,Fuga por sellos,subsistema indicado,original
+MF0088,C0144,TREN_DE_POTENCIA,DIFERENCIALES,ACEITE_DIFERENCIAL,NP MECANICA,Aceite contaminado / nivel bajo,Ingreso de agua,subsistema indicado,original
+MF0089,C0144,TREN_DE_POTENCIA,DIFERENCIALES,ACEITE_DIFERENCIAL,NP MECANICA,Aceite contaminado / nivel bajo,Desgaste interno (partículas),subsistema indicado,original
+MF0090,C0157,TREN_DE_POTENCIA,DIFERENCIALES,BUJE_EJE_OSCILANTE,NP MECANICA,Holgura en eje oscilante,Falta de engrase,subsistema indicado,original
+MF0091,C0157,TREN_DE_POTENCIA,DIFERENCIALES,BUJE_EJE_OSCILANTE,NP MECANICA,Holgura en eje oscilante,Impactos en terreno irregular,subsistema indicado,original
+MF0092,C0145,TREN_DE_POTENCIA,DIFERENCIALES,BOMBA_ENFRIAMIENTO_EJES,NP MECANICA,Sobretemperatura de ejes,Bomba con desgaste interno,subsistema indicado,original
+MF0093,C0145,TREN_DE_POTENCIA,DIFERENCIALES,BOMBA_ENFRIAMIENTO_EJES,NP MECANICA,Sobretemperatura de ejes,Filtro obstruido,subsistema indicado,original
+MF0094,C0162,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CRUZETA,NP MECANICA,Desgaste o rotura de cruceta,Falta de engrase,subsistema indicado,original
+MF0095,C0162,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CRUZETA,NP MECANICA,Desgaste o rotura de cruceta,Sobrecarga por impacto,subsistema indicado,original
+MF0096,C0166,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERNOS_CARDAN,NP MECANICA,Pernos sueltos o cortados,Torque incorrecto,subsistema indicado,original
+MF0097,C0166,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERNOS_CARDAN,NP MECANICA,Pernos sueltos o cortados,Vibración,subsistema indicado,original
+MF0098,C0163,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PILOW_BLOCK,NP MECANICA,Rodamiento de apoyo dañado,Falta de lubricación,subsistema indicado,original
+MF0099,C0163,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PILOW_BLOCK,NP MECANICA,Rodamiento de apoyo dañado,Contaminación con barro,subsistema indicado,original
+MF0100,C0175,TREN_DE_POTENCIA,MANDOS_FINALES,SELLOS,NP MECANICA,Fuga de aceite de mando final,Desgaste del sello duo-cone,subsistema indicado,original
+MF0101,C0175,TREN_DE_POTENCIA,MANDOS_FINALES,SELLOS,NP MECANICA,Fuga de aceite de mando final,Daño por roca o cable enredado,subsistema indicado,original
+MF0102,C0174,TREN_DE_POTENCIA,MANDOS_FINALES,PLANETARIO,NP MECANICA,Desgaste o rotura de engranajes,Lubricación deficiente,subsistema indicado,original
+MF0103,C0174,TREN_DE_POTENCIA,MANDOS_FINALES,PLANETARIO,NP MECANICA,Desgaste o rotura de engranajes,Sobrecarga,subsistema indicado,original
+MF0104,C0174,TREN_DE_POTENCIA,MANDOS_FINALES,PLANETARIO,NP MECANICA,Desgaste o rotura de engranajes,Aceite contaminado,subsistema indicado,original
+MF0105,C0180,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,subsistema indicado,original
+MF0106,C0180,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA,NP MECANICA,Pérdida de caudal o presión,Cavitación por nivel bajo o succión restringida,subsistema indicado,original
+MF0107,C0180,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA,NP MECANICA,Pérdida de caudal o presión,Aceite contaminado,subsistema indicado,original
+MF0108,C0190,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS,NP MECANICA,Válvula pegada / movimiento lento del implemento,Aceite contaminado,subsistema indicado,original
+MF0109,C0190,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS,NP MECANICA,Válvula pegada / movimiento lento del implemento,Desgaste de carrete,subsistema indicado,original
+MF0110,C0185,HIDRAULICO,SUMINISTRO_HIDRAULICO,FILTROS,NP MECANICA,Restricción / bypass de filtro,Contaminación del aceite,subsistema indicado,original
+MF0111,C0185,HIDRAULICO,SUMINISTRO_HIDRAULICO,FILTROS,NP MECANICA,Restricción / bypass de filtro,Cambio fuera de pauta,subsistema indicado,original
+MF0112,C0183,HIDRAULICO,SUMINISTRO_HIDRAULICO,ENFRIADORES,NP MECANICA,Sobretemperatura de aceite hidráulico,Enfriador obstruido por barro,subsistema indicado,original
+MF0113,C0183,HIDRAULICO,SUMINISTRO_HIDRAULICO,ENFRIADORES,NP MECANICA,Sobretemperatura de aceite hidráulico,Ventilador sin giro,subsistema indicado,original
+MF0114,C0182,HIDRAULICO,SUMINISTRO_HIDRAULICO,CONECTORES,NP MECANICA,Fuga en conexión hidráulica,O-ring dañado,subsistema indicado,original
+MF0115,C0182,HIDRAULICO,SUMINISTRO_HIDRAULICO,CONECTORES,NP MECANICA,Fuga en conexión hidráulica,Conector suelto por vibración,subsistema indicado,original
+MF0116,C0204,HIDRAULICO,CILINDRO_LEVANTE,SELLOS,NP MECANICA,Fuga interna o externa del cilindro,Desgaste de sellos,subsistema indicado,original
+MF0117,C0204,HIDRAULICO,CILINDRO_LEVANTE,SELLOS,NP MECANICA,Fuga interna o externa del cilindro,Vástago rayado o golpeado,subsistema indicado,original
+MF0118,C0204,HIDRAULICO,CILINDRO_LEVANTE,SELLOS,NP MECANICA,Fuga interna o externa del cilindro,Aceite contaminado,subsistema indicado,original
+MF0119,C0202,HIDRAULICO,CILINDRO_LEVANTE,PASADORES,NP MECANICA,Desgaste u holgura en pasador,Falta de engrase,subsistema indicado,original
+MF0120,C0202,HIDRAULICO,CILINDRO_LEVANTE,PASADORES,NP MECANICA,Desgaste u holgura en pasador,Cargas de impacto en el carguío,subsistema indicado,original
+MF0121,C0194,HIDRAULICO,CILINDRO_LEVANTE,BUJES,NP MECANICA,Desgaste de bujes,Falta de engrase,subsistema indicado,original
+MF0122,C0194,HIDRAULICO,CILINDRO_LEVANTE,BUJES,NP MECANICA,Desgaste de bujes,Contaminación con material,subsistema indicado,original
+MF0123,C0233,HIDRAULICO,CILINDRO_VOLTEO,SELLOS,NP MECANICA,Fuga interna o externa del cilindro,Desgaste de sellos,subsistema indicado,original
+MF0124,C0233,HIDRAULICO,CILINDRO_VOLTEO,SELLOS,NP MECANICA,Fuga interna o externa del cilindro,Vástago golpeado,subsistema indicado,original
+MF0125,C0231,HIDRAULICO,CILINDRO_VOLTEO,PASADORES,NP MECANICA,Desgaste u holgura en pasador,Falta de engrase,subsistema indicado,original
+MF0126,C0231,HIDRAULICO,CILINDRO_VOLTEO,PASADORES,NP MECANICA,Desgaste u holgura en pasador,Impactos,subsistema indicado,original
+MF0127,C0219,HIDRAULICO,CILINDRO_DIRECCION,SELLOS,NP MECANICA,Fuga del cilindro de dirección,Desgaste de sellos,subsistema indicado,original
+MF0128,C0219,HIDRAULICO,CILINDRO_DIRECCION,SELLOS,NP MECANICA,Fuga del cilindro de dirección,Vástago dañado,subsistema indicado,original
+MF0129,C0217,HIDRAULICO,CILINDRO_DIRECCION,PASADORES,NP MECANICA,Holgura en pasador de dirección,Falta de engrase,subsistema indicado,original
+MF0130,C0217,HIDRAULICO,CILINDRO_DIRECCION,PASADORES,NP MECANICA,Holgura en pasador de dirección,Pasador o seguro suelto,subsistema indicado,original
+MF0131,C0238,DIRECCION,DIRECCION_ASISTIDA,BOMBA_DE_DIRECCION,NP MECANICA,Dirección pesada o lenta,Desgaste de la bomba,subsistema indicado,original
+MF0132,C0238,DIRECCION,DIRECCION_ASISTIDA,BOMBA_DE_DIRECCION,NP MECANICA,Dirección pesada o lenta,Nivel bajo de aceite,subsistema indicado,original
+MF0133,C0245,DIRECCION,DIRECCION_ASISTIDA,VALVULA_DE_PRIORIDAD,NP MECANICA,Respuesta errática de la dirección,Válvula pegada por contaminación,subsistema indicado,original
+MF0134,C0243,DIRECCION,DIRECCION_ASISTIDA,SEGURO_DE_JOYSTICK,NP ELECTRICA,Joystick sin respuesta,Seguro o conector dañado,subsistema indicado,original
+MF0135,C0260,FRENOS,SUMINISTRO_FRENOS,ACUMULADORES,NP MECANICA,Baja presión de frenos,Pérdida de precarga de nitrógeno,subsistema indicado,original
+MF0136,C0260,FRENOS,SUMINISTRO_FRENOS,ACUMULADORES,NP MECANICA,Baja presión de frenos,Membrana o vejiga rota,subsistema indicado,original
+MF0137,C0261,FRENOS,SUMINISTRO_FRENOS,BOMBA,NP MECANICA,Baja presión de frenos,Desgaste interno de la bomba,subsistema indicado,original
+MF0138,C0261,FRENOS,SUMINISTRO_FRENOS,BOMBA,NP MECANICA,Baja presión de frenos,Nivel bajo de aceite,subsistema indicado,original
+MF0139,C0267,FRENOS,SUMINISTRO_FRENOS,ENFRIADORES,NP MECANICA,Sobretemperatura de frenos,Enfriador obstruido,subsistema indicado,original
+MF0140,C0267,FRENOS,SUMINISTRO_FRENOS,ENFRIADORES,NP MECANICA,Sobretemperatura de frenos,Operación con freno arrastrado,subsistema indicado,original
+MF0141,C0273,FRENOS,FRENOS_DE_EMERGENCIA,VALVULA_PARQUEO,NP MECANICA,Freno de parqueo no libera o no aplica,Válvula pegada,subsistema indicado,original
+MF0142,C0273,FRENOS,FRENOS_DE_EMERGENCIA,VALVULA_PARQUEO,NP MECANICA,Freno de parqueo no libera o no aplica,Solenoide dañado,subsistema indicado,original
+MF0143,C0272,FRENOS,FRENOS_DE_EMERGENCIA,PULSADOR_FRENO_PARQUEO,NP ELECTRICA,Pulsador sin respuesta,Contacto dañado,subsistema indicado,original
+MF0144,C0272,FRENOS,FRENOS_DE_EMERGENCIA,PULSADOR_FRENO_PARQUEO,NP ELECTRICA,Pulsador sin respuesta,Ingreso de polvo,subsistema indicado,original
+MF0145,C0276,FRENOS,FRENO_DE_SERVICIO,VALVULA_DE_FRENO,NP MECANICA,Frenado deficiente o desigual,Desgaste interno de la válvula,subsistema indicado,original
+MF0146,C0276,FRENOS,FRENO_DE_SERVICIO,VALVULA_DE_FRENO,NP MECANICA,Frenado deficiente o desigual,Aceite contaminado,subsistema indicado,original
+MF0147,C0258,FRENOS,ELECTRICO_FRENOS,SENSORES,NP ELECTRICA,Alarma de baja presión de frenos,Sensor dañado,subsistema indicado,original
+MF0148,C0258,FRENOS,ELECTRICO_FRENOS,SENSORES,NP ELECTRICA,Alarma de baja presión de frenos,Conector suelto,subsistema indicado,original
+MF0149,C0279,SUSPENSION,RIDE_CONTROL,ACUMUMULADOR,NP MECANICA,Ride control sin amortiguación,Pérdida de precarga de nitrógeno,subsistema indicado,original
+MF0150,C0279,SUSPENSION,RIDE_CONTROL,ACUMUMULADOR,NP MECANICA,Ride control sin amortiguación,Fuga interna,subsistema indicado,original
+MF0151,C0282,SUSPENSION,RIDE_CONTROL,ELECTROVALVULAS,NP ELECTRICA,Ride control no se activa,Bobina quemada,subsistema indicado,original
+MF0152,C0282,SUSPENSION,RIDE_CONTROL,ELECTROVALVULAS,NP ELECTRICA,Ride control no se activa,Conector suelto,subsistema indicado,original
+MF0153,C0336,CHASIS_ESTRUCTURA,BALDE,CUCHILLA,NP MECANICA,Desgaste o desprendimiento de cuchilla,Abrasión del mineral,subsistema indicado,original
+MF0154,C0336,CHASIS_ESTRUCTURA,BALDE,CUCHILLA,NP MECANICA,Desgaste o desprendimiento de cuchilla,Impacto contra roca o frente,subsistema indicado,original
+MF0155,C0336,CHASIS_ESTRUCTURA,BALDE,CUCHILLA,NP MECANICA,Desgaste o desprendimiento de cuchilla,Pernos de cuchilla sueltos,subsistema indicado,original
+MF0156,C0342,CHASIS_ESTRUCTURA,BALDE,REPARACION_LABIO,NP MECANICA,Desgaste o fisura del labio del balde,Abrasión,subsistema indicado,original
+MF0157,C0342,CHASIS_ESTRUCTURA,BALDE,REPARACION_LABIO,NP MECANICA,Desgaste o fisura del labio del balde,Cuchilla gastada no reemplazada a tiempo,subsistema indicado,original
+MF0158,C0343,CHASIS_ESTRUCTURA,BALDE,REPARACION_ESTRUCTURA_BALDE,NP MECANICA,Fisura estructural del balde,Fatiga por impactos,subsistema indicado,original
+MF0159,C0343,CHASIS_ESTRUCTURA,BALDE,REPARACION_ESTRUCTURA_BALDE,NP MECANICA,Fisura estructural del balde,Carga de bolones sobre la capacidad,subsistema indicado,original
+MF0160,C0337,CHASIS_ESTRUCTURA,BALDE,PASADORES,NP MECANICA,Desgaste u holgura de pasadores del balde,Falta de engrase,subsistema indicado,original
+MF0161,C0337,CHASIS_ESTRUCTURA,BALDE,PASADORES,NP MECANICA,Desgaste u holgura de pasadores del balde,Impacto,subsistema indicado,original
+MF0162,C0327,CHASIS_ESTRUCTURA,PANTOGRAFO,DOG_BONE,NP MECANICA,Desgaste o fisura del dog bone,Falta de engrase en bujes,subsistema indicado,original
+MF0163,C0327,CHASIS_ESTRUCTURA,PANTOGRAFO,DOG_BONE,NP MECANICA,Desgaste o fisura del dog bone,Sobrecarga del varillaje,subsistema indicado,original
+MF0164,C0328,CHASIS_ESTRUCTURA,PANTOGRAFO,LEVER,NP MECANICA,Fisura del lever (balancín),Fatiga,subsistema indicado,original
+MF0165,C0328,CHASIS_ESTRUCTURA,PANTOGRAFO,LEVER,NP MECANICA,Fisura del lever (balancín),Impacto en carguío,subsistema indicado,original
+MF0166,C0322,CHASIS_ESTRUCTURA,PANTOGRAFO,BUJES,NP MECANICA,Desgaste de bujes del pantógrafo,Falta de engrase,subsistema indicado,original
+MF0167,C0322,CHASIS_ESTRUCTURA,PANTOGRAFO,BUJES,NP MECANICA,Desgaste de bujes del pantógrafo,Contaminación con material,subsistema indicado,original
+MF0168,C0367,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,PASADOR_SUPERIOR,NP MECANICA,Holgura en articulación central,Falta de engrase,subsistema indicado,original
+MF0169,C0367,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,PASADOR_SUPERIOR,NP MECANICA,Holgura en articulación central,Desgaste de rodamientos,subsistema indicado,original
+MF0170,C0367,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,PASADOR_SUPERIOR,NP MECANICA,Holgura en articulación central,Lainas sueltas,subsistema indicado,original
+MF0171,C0369,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,RODAMIENTO,NP MECANICA,Rodamiento de articulación dañado,Falta de lubricación,subsistema indicado,original
+MF0172,C0369,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,RODAMIENTO,NP MECANICA,Rodamiento de articulación dañado,Ingreso de contaminantes por sello dañado,subsistema indicado,original
+MF0173,C0399,CHASIS_ESTRUCTURA,BASTIDORES,BASTIDOR_DELANTERO,NP MECANICA,Fisura en bastidor,Fatiga por impactos,subsistema indicado,original
+MF0174,C0399,CHASIS_ESTRUCTURA,BASTIDORES,BASTIDOR_DELANTERO,NP MECANICA,Fisura en bastidor,Soldadura deficiente,subsistema indicado,original
+MF0175,C0310,CHASIS_ESTRUCTURA,CABINA,VIDRIOS,NP MECANICA,Vidrio roto o trizado,Impacto de roca del techo o del carguío,subsistema indicado,original
+MF0176,C0298,CHASIS_ESTRUCTURA,CABINA,JOYSTICK,NP ELECTRICA,Joystick sin respuesta o errático,Desgaste del mecanismo,subsistema indicado,original
+MF0177,C0298,CHASIS_ESTRUCTURA,CABINA,JOYSTICK,NP ELECTRICA,Joystick sin respuesta o errático,Conector dañado,subsistema indicado,original
+MF0178,C0300,CHASIS_ESTRUCTURA,CABINA,MONITORES,NP ELECTRICA,Monitor sin imagen o sin señal,Vibración,subsistema indicado,original
+MF0179,C0300,CHASIS_ESTRUCTURA,CABINA,MONITORES,NP ELECTRICA,Monitor sin imagen o sin señal,Conexión dañada,subsistema indicado,original
+MF0180,C0292,CHASIS_ESTRUCTURA,CABINA,ASIENTO,NP MECANICA,Asiento dañado / suspensión del asiento,Desgaste,subsistema indicado,original
+MF0181,C0292,CHASIS_ESTRUCTURA,CABINA,ASIENTO,NP MECANICA,Asiento dañado / suspensión del asiento,Uso intensivo,subsistema indicado,original
+MF0182,C0297,CHASIS_ESTRUCTURA,CABINA,GUIONE_O_RCA,NP ELECTRICA,Sin control remoto o tele-comando,Falla de comunicación,subsistema indicado,original
+MF0183,C0297,CHASIS_ESTRUCTURA,CABINA,GUIONE_O_RCA,NP ELECTRICA,Sin control remoto o tele-comando,Antena o cable dañado,subsistema indicado,original
+MF0184,C0378,CHASIS_ESTRUCTURA,ILUMINACION,FOCOS,NP ELECTRICA,Foco no enciende,Impacto contra la caja del túnel,subsistema indicado,original
+MF0185,C0378,CHASIS_ESTRUCTURA,ILUMINACION,FOCOS,NP ELECTRICA,Foco no enciende,Vibración,subsistema indicado,original
+MF0186,C0378,CHASIS_ESTRUCTURA,ILUMINACION,FOCOS,NP ELECTRICA,Foco no enciende,Falla de alimentación,subsistema indicado,original
+MF0187,C0380,CHASIS_ESTRUCTURA,ILUMINACION,LINEAS_ELECTRICAS,NP ELECTRICA,Circuito de luces abierto,Cable cortado por roce o impacto,subsistema indicado,original
+MF0188,C0389,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ARNES,NP ELECTRICA,Circuito abierto o cortocircuito,Roce contra estructura,subsistema indicado,original
+MF0189,C0389,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ARNES,NP ELECTRICA,Circuito abierto o cortocircuito,Ingreso de agua,subsistema indicado,original
+MF0190,C0389,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ARNES,NP ELECTRICA,Circuito abierto o cortocircuito,Daño por impacto,subsistema indicado,original
+MF0191,C0395,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ALARMA_RETROCESO,NP ELECTRICA,Alarma de retroceso no suena,Alarma dañada,subsistema indicado,original
+MF0192,C0395,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ALARMA_RETROCESO,NP ELECTRICA,Alarma de retroceso no suena,Conector suelto,subsistema indicado,original
+MF0193,C0397,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,MODULO_PESAJE,NP ELECTRICA,Pesaje sin lectura o erróneo,Sensor de presión dañado,subsistema indicado,original
+MF0194,C0397,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,MODULO_PESAJE,NP ELECTRICA,Pesaje sin lectura o erróneo,Falta de calibración,subsistema indicado,original
+MF0195,C0398,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,PARADA_EMERGENCIA,NP ELECTRICA,Equipo detenido por parada de emergencia activada,Pulsador dañado o pegado,subsistema indicado,original
+MF0196,C0398,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,PARADA_EMERGENCIA,NP ELECTRICA,Equipo detenido por parada de emergencia activada,Cable cortado,subsistema indicado,original
+MF0197,C0404,CHASIS_ESTRUCTURA,CAMARAS,LINEAS_ELECTRICAS,NP ELECTRICA,Cámara sin señal,Cable cortado por impacto,subsistema indicado,original
+MF0198,C0404,CHASIS_ESTRUCTURA,CAMARAS,LINEAS_ELECTRICAS,NP ELECTRICA,Cámara sin señal,Conector sulfatado,subsistema indicado,original
+MF0199,C0355,CHASIS_ESTRUCTURA,PROTECCIONES,PERNOS,NP MECANICA,Protección suelta o perdida,Vibración,subsistema indicado,original
+MF0200,C0355,CHASIS_ESTRUCTURA,PROTECCIONES,PERNOS,NP MECANICA,Protección suelta o perdida,Impacto contra la caja del túnel,subsistema indicado,original
+MF0201,C0410,LUBRICACION,ENGRASE,BOMBA,NP MECANICA,Sistema de engrase no entrega grasa,Estanque vacío,subsistema indicado,original
+MF0202,C0410,LUBRICACION,ENGRASE,BOMBA,NP MECANICA,Sistema de engrase no entrega grasa,Bomba con desgaste,subsistema indicado,original
+MF0203,C0410,LUBRICACION,ENGRASE,BOMBA,NP MECANICA,Sistema de engrase no entrega grasa,Aire en el sistema,subsistema indicado,original
+MF0204,C0414,LUBRICACION,ENGRASE,LINEAS_DE_GRASA,NP MECANICA,Punto sin grasa,Línea cortada por roce o impacto,subsistema indicado,original
+MF0205,C0414,LUBRICACION,ENGRASE,LINEAS_DE_GRASA,NP MECANICA,Punto sin grasa,Línea tapada,subsistema indicado,original
+MF0206,C0413,LUBRICACION,ENGRASE,INYECTOR,NP MECANICA,Inyector no dosifica,Inyector tapado,subsistema indicado,original
+MF0207,C0413,LUBRICACION,ENGRASE,INYECTOR,NP MECANICA,Inyector no dosifica,Grasa contaminada,subsistema indicado,original
+MF0208,C0422,LUBRICACION,ELECTRICO_LUBRICACION,SOLENOIDE,NP ELECTRICA,Engrase automático no se activa,Bobina quemada,subsistema indicado,original
+MF0209,C0422,LUBRICACION,ELECTRICO_LUBRICACION,SOLENOIDE,NP ELECTRICA,Engrase automático no se activa,Conector suelto,subsistema indicado,original
+MF0210,C0431,AIRE_ACONDICIONADO,ENFRIAMIENTO,GAS_REFRIGERANTE,NP MECANICA,A/C no enfría,Fuga de gas,subsistema indicado,original
+MF0211,C0431,AIRE_ACONDICIONADO,ENFRIAMIENTO,GAS_REFRIGERANTE,NP MECANICA,A/C no enfría,Carga insuficiente,subsistema indicado,original
+MF0212,C0426,AIRE_ACONDICIONADO,ENFRIAMIENTO,COMPRESOR,NP MECANICA,Compresor no funciona,Embrague dañado,subsistema indicado,original
+MF0213,C0426,AIRE_ACONDICIONADO,ENFRIAMIENTO,COMPRESOR,NP MECANICA,Compresor no funciona,Falta de aceite o gas,subsistema indicado,original
+MF0214,C0427,AIRE_ACONDICIONADO,ENFRIAMIENTO,CONDENSADOR,NP MECANICA,Bajo rendimiento de enfriamiento,Condensador obstruido por polvo y barro,subsistema indicado,original
+MF0215,C0435,AIRE_ACONDICIONADO,ENFRIAMIENTO,FILTROS_A/C,NP MECANICA,Bajo flujo de aire en cabina,Filtro saturado,subsistema indicado,original
+MF0216,C0435,AIRE_ACONDICIONADO,ENFRIAMIENTO,FILTROS_A/C,NP MECANICA,Bajo flujo de aire en cabina,Cambio fuera de pauta,subsistema indicado,original
+MF0217,C0443,AIRE_ACONDICIONADO,ELECTRICO_AC,PRESOSTATO,NP ELECTRICA,A/C se desconecta,Presión fuera de rango,subsistema indicado,original
+MF0218,C0443,AIRE_ACONDICIONADO,ELECTRICO_AC,PRESOSTATO,NP ELECTRICA,A/C se desconecta,Presostato dañado,subsistema indicado,original
+MF0219,C0448,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,ANSUL,NP MECANICA,Sistema de supresión descargado o con falla,Activación accidental,subsistema indicado,original
+MF0220,C0448,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,ANSUL,NP MECANICA,Sistema de supresión descargado o con falla,Cilindro sin carga,subsistema indicado,original
+MF0221,C0448,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,ANSUL,NP MECANICA,Sistema de supresión descargado o con falla,Mangueras o boquillas dañadas,subsistema indicado,original
+MF0222,C0453,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,LINEAS_ELECTRICAS,NP ELECTRICA,Falla del circuito de detección,Cable cortado,subsistema indicado,original
+MF0223,C0453,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,LINEAS_ELECTRICAS,NP ELECTRICA,Falla del circuito de detección,Batería del sistema descargada,subsistema indicado,original
+MF0224,C0500,NEUMATICOS,CAMBIO_NEUMATICO,RODADO,NP MECANICA,Corte o pinchazo de neumático,Roca filosa en el piso,subsistema indicado,original
+MF0225,C0500,NEUMATICOS,CAMBIO_NEUMATICO,RODADO,NP MECANICA,Corte o pinchazo de neumático,Mala condición de calles y frentes,subsistema indicado,original
+MF0226,C0500,NEUMATICOS,CAMBIO_NEUMATICO,RODADO,NP MECANICA,Desgaste acelerado del neumático,Patinaje en el carguío,subsistema indicado,original
+MF0227,C0500,NEUMATICOS,CAMBIO_NEUMATICO,RODADO,NP MECANICA,Desgaste acelerado del neumático,Presión incorrecta,subsistema indicado,original
+MF0228,C0500,NEUMATICOS,CAMBIO_NEUMATICO,RODADO,NP MECANICA,Desgaste acelerado del neumático,Piso irregular con agua,subsistema indicado,original
+MF0229,C0501,NEUMATICOS,CHEQUEO_PRESIONES,RODADO,NP MECANICA,Presión incorrecta,Fuga por válvula o llanta,subsistema indicado,original
+MF0230,C0501,NEUMATICOS,CHEQUEO_PRESIONES,RODADO,NP MECANICA,Presión incorrecta,Chequeo fuera de pauta,subsistema indicado,original
+MF0231,C0026,MOTOR_DIESEL,COMBUSTIBLE,FLEXIBLES,NP MECANICA,Fuga por flexible,Roce contra estructura,subsistema indicado,original
+MF0232,C0026,MOTOR_DIESEL,COMBUSTIBLE,FLEXIBLES,NP MECANICA,Fuga por flexible,Fatiga por ciclos de presión / fuera de vida útil,subsistema indicado,original
+MF0233,C0026,MOTOR_DIESEL,COMBUSTIBLE,FLEXIBLES,NP MECANICA,Fuga por flexible,Terminal o conexión suelta,subsistema indicado,original
+MF0234,C0026,MOTOR_DIESEL,COMBUSTIBLE,FLEXIBLES,NP MECANICA,Fuga por flexible,O-ring o sello del terminal dañado,subsistema indicado,original
+MF0235,C0026,MOTOR_DIESEL,COMBUSTIBLE,FLEXIBLES,NP MECANICA,Fuga por flexible,Radio de curvatura incorrecto o mal ruteado,subsistema indicado,original
+MF0236,C0113,TREN_DE_POTENCIA,TRANSMISION,FLEXIBLES_TRANSMISION,NP MECANICA,Fuga por flexible,Roce contra estructura,subsistema indicado,original
+MF0237,C0113,TREN_DE_POTENCIA,TRANSMISION,FLEXIBLES_TRANSMISION,NP MECANICA,Fuga por flexible,Fatiga por ciclos de presión / fuera de vida útil,subsistema indicado,original
+MF0238,C0113,TREN_DE_POTENCIA,TRANSMISION,FLEXIBLES_TRANSMISION,NP MECANICA,Fuga por flexible,Terminal o conexión suelta,subsistema indicado,original
+MF0239,C0113,TREN_DE_POTENCIA,TRANSMISION,FLEXIBLES_TRANSMISION,NP MECANICA,Fuga por flexible,O-ring o sello del terminal dañado,subsistema indicado,original
+MF0240,C0113,TREN_DE_POTENCIA,TRANSMISION,FLEXIBLES_TRANSMISION,NP MECANICA,Fuga por flexible,Radio de curvatura incorrecto o mal ruteado,subsistema indicado,original
+MF0241,C0186,HIDRAULICO,SUMINISTRO_HIDRAULICO,FLEXIBLES,NP MECANICA,Fuga por flexible,Roce contra estructura,subsistema indicado,original
+MF0242,C0186,HIDRAULICO,SUMINISTRO_HIDRAULICO,FLEXIBLES,NP MECANICA,Fuga por flexible,Fatiga por ciclos de presión / fuera de vida útil,subsistema indicado,original
+MF0243,C0186,HIDRAULICO,SUMINISTRO_HIDRAULICO,FLEXIBLES,NP MECANICA,Fuga por flexible,Terminal o conexión suelta,subsistema indicado,original
+MF0244,C0186,HIDRAULICO,SUMINISTRO_HIDRAULICO,FLEXIBLES,NP MECANICA,Fuga por flexible,O-ring o sello del terminal dañado,subsistema indicado,original
+MF0245,C0186,HIDRAULICO,SUMINISTRO_HIDRAULICO,FLEXIBLES,NP MECANICA,Fuga por flexible,Radio de curvatura incorrecto o mal ruteado,subsistema indicado,original
+MF0246,C0240,DIRECCION,DIRECCION_ASISTIDA,FLEXIBLES,NP MECANICA,Fuga por flexible,Roce contra estructura,subsistema indicado,original
+MF0247,C0240,DIRECCION,DIRECCION_ASISTIDA,FLEXIBLES,NP MECANICA,Fuga por flexible,Fatiga por ciclos de presión / fuera de vida útil,subsistema indicado,original
+MF0248,C0240,DIRECCION,DIRECCION_ASISTIDA,FLEXIBLES,NP MECANICA,Fuga por flexible,Terminal o conexión suelta,subsistema indicado,original
+MF0249,C0240,DIRECCION,DIRECCION_ASISTIDA,FLEXIBLES,NP MECANICA,Fuga por flexible,O-ring o sello del terminal dañado,subsistema indicado,original
+MF0250,C0240,DIRECCION,DIRECCION_ASISTIDA,FLEXIBLES,NP MECANICA,Fuga por flexible,Radio de curvatura incorrecto o mal ruteado,subsistema indicado,original
+MF0251,C0264,FRENOS,SUMINISTRO_FRENOS,FLEXIBLES,NP MECANICA,Fuga por flexible,Roce contra estructura,subsistema indicado,original
+MF0252,C0264,FRENOS,SUMINISTRO_FRENOS,FLEXIBLES,NP MECANICA,Fuga por flexible,Fatiga por ciclos de presión / fuera de vida útil,subsistema indicado,original
+MF0253,C0264,FRENOS,SUMINISTRO_FRENOS,FLEXIBLES,NP MECANICA,Fuga por flexible,Terminal o conexión suelta,subsistema indicado,original
+MF0254,C0264,FRENOS,SUMINISTRO_FRENOS,FLEXIBLES,NP MECANICA,Fuga por flexible,O-ring o sello del terminal dañado,subsistema indicado,original
+MF0255,C0264,FRENOS,SUMINISTRO_FRENOS,FLEXIBLES,NP MECANICA,Fuga por flexible,Radio de curvatura incorrecto o mal ruteado,subsistema indicado,original
+MF0256,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ACEITE HIDRAULICO,NP MECANICA,Bajo nivel de aceite hidráulico,Fuga en flexibles o conexiones,cualquier subsistema,nuevo (específico)
+MF0257,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ACEITE HIDRAULICO,NP MECANICA,Bajo nivel de aceite hidráulico,Fuga por sellos de cilindros,cualquier subsistema,nuevo (específico)
+MF0258,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ACEITE HIDRAULICO,NP MECANICA,Bajo nivel de aceite hidráulico,Consumo no detectado en inspección,cualquier subsistema,nuevo (específico)
+MF0259,,MOTOR_DIESEL,CAMBIO_MOTOR_DIESEL,MOTOR DIESEL,NP MECANICA,Falla mayor de motor diésel,Fin de vida útil (horas),cualquier subsistema,nuevo (específico)
+MF0260,,MOTOR_DIESEL,CAMBIO_MOTOR_DIESEL,MOTOR DIESEL,NP MECANICA,Falla mayor de motor diésel,Sobrecalentamiento,cualquier subsistema,nuevo (específico)
+MF0261,,MOTOR_DIESEL,CAMBIO_MOTOR_DIESEL,MOTOR DIESEL,NP MECANICA,Falla mayor de motor diésel,Falla de lubricación,cualquier subsistema,nuevo (específico)
+MF0262,,MOTOR_DIESEL,CAMBIO_MOTOR_DIESEL,MOTOR DIESEL,NP MECANICA,Falla mayor de motor diésel,Ingreso de polvo por admisión,cualquier subsistema,nuevo (específico)
+MF0263,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ESTANQUE,NP MECANICA,Fuga o fisura en estanque,Impacto contra la caja del túnel,cualquier subsistema,nuevo (específico)
+MF0264,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ESTANQUE,NP MECANICA,Fuga o fisura en estanque,Fatiga por vibración,cualquier subsistema,nuevo (específico)
+MF0265,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ESTANQUE,NP MECANICA,Fuga o fisura en estanque,Tapa o respiradero dañado,cualquier subsistema,nuevo (específico)
+MF0266,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,REFRIGERANTE,NP MECANICA,Bajo nivel de refrigerante,Fuga en radiador o manguitos,cualquier subsistema,nuevo (específico)
+MF0267,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,REFRIGERANTE,NP MECANICA,Bajo nivel de refrigerante,Fuga en bomba de agua,cualquier subsistema,nuevo (específico)
+MF0268,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,REFRIGERANTE,NP MECANICA,Bajo nivel de refrigerante,Consumo interno (empaquetadura),cualquier subsistema,nuevo (específico)
+MF0269,,TREN_DE_POTENCIA,DIFERENCIALES,EJE OSCILANTE,NP MECANICA,Holgura o desgaste del eje oscilante,Falta de engrase,cualquier subsistema,nuevo (específico)
+MF0270,,TREN_DE_POTENCIA,DIFERENCIALES,EJE OSCILANTE,NP MECANICA,Holgura o desgaste del eje oscilante,Impactos por piso irregular,cualquier subsistema,nuevo (específico)
+MF0271,,TREN_DE_POTENCIA,DIFERENCIALES,EJE OSCILANTE,NP MECANICA,Holgura o desgaste del eje oscilante,Bujes gastados,cualquier subsistema,nuevo (específico)
+MF0272,,CHASIS_ESTRUCTURA,CABINA,LIMPIA PARABRISAS,NP ELECTRICA,Limpiaparabrisas no funciona,Motor del limpiaparabrisas dañado,cualquier subsistema,nuevo (específico)
+MF0273,,CHASIS_ESTRUCTURA,CABINA,LIMPIA PARABRISAS,NP ELECTRICA,Limpiaparabrisas no funciona,Plumilla gastada,cualquier subsistema,nuevo (específico)
+MF0274,,CHASIS_ESTRUCTURA,CABINA,LIMPIA PARABRISAS,NP ELECTRICA,Limpiaparabrisas no funciona,Falla eléctrica o fusible,cualquier subsistema,nuevo (específico)
+MF0275,,HIDRAULICO,CILINDRO_VOLTEO,CILINDRO VOLTEO,NP MECANICA,Fuga o pérdida de fuerza del cilindro,Sellos gastados,cualquier subsistema,nuevo (específico)
+MF0276,,HIDRAULICO,CILINDRO_VOLTEO,CILINDRO VOLTEO,NP MECANICA,Fuga o pérdida de fuerza del cilindro,Vástago rayado o golpeado,cualquier subsistema,nuevo (específico)
+MF0277,,HIDRAULICO,CILINDRO_VOLTEO,CILINDRO VOLTEO,NP MECANICA,Fuga o pérdida de fuerza del cilindro,Pasadores o bujes con holgura,cualquier subsistema,nuevo (específico)
+MF0278,,TREN_DE_POTENCIA,TRANSMISION,NIVEL ACEITE,NP MECANICA,Bajo nivel de aceite,Fuga externa,cualquier subsistema,nuevo (específico)
+MF0279,,TREN_DE_POTENCIA,TRANSMISION,NIVEL ACEITE,NP MECANICA,Bajo nivel de aceite,Consumo no detectado en inspección,cualquier subsistema,nuevo (específico)
+MF0280,,CHASIS_ESTRUCTURA,PROTECCIONES,BASTIDOR TRASERO,NP MECANICA,Fisura en bastidor,Fatiga por impactos,cualquier subsistema,nuevo (específico)
+MF0281,,CHASIS_ESTRUCTURA,PROTECCIONES,BASTIDOR TRASERO,NP MECANICA,Fisura en bastidor,Soldadura deficiente,cualquier subsistema,nuevo (específico)
+MF0282,,SUSPENSION,RIDE_CONTROL,ACUMULADOR RIDE CONTROL,NP MECANICA,Ride control sin amortiguación,Pérdida de precarga de nitrógeno,cualquier subsistema,nuevo (específico)
+MF0283,,SUSPENSION,RIDE_CONTROL,ACUMULADOR RIDE CONTROL,NP MECANICA,Ride control sin amortiguación,Fuga interna del acumulador,cualquier subsistema,nuevo (específico)
+MF0284,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ACEITE,NP MECANICA,Bajo nivel o aceite contaminado,Fuga externa,cualquier subsistema,nuevo (específico)
+MF0285,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ACEITE,NP MECANICA,Bajo nivel o aceite contaminado,Ingreso de agua o polvo,cualquier subsistema,nuevo (específico)
+MF0286,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ACEITE,NP MECANICA,Bajo nivel o aceite contaminado,Cambio fuera de pauta,cualquier subsistema,nuevo (específico)
+MF0287,,HIDRAULICO,CILINDRO_LEVANTE,CILINDRO LEVANTE,NP MECANICA,Fuga o pérdida de fuerza del cilindro,Sellos gastados,cualquier subsistema,nuevo (específico)
+MF0288,,HIDRAULICO,CILINDRO_LEVANTE,CILINDRO LEVANTE,NP MECANICA,Fuga o pérdida de fuerza del cilindro,Vástago rayado o golpeado,cualquier subsistema,nuevo (específico)
+MF0289,,HIDRAULICO,CILINDRO_LEVANTE,CILINDRO LEVANTE,NP MECANICA,Fuga o pérdida de fuerza del cilindro,Pasadores o bujes con holgura,cualquier subsistema,nuevo (específico)
+MF0290,,CHASIS_ESTRUCTURA,BALDE,BALDE,NP MECANICA,Desgaste o fisura del balde,Abrasión del mineral,cualquier subsistema,nuevo (específico)
+MF0291,,CHASIS_ESTRUCTURA,BALDE,BALDE,NP MECANICA,Desgaste o fisura del balde,Impacto contra roca o frente,cualquier subsistema,nuevo (específico)
+MF0292,,CHASIS_ESTRUCTURA,BALDE,BALDE,NP MECANICA,Desgaste o fisura del balde,Sobrecarga,cualquier subsistema,nuevo (específico)
+MF0293,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,ARTICULACION CENTRAL,NP MECANICA,Holgura en articulación central,Falta de engrase,cualquier subsistema,nuevo (específico)
+MF0294,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,ARTICULACION CENTRAL,NP MECANICA,Holgura en articulación central,Desgaste de rodamientos,cualquier subsistema,nuevo (específico)
+MF0295,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,ARTICULACION CENTRAL,NP MECANICA,Holgura en articulación central,Lainas sueltas,cualquier subsistema,nuevo (específico)
+MF0296,,TREN_DE_POTENCIA,TRANSMISION,TRANSMISION,NP MECANICA,Falla de transmisión (no engrana / patina),Baja presión de aceite,cualquier subsistema,nuevo (específico)
+MF0297,,TREN_DE_POTENCIA,TRANSMISION,TRANSMISION,NP MECANICA,Falla de transmisión (no engrana / patina),Desgaste interno,cualquier subsistema,nuevo (específico)
+MF0298,,TREN_DE_POTENCIA,TRANSMISION,TRANSMISION,NP MECANICA,Falla de transmisión (no engrana / patina),Falla de válvula moduladora,cualquier subsistema,nuevo (específico)
+MF0299,,CHASIS_ESTRUCTURA,PROTECCIONES,PARACHOQUES,NP MECANICA,Parachoques dañado,Impacto contra la caja del túnel o frente,cualquier subsistema,nuevo (específico)
+MF0300,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SELLOS,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (específico)
+MF0301,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SELLOS,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (específico)
+MF0302,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SELLOS,NP MECANICA,Fuga por sello,Contaminación,cualquier subsistema,nuevo (específico)
+MF0303,,NEUMATICOS,NEUMATICOS_GENERAL,NEUMATICO,NP MECANICA,Corte o desgaste de neumático,Roca filosa en el piso,cualquier subsistema,nuevo (específico)
+MF0304,,NEUMATICOS,NEUMATICOS_GENERAL,NEUMATICO,NP MECANICA,Corte o desgaste de neumático,Patinaje en el carguío,cualquier subsistema,nuevo (específico)
+MF0305,,NEUMATICOS,NEUMATICOS_GENERAL,NEUMATICO,NP MECANICA,Corte o desgaste de neumático,Presión incorrecta,cualquier subsistema,nuevo (específico)
+MF0306,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CANERIAS,NP MECANICA,Fuga o rotura de cañería,Fisura por vibración,cualquier subsistema,nuevo (específico)
+MF0307,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CANERIAS,NP MECANICA,Fuga o rotura de cañería,Impacto,cualquier subsistema,nuevo (específico)
+MF0308,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CANERIAS,NP MECANICA,Fuga o rotura de cañería,Conexión suelta,cualquier subsistema,nuevo (específico)
+MF0309,,CHASIS_ESTRUCTURA,PANTOGRAFO,PASADORES,NP MECANICA,Desgaste u holgura de pasador,Falta de engrase,cualquier subsistema,nuevo (específico)
+MF0310,,CHASIS_ESTRUCTURA,PANTOGRAFO,PASADORES,NP MECANICA,Desgaste u holgura de pasador,Impactos,cualquier subsistema,nuevo (específico)
+MF0311,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,SOPORTES,NP MECANICA,Soporte suelto o fisurado,Vibración,cualquier subsistema,nuevo (específico)
+MF0312,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,SOPORTES,NP MECANICA,Soporte suelto o fisurado,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0313,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,SOPORTES,NP MECANICA,Soporte suelto o fisurado,Fatiga,cualquier subsistema,nuevo (específico)
+MF0314,,MOTOR_DIESEL,COMBUSTIBLE,ESTANQUE COMBUSTIBLE,NP MECANICA,Fuga en estanque de combustible,Fisura por impacto o vibración,cualquier subsistema,nuevo (específico)
+MF0315,,MOTOR_DIESEL,COMBUSTIBLE,ESTANQUE COMBUSTIBLE,NP MECANICA,Fuga en estanque de combustible,Tapa o respiradero dañado,cualquier subsistema,nuevo (específico)
+MF0316,,CHASIS_ESTRUCTURA,CABINA,CABINA,NP MECANICA,Daño en cabina,Impacto,cualquier subsistema,nuevo (específico)
+MF0317,,CHASIS_ESTRUCTURA,CABINA,CABINA,NP MECANICA,Daño en cabina,Vibración,cualquier subsistema,nuevo (específico)
+MF0318,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,PROTECCIONES,NP MECANICA,Protección dañada o suelta,Impacto contra la caja del túnel,cualquier subsistema,nuevo (específico)
+MF0319,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,PROTECCIONES,NP MECANICA,Protección dañada o suelta,Pernos sueltos por vibración,cualquier subsistema,nuevo (específico)
+MF0320,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN TRASERO,NP MECANICA,Desgaste o rotura de cardán,Falta de engrase en crucetas,cualquier subsistema,nuevo (específico)
+MF0321,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN TRASERO,NP MECANICA,Desgaste o rotura de cardán,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0322,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN TRASERO,NP MECANICA,Desgaste o rotura de cardán,Sobrecarga por impacto,cualquier subsistema,nuevo (específico)
+MF0323,,TREN_DE_POTENCIA,CONVERTIDOR,CONVERTIDOR,NP MECANICA,Falla de convertidor (sobretemperatura / pérdida de potencia),Operación prolongada en calado,cualquier subsistema,nuevo (específico)
+MF0324,,TREN_DE_POTENCIA,CONVERTIDOR,CONVERTIDOR,NP MECANICA,Falla de convertidor (sobretemperatura / pérdida de potencia),Desgaste interno,cualquier subsistema,nuevo (específico)
+MF0325,,TREN_DE_POTENCIA,CONVERTIDOR,CONVERTIDOR,NP MECANICA,Falla de convertidor (sobretemperatura / pérdida de potencia),Baja presión de aceite,cualquier subsistema,nuevo (específico)
+MF0326,,CHASIS_ESTRUCTURA,CABINA,PLUMILLAS,NP MECANICA,Plumilla gastada o rota,Desgaste por polvo,cualquier subsistema,nuevo (específico)
+MF0327,,CHASIS_ESTRUCTURA,CABINA,PLUMILLAS,NP MECANICA,Plumilla gastada o rota,Impacto,cualquier subsistema,nuevo (específico)
+MF0328,,CHASIS_ESTRUCTURA,CABINA,PUERTA,NP MECANICA,Puerta no cierra o dañada,Bisagra o chapa dañada,cualquier subsistema,nuevo (específico)
+MF0329,,CHASIS_ESTRUCTURA,CABINA,PUERTA,NP MECANICA,Puerta no cierra o dañada,Impacto,cualquier subsistema,nuevo (específico)
+MF0330,,HIDRAULICO,SUMINISTRO_HIDRAULICO,MIRILLA NIVEL,NP MECANICA,Fuga o rotura de mirilla,Mirilla rota por impacto,cualquier subsistema,nuevo (específico)
+MF0331,,HIDRAULICO,SUMINISTRO_HIDRAULICO,MIRILLA NIVEL,NP MECANICA,Fuga o rotura de mirilla,Sello dañado,cualquier subsistema,nuevo (específico)
+MF0332,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,VENTILADOR,NP MECANICA,Ventilador no gira o dañado,Motor hidráulico gastado,cualquier subsistema,nuevo (específico)
+MF0333,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,VENTILADOR,NP MECANICA,Ventilador no gira o dañado,Aspas rotas por impacto,cualquier subsistema,nuevo (específico)
+MF0334,,CHASIS_ESTRUCTURA,PROTECCIONES,CUBIERTAS,NP MECANICA,Corte o desgaste de neumático,Roca filosa en el piso,cualquier subsistema,nuevo (específico)
+MF0335,,CHASIS_ESTRUCTURA,PROTECCIONES,CUBIERTAS,NP MECANICA,Corte o desgaste de neumático,Patinaje en el carguío,cualquier subsistema,nuevo (específico)
+MF0336,,CHASIS_ESTRUCTURA,PROTECCIONES,CUBIERTAS,NP MECANICA,Corte o desgaste de neumático,Presión incorrecta,cualquier subsistema,nuevo (específico)
+MF0337,,LUBRICACION,ENGRASE,PUNTO ENGRASE,NP MECANICA,Punto sin grasa,Línea cortada o tapada,cualquier subsistema,nuevo (específico)
+MF0338,,LUBRICACION,ENGRASE,PUNTO ENGRASE,NP MECANICA,Punto sin grasa,Inyector tapado,cualquier subsistema,nuevo (específico)
+MF0339,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS IMPLEMENTO,NP MECANICA,Válvula pegada / movimiento lento del implemento,Aceite contaminado,cualquier subsistema,nuevo (específico)
+MF0340,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS IMPLEMENTO,NP MECANICA,Válvula pegada / movimiento lento del implemento,Desgaste de carrete,cualquier subsistema,nuevo (específico)
+MF0341,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS IMPLEMENTO,NP MECANICA,Válvula pegada / movimiento lento del implemento,Fuga por sellos,cualquier subsistema,nuevo (específico)
+MF0342,,SUSPENSION,RIDE_CONTROL,SENSORES,NP ELECTRICA,Señal errónea o sin señal,Sensor dañado,cualquier subsistema,nuevo (específico)
+MF0343,,SUSPENSION,RIDE_CONTROL,SENSORES,NP ELECTRICA,Señal errónea o sin señal,Conector suelto o sulfatado,cualquier subsistema,nuevo (específico)
+MF0344,,SUSPENSION,RIDE_CONTROL,SENSORES,NP ELECTRICA,Señal errónea o sin señal,Cable cortado,cualquier subsistema,nuevo (específico)
+MF0345,,CHASIS_ESTRUCTURA,BALDE,COLLET,NP MECANICA,Collet suelto o dañado,Pérdida de torque,cualquier subsistema,nuevo (específico)
+MF0346,,CHASIS_ESTRUCTURA,BALDE,COLLET,NP MECANICA,Collet suelto o dañado,Desgaste del pasador,cualquier subsistema,nuevo (específico)
+MF0347,,AIRE_ACONDICIONADO,ENFRIAMIENTO,MODULO A/C,NP MECANICA,A/C no enfría,Fuga de gas,cualquier subsistema,nuevo (específico)
+MF0348,,AIRE_ACONDICIONADO,ENFRIAMIENTO,MODULO A/C,NP MECANICA,A/C no enfría,Condensador obstruido,cualquier subsistema,nuevo (específico)
+MF0349,,AIRE_ACONDICIONADO,ENFRIAMIENTO,MODULO A/C,NP MECANICA,A/C no enfría,Falla eléctrica,cualquier subsistema,nuevo (específico)
+MF0350,,CHASIS_ESTRUCTURA,PROTECCIONES,TAPABARROS,NP MECANICA,Tapabarros dañado o perdido,Impacto,cualquier subsistema,nuevo (específico)
+MF0351,,CHASIS_ESTRUCTURA,PROTECCIONES,TAPABARROS,NP MECANICA,Tapabarros dañado o perdido,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0352,,CHASIS_ESTRUCTURA,PANTOGRAFO,PANTOGRAFO,NP MECANICA,Desgaste o fisura del pantógrafo,Falta de engrase,cualquier subsistema,nuevo (específico)
+MF0353,,CHASIS_ESTRUCTURA,PANTOGRAFO,PANTOGRAFO,NP MECANICA,Desgaste o fisura del pantógrafo,Sobrecarga,cualquier subsistema,nuevo (específico)
+MF0354,,MOTOR_DIESEL,CAMBIO_MOTOR_DIESEL,TURBO,NP MECANICA,Falla de turbo (juego en eje / pérdida de presión),Lubricación deficiente,cualquier subsistema,nuevo (específico)
+MF0355,,MOTOR_DIESEL,CAMBIO_MOTOR_DIESEL,TURBO,NP MECANICA,Falla de turbo (juego en eje / pérdida de presión),Ingreso de aire sin filtrar,cualquier subsistema,nuevo (específico)
+MF0356,,MOTOR_DIESEL,CAMBIO_MOTOR_DIESEL,TURBO,NP MECANICA,Falla de turbo (juego en eje / pérdida de presión),Apagado en caliente,cualquier subsistema,nuevo (específico)
+MF0357,,CHASIS_ESTRUCTURA,MARTILLO,MARTILLO,NP MECANICA,Martillo picador no funciona,Falla hidráulica,cualquier subsistema,nuevo (específico)
+MF0358,,CHASIS_ESTRUCTURA,MARTILLO,MARTILLO,NP MECANICA,Martillo picador no funciona,Desgaste de herramienta,cualquier subsistema,nuevo (específico)
+MF0359,,TREN_DE_POTENCIA,TRANSMISION,SOPORTES TRANSMISION,NP MECANICA,Soporte de transmisión dañado,Goma de soporte gastada,cualquier subsistema,nuevo (específico)
+MF0360,,TREN_DE_POTENCIA,TRANSMISION,SOPORTES TRANSMISION,NP MECANICA,Soporte de transmisión dañado,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0361,,AIRE_ACONDICIONADO,ENFRIAMIENTO,FILTRO,NP MECANICA,Filtro obstruido o saturado,Contaminación,cualquier subsistema,nuevo (específico)
+MF0362,,AIRE_ACONDICIONADO,ENFRIAMIENTO,FILTRO,NP MECANICA,Filtro obstruido o saturado,Cambio fuera de pauta,cualquier subsistema,nuevo (específico)
+MF0363,,MOTOR_DIESEL,ELECTRICO_MOTOR,BORNES,NP ELECTRICA,Mala conexión en bornes,Bornes sulfatados o sueltos,cualquier subsistema,nuevo (específico)
+MF0364,,CHASIS_ESTRUCTURA,CABINA,CONTROL,NP ELECTRICA,Control sin respuesta,Falla eléctrica,cualquier subsistema,nuevo (específico)
+MF0365,,CHASIS_ESTRUCTURA,CABINA,CONTROL,NP ELECTRICA,Control sin respuesta,Conector dañado,cualquier subsistema,nuevo (específico)
+MF0366,,HIDRAULICO,CILINDRO_DIRECCION,CILINDRO DIRECCION,NP MECANICA,Fuga del cilindro de dirección,Sellos gastados,cualquier subsistema,nuevo (específico)
+MF0367,,HIDRAULICO,CILINDRO_DIRECCION,CILINDRO DIRECCION,NP MECANICA,Fuga del cilindro de dirección,Vástago dañado,cualquier subsistema,nuevo (específico)
+MF0368,,HIDRAULICO,CILINDRO_DIRECCION,CILINDRO DIRECCION,NP MECANICA,Fuga del cilindro de dirección,Pasadores con holgura,cualquier subsistema,nuevo (específico)
+MF0369,,CHASIS_ESTRUCTURA,PROTECCIONES,TAPAS,NP MECANICA,Tapa dañada o suelta,Impacto,cualquier subsistema,nuevo (específico)
+MF0370,,CHASIS_ESTRUCTURA,PROTECCIONES,TAPAS,NP MECANICA,Tapa dañada o suelta,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0371,,LUBRICACION,ENGRASE,ENGRASE,NP MECANICA,Sistema de engrase no entrega grasa,Estanque vacío,cualquier subsistema,nuevo (específico)
+MF0372,,LUBRICACION,ENGRASE,ENGRASE,NP MECANICA,Sistema de engrase no entrega grasa,Bomba con desgaste,cualquier subsistema,nuevo (específico)
+MF0373,,LUBRICACION,ENGRASE,ENGRASE,NP MECANICA,Sistema de engrase no entrega grasa,Línea cortada,cualquier subsistema,nuevo (específico)
+MF0374,,MOTOR_DIESEL,ELECTRICO_MOTOR,DISYUNTOR,NP ELECTRICA,Disyuntor se dispara,Cortocircuito,cualquier subsistema,nuevo (específico)
+MF0375,,MOTOR_DIESEL,ELECTRICO_MOTOR,DISYUNTOR,NP ELECTRICA,Disyuntor se dispara,Sobrecarga,cualquier subsistema,nuevo (específico)
+MF0376,,TREN_DE_POTENCIA,MANDOS_FINALES,MANDOS FINALES,NP MECANICA,Falla de mando final,Lubricación deficiente,cualquier subsistema,nuevo (específico)
+MF0377,,TREN_DE_POTENCIA,MANDOS_FINALES,MANDOS FINALES,NP MECANICA,Falla de mando final,Sello duo-cone dañado,cualquier subsistema,nuevo (específico)
+MF0378,,TREN_DE_POTENCIA,MANDOS_FINALES,MANDOS FINALES,NP MECANICA,Falla de mando final,Sobrecarga,cualquier subsistema,nuevo (específico)
+MF0379,,SUSPENSION,RIDE_CONTROL,VALVULAS RIDE CONTROL,NP MECANICA,Ride control no actúa,Válvula pegada,cualquier subsistema,nuevo (específico)
+MF0380,,SUSPENSION,RIDE_CONTROL,VALVULAS RIDE CONTROL,NP MECANICA,Ride control no actúa,Solenoide dañado,cualquier subsistema,nuevo (específico)
+MF0381,,CHASIS_ESTRUCTURA,ILUMINACION,BALIZA,NP ELECTRICA,Baliza no enciende,Impacto,cualquier subsistema,nuevo (específico)
+MF0382,,CHASIS_ESTRUCTURA,ILUMINACION,BALIZA,NP ELECTRICA,Baliza no enciende,Falla de alimentación,cualquier subsistema,nuevo (específico)
+MF0383,,MOTOR_DIESEL,ELECTRICO_MOTOR,CORTA CORRIENTE,NP ELECTRICA,Corta corriente no conecta,Contacto dañado,cualquier subsistema,nuevo (específico)
+MF0384,,MOTOR_DIESEL,ELECTRICO_MOTOR,CORTA CORRIENTE,NP ELECTRICA,Corta corriente no conecta,Cable suelto,cualquier subsistema,nuevo (específico)
+MF0385,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN DELANTERO,NP MECANICA,Desgaste o rotura de cardán,Falta de engrase en crucetas,cualquier subsistema,nuevo (específico)
+MF0386,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN DELANTERO,NP MECANICA,Desgaste o rotura de cardán,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0387,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN DELANTERO,NP MECANICA,Desgaste o rotura de cardán,Sobrecarga por impacto,cualquier subsistema,nuevo (específico)
+MF0388,,LUBRICACION,ENGRASE,ESTANQUE GRASA,NP MECANICA,Estanque de grasa vacío o con fuga,Relleno fuera de pauta,cualquier subsistema,nuevo (específico)
+MF0389,,LUBRICACION,ENGRASE,ESTANQUE GRASA,NP MECANICA,Estanque de grasa vacío o con fuga,Fisura o tapa dañada,cualquier subsistema,nuevo (específico)
+MF0390,,ELECTRICO,ELECTRICO_GENERAL,SWITCH HOMBRE AUSENTE,NP ELECTRICA,Equipo no opera por switch hombre ausente,Switch dañado,cualquier subsistema,nuevo (específico)
+MF0391,,ELECTRICO,ELECTRICO_GENERAL,SWITCH HOMBRE AUSENTE,NP ELECTRICA,Equipo no opera por switch hombre ausente,Conector suelto,cualquier subsistema,nuevo (específico)
+MF0392,,DIRECCION,DIRECCION_ASISTIDA,VALVULAS CONTROL,NP MECANICA,Válvula pegada o con fuga,Aceite contaminado,cualquier subsistema,nuevo (específico)
+MF0393,,DIRECCION,DIRECCION_ASISTIDA,VALVULAS CONTROL,NP MECANICA,Válvula pegada o con fuga,Sellos dañados,cualquier subsistema,nuevo (específico)
+MF0394,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,DUCTOS ENFRIAMIENTO,NP MECANICA,Fuga de refrigerante,Fisura,cualquier subsistema,nuevo (específico)
+MF0395,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,DUCTOS ENFRIAMIENTO,NP MECANICA,Fuga de refrigerante,Abrazadera suelta,cualquier subsistema,nuevo (específico)
+MF0396,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,DUCTOS ESCAPE,NP MECANICA,Fuga de gases de escape,Fisura por fatiga térmica,cualquier subsistema,nuevo (específico)
+MF0397,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,DUCTOS ESCAPE,NP MECANICA,Fuga de gases de escape,Abrazadera suelta,cualquier subsistema,nuevo (específico)
+MF0398,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,CORREA ALTERNADOR,NP MECANICA,Corte o deslizamiento de correa,Desgaste,cualquier subsistema,nuevo (específico)
+MF0399,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,CORREA ALTERNADOR,NP MECANICA,Corte o deslizamiento de correa,Tensión incorrecta,cualquier subsistema,nuevo (específico)
+MF0400,,FRENOS,ELECTRICO_FRENOS,FRENO PARQUEO,NP MECANICA,Freno de parqueo no libera o no aplica,Válvula pegada,cualquier subsistema,nuevo (específico)
+MF0401,,FRENOS,ELECTRICO_FRENOS,FRENO PARQUEO,NP MECANICA,Freno de parqueo no libera o no aplica,Solenoide dañado,cualquier subsistema,nuevo (específico)
+MF0402,,CHASIS_ESTRUCTURA,CABINA,PEDAL,NP MECANICA,Pedal sin respuesta o dañado,Desgaste del mecanismo,cualquier subsistema,nuevo (específico)
+MF0403,,CHASIS_ESTRUCTURA,CABINA,PEDAL,NP MECANICA,Pedal sin respuesta o dañado,Sensor o resorte dañado,cualquier subsistema,nuevo (específico)
+MF0404,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN FLOTANTE,NP MECANICA,Desgaste o rotura de cardán,Falta de engrase en crucetas,cualquier subsistema,nuevo (específico)
+MF0405,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN FLOTANTE,NP MECANICA,Desgaste o rotura de cardán,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0406,,SUSPENSION,RIDE_CONTROL,RIDE CONTROL,NP MECANICA,Ride control sin amortiguación,Pérdida de precarga de nitrógeno,cualquier subsistema,nuevo (específico)
+MF0407,,SUSPENSION,RIDE_CONTROL,RIDE CONTROL,NP MECANICA,Ride control sin amortiguación,Válvula pegada,cualquier subsistema,nuevo (específico)
+MF0408,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,LAINAS,NP MECANICA,Lainas sueltas o desgastadas,Holgura de articulación,cualquier subsistema,nuevo (específico)
+MF0409,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,LAINAS,NP MECANICA,Lainas sueltas o desgastadas,Pérdida de torque,cualquier subsistema,nuevo (específico)
+MF0410,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA IMPLEMENTO,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (específico)
+MF0411,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA IMPLEMENTO,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (específico)
+MF0412,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA IMPLEMENTO,NP MECANICA,Pérdida de caudal o presión,Aceite contaminado,cualquier subsistema,nuevo (específico)
+MF0413,,MOTOR_DIESEL,TURBO_COMPRESOR,TURBO COMPRESOR,NP MECANICA,Falla de turbo (juego en eje / pérdida de presión),Lubricación deficiente,cualquier subsistema,nuevo (específico)
+MF0414,,MOTOR_DIESEL,TURBO_COMPRESOR,TURBO COMPRESOR,NP MECANICA,Falla de turbo (juego en eje / pérdida de presión),Ingreso de aire sin filtrar,cualquier subsistema,nuevo (específico)
+MF0415,,CHASIS_ESTRUCTURA,BALDE,BUJES,NP MECANICA,Desgaste de bujes,Falta de engrase,cualquier subsistema,nuevo (específico)
+MF0416,,CHASIS_ESTRUCTURA,BALDE,BUJES,NP MECANICA,Desgaste de bujes,Contaminación con material,cualquier subsistema,nuevo (específico)
+MF0417,,SUSPENSION,RIDE_CONTROL,SENSOR RIDE CONTROL,NP ELECTRICA,Ride control no se activa,Sensor dañado,cualquier subsistema,nuevo (específico)
+MF0418,,SUSPENSION,RIDE_CONTROL,SENSOR RIDE CONTROL,NP ELECTRICA,Ride control no se activa,Conector suelto,cualquier subsistema,nuevo (específico)
+MF0419,,MOTOR_DIESEL,COMBUSTIBLE,LINEAS COMBUSTIBLE,NP MECANICA,Fuga de combustible,Roce,cualquier subsistema,nuevo (específico)
+MF0420,,MOTOR_DIESEL,COMBUSTIBLE,LINEAS COMBUSTIBLE,NP MECANICA,Fuga de combustible,Conexión suelta,cualquier subsistema,nuevo (específico)
+MF0421,,DIRECCION,DIRECCION_ASISTIDA,TRABA DIRECCION,NP MECANICA,Traba de dirección dañada,Pasador o seguro perdido,cualquier subsistema,nuevo (específico)
+MF0422,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA HIDRAULICO,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (específico)
+MF0423,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA HIDRAULICO,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (específico)
+MF0424,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA HIDRAULICO,NP MECANICA,Pérdida de caudal o presión,Aceite contaminado,cualquier subsistema,nuevo (específico)
+MF0425,,AIRE_ACONDICIONADO,ENFRIAMIENTO,COMPRESOR A/C,NP MECANICA,Compresor no funciona,Embrague dañado,cualquier subsistema,nuevo (específico)
+MF0426,,AIRE_ACONDICIONADO,ENFRIAMIENTO,COMPRESOR A/C,NP MECANICA,Compresor no funciona,Falta de aceite o gas,cualquier subsistema,nuevo (específico)
+MF0427,,AIRE_ACONDICIONADO,ENFRIAMIENTO,BLOWER,NP ELECTRICA,Blower no funciona,Motor dañado,cualquier subsistema,nuevo (específico)
+MF0428,,AIRE_ACONDICIONADO,ENFRIAMIENTO,BLOWER,NP ELECTRICA,Blower no funciona,Fusible o conector,cualquier subsistema,nuevo (específico)
+MF0429,,FRENOS,SUMINISTRO_FRENOS,ACUMULADOR FRENO,NP MECANICA,Baja presión de frenos,Pérdida de precarga de nitrógeno,cualquier subsistema,nuevo (específico)
+MF0430,,FRENOS,SUMINISTRO_FRENOS,ACUMULADOR FRENO,NP MECANICA,Baja presión de frenos,Membrana o vejiga rota,cualquier subsistema,nuevo (específico)
+MF0431,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,LINEAS ELECTRICAS,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (específico)
+MF0432,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,LINEAS ELECTRICAS,NP ELECTRICA,Circuito abierto o cortocircuito,Conector sulfatado,cualquier subsistema,nuevo (específico)
+MF0433,,TREN_DE_POTENCIA,TRANSMISION,FILTRO TRANSMISION,NP MECANICA,Filtro de transmisión obstruido,Partículas de desgaste interno,cualquier subsistema,nuevo (específico)
+MF0434,,TREN_DE_POTENCIA,TRANSMISION,FILTRO TRANSMISION,NP MECANICA,Filtro de transmisión obstruido,Cambio fuera de pauta,cualquier subsistema,nuevo (específico)
+MF0435,,HIDRAULICO,SUMINISTRO_HIDRAULICO,HIDRAULICO,NP MECANICA,Falla del sistema hidráulico,Fuga,cualquier subsistema,nuevo (específico)
+MF0436,,HIDRAULICO,SUMINISTRO_HIDRAULICO,HIDRAULICO,NP MECANICA,Falla del sistema hidráulico,Contaminación del aceite,cualquier subsistema,nuevo (específico)
+MF0437,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,COLECTOR ADMISION,NP MECANICA,Fuga de aire de admisión,Empaquetadura dañada,cualquier subsistema,nuevo (específico)
+MF0438,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,COLECTOR ADMISION,NP MECANICA,Fuga de aire de admisión,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0439,,MOTOR_DIESEL,TURBO_COMPRESOR,ABRAZADERA TURBO,NP MECANICA,Fuga de aire de sobrealimentación,Abrazadera suelta o cortada por vibración,cualquier subsistema,nuevo (específico)
+MF0440,,MOTOR_DIESEL,ELECTRICO_MOTOR,MOTOR ARRANQUE,NP ELECTRICA,Motor no da partida,Desgaste de escobillas o solenoide,cualquier subsistema,nuevo (específico)
+MF0441,,MOTOR_DIESEL,ELECTRICO_MOTOR,MOTOR ARRANQUE,NP ELECTRICA,Motor no da partida,Conexión floja,cualquier subsistema,nuevo (específico)
+MF0442,,TREN_DE_POTENCIA,TRANSMISION,ACEITE TRANSMISION,NP MECANICA,Bajo nivel o aceite contaminado de transmisión,Fuga por sellos o flexibles,cualquier subsistema,nuevo (específico)
+MF0443,,TREN_DE_POTENCIA,TRANSMISION,ACEITE TRANSMISION,NP MECANICA,Bajo nivel o aceite contaminado de transmisión,Desgaste interno (partículas),cualquier subsistema,nuevo (específico)
+MF0444,,MOTOR_DIESEL,TURBO_COMPRESOR,ABRAZADERAS,NP MECANICA,Abrazadera suelta o cortada,Vibración,cualquier subsistema,nuevo (específico)
+MF0445,,MOTOR_DIESEL,TURBO_COMPRESOR,ABRAZADERAS,NP MECANICA,Abrazadera suelta o cortada,Torque incorrecto,cualquier subsistema,nuevo (específico)
+MF0446,,MOTOR_DIESEL,ELECTRICO_MOTOR,ARNES MOTOR,NP ELECTRICA,Circuito abierto o cortocircuito,Roce,cualquier subsistema,nuevo (específico)
+MF0447,,MOTOR_DIESEL,ELECTRICO_MOTOR,ARNES MOTOR,NP ELECTRICA,Circuito abierto o cortocircuito,Temperatura,cualquier subsistema,nuevo (específico)
+MF0448,,MOTOR_DIESEL,ELECTRICO_MOTOR,ARNES MOTOR,NP ELECTRICA,Circuito abierto o cortocircuito,Ingreso de agua,cualquier subsistema,nuevo (específico)
+MF0449,,TREN_DE_POTENCIA,DIFERENCIALES,DIFERENCIAL TRASERO,NP MECANICA,Falla de diferencial,Lubricación deficiente,cualquier subsistema,nuevo (específico)
+MF0450,,TREN_DE_POTENCIA,DIFERENCIALES,DIFERENCIAL TRASERO,NP MECANICA,Falla de diferencial,Desgaste interno,cualquier subsistema,nuevo (específico)
+MF0451,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,CORREAS,NP MECANICA,Corte o deslizamiento de correa,Desgaste,cualquier subsistema,nuevo (específico)
+MF0452,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,CORREAS,NP MECANICA,Corte o deslizamiento de correa,Tensión incorrecta,cualquier subsistema,nuevo (específico)
+MF0453,,MOTOR_DIESEL,TURBO_COMPRESOR,VALVULAS WASTEGATE,NP MECANICA,Pérdida de presión de sobrealimentación,Válvula wastegate pegada,cualquier subsistema,nuevo (específico)
+MF0454,,MOTOR_DIESEL,TURBO_COMPRESOR,VALVULAS WASTEGATE,NP MECANICA,Pérdida de presión de sobrealimentación,Flexible de control dañado,cualquier subsistema,nuevo (específico)
+MF0455,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,INTERCOOLER,NP MECANICA,Pérdida de eficiencia de enfriamiento de aire,Panal obstruido,cualquier subsistema,nuevo (específico)
+MF0456,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,INTERCOOLER,NP MECANICA,Pérdida de eficiencia de enfriamiento de aire,Fuga,cualquier subsistema,nuevo (específico)
+MF0457,,CHASIS_ESTRUCTURA,PROTECCIONES,REJILLA ENFRIADOR,NP MECANICA,Rejilla obstruida o dañada,Barro y polvo,cualquier subsistema,nuevo (específico)
+MF0458,,CHASIS_ESTRUCTURA,PROTECCIONES,REJILLA ENFRIADOR,NP MECANICA,Rejilla obstruida o dañada,Impacto,cualquier subsistema,nuevo (específico)
+MF0459,,CHASIS_ESTRUCTURA,ILUMINACION,TORRE ILUMINACION,NP ELECTRICA,Torre de iluminación no enciende,Impacto,cualquier subsistema,nuevo (específico)
+MF0460,,CHASIS_ESTRUCTURA,ILUMINACION,TORRE ILUMINACION,NP ELECTRICA,Torre de iluminación no enciende,Falla de alimentación,cualquier subsistema,nuevo (específico)
+MF0461,,CHASIS_ESTRUCTURA,CABINA,CHAPA,NP MECANICA,Chapa no cierra,Desgaste,cualquier subsistema,nuevo (específico)
+MF0462,,CHASIS_ESTRUCTURA,CABINA,CHAPA,NP MECANICA,Chapa no cierra,Polvo,cualquier subsistema,nuevo (específico)
+MF0463,,DIRECCION,DIRECCION_ASISTIDA,DIRECCION,NP MECANICA,Dirección pesada o sin respuesta,Baja presión,cualquier subsistema,nuevo (específico)
+MF0464,,DIRECCION,DIRECCION_ASISTIDA,DIRECCION,NP MECANICA,Dirección pesada o sin respuesta,Fuga,cualquier subsistema,nuevo (específico)
+MF0465,,TREN_DE_POTENCIA,DIFERENCIALES,DIFERENCIAL DELANTERO,NP MECANICA,Falla de diferencial,Lubricación deficiente,cualquier subsistema,nuevo (específico)
+MF0466,,TREN_DE_POTENCIA,DIFERENCIALES,DIFERENCIAL DELANTERO,NP MECANICA,Falla de diferencial,Desgaste interno,cualquier subsistema,nuevo (específico)
+MF0467,,DIRECCION,DIRECCION_ASISTIDA,VALVULAS DIRECCION,NP MECANICA,Respuesta errática de la dirección,Válvula pegada por contaminación,cualquier subsistema,nuevo (específico)
+MF0468,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BLOCK,NP MECANICA,Fuga en block de válvulas,Sellos dañados,cualquier subsistema,nuevo (específico)
+MF0469,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BLOCK,NP MECANICA,Fuga en block de válvulas,Contaminación,cualquier subsistema,nuevo (específico)
+MF0470,,CHASIS_ESTRUCTURA,ILUMINACION,LUCES DIRECCIONALES,NP ELECTRICA,Luces no encienden,Ampolleta quemada,cualquier subsistema,nuevo (específico)
+MF0471,,CHASIS_ESTRUCTURA,ILUMINACION,LUCES DIRECCIONALES,NP ELECTRICA,Luces no encienden,Cable cortado,cualquier subsistema,nuevo (específico)
+MF0472,,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,EXTINTOR MANUAL,NP MECANICA,Extintor descargado o vencido,Uso,cualquier subsistema,nuevo (específico)
+MF0473,,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,EXTINTOR MANUAL,NP MECANICA,Extintor descargado o vencido,Inspección vencida,cualquier subsistema,nuevo (específico)
+MF0474,,MOTOR_DIESEL,COMBUSTIBLE,ADBLUE,NP MECANICA,Falla del sistema AdBlue,Nivel bajo,cualquier subsistema,nuevo (específico)
+MF0475,,MOTOR_DIESEL,COMBUSTIBLE,ADBLUE,NP MECANICA,Falla del sistema AdBlue,Inyector obstruido,cualquier subsistema,nuevo (específico)
+MF0476,,MOTOR_DIESEL,COMBUSTIBLE,BOMBA CEBADORA,NP MECANICA,Bomba cebadora sin succión,Desgaste,cualquier subsistema,nuevo (específico)
+MF0477,,MOTOR_DIESEL,COMBUSTIBLE,BOMBA CEBADORA,NP MECANICA,Bomba cebadora sin succión,Aire en el sistema,cualquier subsistema,nuevo (específico)
+MF0478,,MOTOR_DIESEL,TURBO_COMPRESOR,ABRAZADERA TURBO COMPRESOR,NP MECANICA,Fuga de aire de sobrealimentación,Abrazadera suelta o cortada por vibración,cualquier subsistema,nuevo (específico)
+MF0479,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA TAMDEM,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (específico)
+MF0480,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA TAMDEM,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (específico)
+MF0481,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN CENTRAL,NP MECANICA,Desgaste o rotura de cardán,Falta de engrase en crucetas,cualquier subsistema,nuevo (específico)
+MF0482,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN CENTRAL,NP MECANICA,Desgaste o rotura de cardán,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0483,,CHASIS_ESTRUCTURA,PANTOGRAFO,PASADORES LEVER,NP MECANICA,Desgaste u holgura de pasador,Falta de engrase,cualquier subsistema,nuevo (específico)
+MF0484,,CHASIS_ESTRUCTURA,PANTOGRAFO,PASADORES LEVER,NP MECANICA,Desgaste u holgura de pasador,Impactos,cualquier subsistema,nuevo (específico)
+MF0485,,AIRE_ACONDICIONADO,ENFRIAMIENTO,A/C,NP MECANICA,A/C no enfría,Fuga de gas,cualquier subsistema,nuevo (específico)
+MF0486,,AIRE_ACONDICIONADO,ENFRIAMIENTO,A/C,NP MECANICA,A/C no enfría,Condensador obstruido,cualquier subsistema,nuevo (específico)
+MF0487,,FRENOS,SUMINISTRO_FRENOS,ACEITE FRENOS,NP MECANICA,Bajo nivel de aceite de frenos,Fuga en circuito de frenos,cualquier subsistema,nuevo (específico)
+MF0488,,FRENOS,SUMINISTRO_FRENOS,ACEITE FRENOS,NP MECANICA,Bajo nivel de aceite de frenos,Sellos gastados,cualquier subsistema,nuevo (específico)
+MF0489,,FRENOS,ELECTRICO_FRENOS,ACTUADORES,NP MECANICA,Actuador no actúa,Falla eléctrica,cualquier subsistema,nuevo (específico)
+MF0490,,FRENOS,ELECTRICO_FRENOS,ACTUADORES,NP MECANICA,Actuador no actúa,Contaminación,cualquier subsistema,nuevo (específico)
+MF0491,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,YOKE TRASERO,NP MECANICA,Desgaste del yoke,Holgura,cualquier subsistema,nuevo (específico)
+MF0492,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,YOKE TRASERO,NP MECANICA,Desgaste del yoke,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0493,,FRENOS,SUMINISTRO_FRENOS,FRENOS,NP MECANICA,Frenado deficiente,Baja presión,cualquier subsistema,nuevo (específico)
+MF0494,,FRENOS,SUMINISTRO_FRENOS,FRENOS,NP MECANICA,Frenado deficiente,Desgaste de discos,cualquier subsistema,nuevo (específico)
+MF0495,,OTROS,INSPECCION,8 PUNTOS,NP MECANICA,Falla detectada en inspección de 8 puntos,Desgaste,cualquier subsistema,nuevo (específico)
+MF0496,,OTROS,INSPECCION,8 PUNTOS,NP MECANICA,Falla detectada en inspección de 8 puntos,Falta de inspección,cualquier subsistema,nuevo (específico)
+MF0497,,TREN_DE_POTENCIA,DIFERENCIALES,LINEAS ENFRIAMIENTO,NP MECANICA,Fuga de refrigerante,Roce,cualquier subsistema,nuevo (específico)
+MF0498,,TREN_DE_POTENCIA,DIFERENCIALES,LINEAS ENFRIAMIENTO,NP MECANICA,Fuga de refrigerante,Abrazadera suelta,cualquier subsistema,nuevo (específico)
+MF0499,,LUBRICACION,ENGRASE,GRASA,NP MECANICA,Falta de grasa,Relleno fuera de pauta,cualquier subsistema,nuevo (específico)
+MF0500,,LUBRICACION,ENGRASE,GRASA,NP MECANICA,Falta de grasa,Sistema de engrase sin entregar,cualquier subsistema,nuevo (específico)
+MF0501,,CHASIS_ESTRUCTURA,BALDE,PASADORES BALDE,NP MECANICA,Desgaste u holgura de pasador,Falta de engrase,cualquier subsistema,nuevo (específico)
+MF0502,,CHASIS_ESTRUCTURA,BALDE,PASADORES BALDE,NP MECANICA,Desgaste u holgura de pasador,Impactos,cualquier subsistema,nuevo (específico)
+MF0503,,CHASIS_ESTRUCTURA,CABINA,SELLOS CABINA,NP MECANICA,Ingreso de polvo a cabina,Sello desgastado o despegado,cualquier subsistema,nuevo (específico)
+MF0504,,MOTOR_DIESEL,ELECTRICO_MOTOR,FUSIBLE,NP ELECTRICA,Fusible quemado,Cortocircuito,cualquier subsistema,nuevo (específico)
+MF0505,,MOTOR_DIESEL,ELECTRICO_MOTOR,FUSIBLE,NP ELECTRICA,Fusible quemado,Sobrecarga,cualquier subsistema,nuevo (específico)
+MF0506,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,YOKE DELANTERO,NP MECANICA,Desgaste del yoke,Holgura,cualquier subsistema,nuevo (específico)
+MF0507,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,YOKE DELANTERO,NP MECANICA,Desgaste del yoke,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0508,,AIRE_ACONDICIONADO,ENFRIAMIENTO,DUCTOS,NP MECANICA,Ducto roto o suelto,Vibración,cualquier subsistema,nuevo (específico)
+MF0509,,AIRE_ACONDICIONADO,ENFRIAMIENTO,DUCTOS,NP MECANICA,Ducto roto o suelto,Abrazadera suelta,cualquier subsistema,nuevo (específico)
+MF0510,,TREN_DE_POTENCIA,DIFERENCIALES,DIFERENCIAL,NP MECANICA,Falla de diferencial,Lubricación deficiente,cualquier subsistema,nuevo (específico)
+MF0511,,TREN_DE_POTENCIA,DIFERENCIALES,DIFERENCIAL,NP MECANICA,Falla de diferencial,Desgaste interno,cualquier subsistema,nuevo (específico)
+MF0512,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,POLEAS,NP MECANICA,Polea dañada o desalineada,Rodamiento gastado,cualquier subsistema,nuevo (específico)
+MF0513,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,POLEAS,NP MECANICA,Polea dañada o desalineada,Desalineación,cualquier subsistema,nuevo (específico)
+MF0514,,CHASIS_ESTRUCTURA,PANTOGRAFO,BARRA LINK,NP MECANICA,Desgaste de barra link,Falta de engrase,cualquier subsistema,nuevo (específico)
+MF0515,,CHASIS_ESTRUCTURA,PANTOGRAFO,BARRA LINK,NP MECANICA,Desgaste de barra link,Sobrecarga,cualquier subsistema,nuevo (específico)
+MF0516,,CHASIS_ESTRUCTURA,BALDE,PUNO PANTOGRAFO,NP MECANICA,Desgaste del puño del pantógrafo,Falta de engrase,cualquier subsistema,nuevo (específico)
+MF0517,,CHASIS_ESTRUCTURA,BALDE,PUNO PANTOGRAFO,NP MECANICA,Desgaste del puño del pantógrafo,Impacto,cualquier subsistema,nuevo (específico)
+MF0518,,TREN_DE_POTENCIA,TRANSMISION,NEUTRALIZADOR,NP MECANICA,Neutralizador obstruido,Acumulación de hollín,cualquier subsistema,nuevo (específico)
+MF0519,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,RELAY,NP ELECTRICA,Relé no conmuta,Bobina quemada,cualquier subsistema,nuevo (específico)
+MF0520,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,RELAY,NP ELECTRICA,Relé no conmuta,Contactos sulfatados,cualquier subsistema,nuevo (específico)
+MF0521,,MOTOR_DIESEL,COMBUSTIBLE,PORTA FILTRO,NP MECANICA,Fuga por porta filtro,Sello dañado,cualquier subsistema,nuevo (específico)
+MF0522,,MOTOR_DIESEL,COMBUSTIBLE,PORTA FILTRO,NP MECANICA,Fuga por porta filtro,Fisura,cualquier subsistema,nuevo (específico)
+MF0523,,TREN_DE_POTENCIA,MANDOS_FINALES,ACEITE MANDOS,NP MECANICA,Bajo nivel de aceite de mandos finales,Fuga por sello duo-cone,cualquier subsistema,nuevo (específico)
+MF0524,,TREN_DE_POTENCIA,MANDOS_FINALES,ACEITE MANDOS,NP MECANICA,Bajo nivel de aceite de mandos finales,Tapón suelto,cualquier subsistema,nuevo (específico)
+MF0525,,ELECTRICO,ELECTRICO_GENERAL,ARNES,NP ELECTRICA,Circuito abierto o cortocircuito,Roce,cualquier subsistema,nuevo (específico)
+MF0526,,ELECTRICO,ELECTRICO_GENERAL,ARNES,NP ELECTRICA,Circuito abierto o cortocircuito,Ingreso de agua,cualquier subsistema,nuevo (específico)
+MF0527,,MOTOR_DIESEL,ELECTRICO_MOTOR,ARRANQUE,NP ELECTRICA,Motor no da partida,Motor de partida,cualquier subsistema,nuevo (específico)
+MF0528,,MOTOR_DIESEL,ELECTRICO_MOTOR,ARRANQUE,NP ELECTRICA,Motor no da partida,Batería baja,cualquier subsistema,nuevo (específico)
+MF0529,,AIRE_ACONDICIONADO,ENFRIAMIENTO,AIRE ACONDICIONADO,NP MECANICA,A/C no enfría,Fuga de gas,cualquier subsistema,nuevo (específico)
+MF0530,,AIRE_ACONDICIONADO,ENFRIAMIENTO,AIRE ACONDICIONADO,NP MECANICA,A/C no enfría,Condensador obstruido,cualquier subsistema,nuevo (específico)
+MF0531,,MOTOR_DIESEL,ELECTRICO_MOTOR,BORNES BATERIA,NP ELECTRICA,Mala conexión en bornes,Bornes sulfatados o sueltos,cualquier subsistema,nuevo (específico)
+MF0532,,CHASIS_ESTRUCTURA,CABINA,APOYA BRAZO,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0533,,CHASIS_ESTRUCTURA,CABINA,APOYA BRAZO,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0534,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,BAJA POTENCIA MOTOR,NP MECANICA,Baja potencia de motor,Filtro de aire saturado,cualquier subsistema,nuevo (específico)
+MF0535,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,BAJA POTENCIA MOTOR,NP MECANICA,Baja potencia de motor,Turbo,cualquier subsistema,nuevo (específico)
+MF0536,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,BAJA POTENCIA MOTOR,NP MECANICA,Baja potencia de motor,Inyección deficiente,cualquier subsistema,nuevo (específico)
+MF0537,,CHASIS_ESTRUCTURA,PROTECCIONES,CAPOT,NP MECANICA,Capot dañado o suelto,Impacto,cualquier subsistema,nuevo (específico)
+MF0538,,CHASIS_ESTRUCTURA,PROTECCIONES,CAPOT,NP MECANICA,Capot dañado o suelto,Bisagra o seguro dañado,cualquier subsistema,nuevo (específico)
+MF0539,,MOTOR_DIESEL,COMBUSTIBLE,SENSOR PRESION,NP ELECTRICA,Señal errónea de presión,Sensor dañado,cualquier subsistema,nuevo (específico)
+MF0540,,MOTOR_DIESEL,COMBUSTIBLE,SENSOR PRESION,NP ELECTRICA,Señal errónea de presión,Conector suelto,cualquier subsistema,nuevo (específico)
+MF0541,,MOTOR_DIESEL,LUBRICACION_MOTOR,DUCTOS LUBRICACION,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0542,,MOTOR_DIESEL,LUBRICACION_MOTOR,DUCTOS LUBRICACION,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0543,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,DEPOSITO EXPANSION,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0544,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,DEPOSITO EXPANSION,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0545,,HIDRAULICO,SUMINISTRO_HIDRAULICO,MACHON BOMBA IMPLEMENTO,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0546,,HIDRAULICO,SUMINISTRO_HIDRAULICO,MACHON BOMBA IMPLEMENTO,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0547,,CHASIS_ESTRUCTURA,CABINA,LIMPIA CABINA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0548,,CHASIS_ESTRUCTURA,CAMARAS,CAMARA,NP ELECTRICA,Cámara sin señal,Cable cortado,cualquier subsistema,nuevo (específico)
+MF0549,,CHASIS_ESTRUCTURA,CAMARAS,CAMARA,NP ELECTRICA,Cámara sin señal,Impacto,cualquier subsistema,nuevo (específico)
+MF0550,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ENFRIADORES,NP MECANICA,Sobretemperatura,Enfriador obstruido,cualquier subsistema,nuevo (específico)
+MF0551,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ENFRIADORES,NP MECANICA,Sobretemperatura,Fuga,cualquier subsistema,nuevo (específico)
+MF0552,,MOTOR_DIESEL,COMBUSTIBLE,PORTA FILTRO COMBUSTIBLE,NP MECANICA,Filtro obstruido o saturado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0553,,MOTOR_DIESEL,COMBUSTIBLE,PORTA FILTRO COMBUSTIBLE,NP MECANICA,Filtro obstruido o saturado,Cambio fuera de pauta,cualquier subsistema,nuevo (regla general)
+MF0554,,CHASIS_ESTRUCTURA,ILUMINACION,LUCES,NP ELECTRICA,Luces no encienden,Ampolleta quemada,cualquier subsistema,nuevo (específico)
+MF0555,,CHASIS_ESTRUCTURA,ILUMINACION,LUCES,NP ELECTRICA,Luces no encienden,Cable cortado,cualquier subsistema,nuevo (específico)
+MF0556,,LUBRICACION,ENGRASE,BOMBA ENGRASE,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0557,,LUBRICACION,ENGRASE,BOMBA ENGRASE,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0558,,MOTOR_DIESEL,LUBRICACION_MOTOR,TAPAS VALVULAS,NP MECANICA,Fuga por tapa de válvulas,Empaquetadura dañada,cualquier subsistema,nuevo (específico)
+MF0559,,TREN_DE_POTENCIA,MANDOS_FINALES,SELLOS MANDOS FINALES,NP MECANICA,Fuga de aceite de mando final,Desgaste del sello duo-cone,cualquier subsistema,nuevo (específico)
+MF0560,,TREN_DE_POTENCIA,MANDOS_FINALES,SELLOS MANDOS FINALES,NP MECANICA,Fuga de aceite de mando final,Daño por roca o cable enredado,cualquier subsistema,nuevo (específico)
+MF0561,,MOTOR_DIESEL,COMBUSTIBLE,VALVULAS PASO,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0562,,MOTOR_DIESEL,COMBUSTIBLE,VALVULAS PASO,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0563,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS ALIVIO,NP MECANICA,Presión fuera de rango,Válvula de alivio desregulada o pegada,cualquier subsistema,nuevo (específico)
+MF0564,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ELECTRICAS,NP ELECTRICA,Falla eléctrica,Cable cortado,cualquier subsistema,nuevo (específico)
+MF0565,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ELECTRICAS,NP ELECTRICA,Falla eléctrica,Conector suelto,cualquier subsistema,nuevo (específico)
+MF0566,,AIRE_ACONDICIONADO,ENFRIAMIENTO,EVAPORADOR,NP MECANICA,Pérdida de eficiencia de enfriamiento,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0567,,AIRE_ACONDICIONADO,ENFRIAMIENTO,EVAPORADOR,NP MECANICA,Pérdida de eficiencia de enfriamiento,Fuga,cualquier subsistema,nuevo (regla general)
+MF0568,,CHASIS_ESTRUCTURA,BALDE,BUJES PUNO BALDE,NP MECANICA,Desgaste de bujes,Falta de engrase,cualquier subsistema,nuevo (específico)
+MF0569,,CHASIS_ESTRUCTURA,BALDE,BUJES PUNO BALDE,NP MECANICA,Desgaste de bujes,Contaminación con material,cualquier subsistema,nuevo (específico)
+MF0570,,DIRECCION,DIRECCION_ASISTIDA,JOYSTICK DIRECCION,NP ELECTRICA,Joystick sin respuesta,Desgaste del mecanismo,cualquier subsistema,nuevo (específico)
+MF0571,,DIRECCION,DIRECCION_ASISTIDA,JOYSTICK DIRECCION,NP ELECTRICA,Joystick sin respuesta,Conector dañado,cualquier subsistema,nuevo (específico)
+MF0572,,TREN_DE_POTENCIA,TRANSMISION,LINEAS CARDANICA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0573,,TREN_DE_POTENCIA,TRANSMISION,LINEAS CARDANICA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0574,,TREN_DE_POTENCIA,CONVERTIDOR,PERNOS CONVERTIDOR,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0575,,TREN_DE_POTENCIA,CONVERTIDOR,PERNOS CONVERTIDOR,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0576,,CHASIS_ESTRUCTURA,CABINA,PANTALLA,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0577,,CHASIS_ESTRUCTURA,CABINA,PANTALLA,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0578,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,MOTOR,NP MECANICA,Falla de motor,Sobrecalentamiento,cualquier subsistema,nuevo (específico)
+MF0579,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,MOTOR,NP MECANICA,Falla de motor,Lubricación deficiente,cualquier subsistema,nuevo (específico)
+MF0580,,SUSPENSION,RIDE_CONTROL,ARNES ELECTRICO,NP ELECTRICA,Circuito abierto o cortocircuito,Roce,cualquier subsistema,nuevo (específico)
+MF0581,,SUSPENSION,RIDE_CONTROL,ARNES ELECTRICO,NP ELECTRICA,Circuito abierto o cortocircuito,Ingreso de agua,cualquier subsistema,nuevo (específico)
+MF0582,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CANERIAS LEVANTE,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0583,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CANERIAS LEVANTE,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0584,,AIRE_ACONDICIONADO,ENFRIAMIENTO,CAJON,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0585,,AIRE_ACONDICIONADO,ENFRIAMIENTO,CAJON,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0586,,TREN_DE_POTENCIA,TRANSMISION,NIVEL ACEITE TRANSMISION,NP MECANICA,Bajo nivel o aceite contaminado,Fuga externa,cualquier subsistema,nuevo (regla general)
+MF0587,,TREN_DE_POTENCIA,TRANSMISION,NIVEL ACEITE TRANSMISION,NP MECANICA,Bajo nivel o aceite contaminado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0588,,HIDRAULICO,SUMINISTRO_HIDRAULICO,PERNOS VALVULAS IMPLEMENTO,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0589,,HIDRAULICO,SUMINISTRO_HIDRAULICO,PERNOS VALVULAS IMPLEMENTO,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0590,,CHASIS_ESTRUCTURA,BALDE,PASADORES DELANTERO,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0591,,CHASIS_ESTRUCTURA,BALDE,PASADORES DELANTERO,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0592,,TREN_DE_POTENCIA,TRANSMISION,MARCHAS TRANSMISION,NP MECANICA,Síntoma reportado sin componente definido,Por diagnosticar,cualquier subsistema,nuevo (regla general)
+MF0593,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE POTENCIA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0594,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE POTENCIA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0595,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,KIT POTENCIA,NP MECANICA,Síntoma reportado sin componente definido,Por diagnosticar,cualquier subsistema,nuevo (regla general)
+MF0596,,SUSPENSION,RIDE_CONTROL,SENSOR INDUCTIVO,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0597,,SUSPENSION,RIDE_CONTROL,SENSOR INDUCTIVO,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0598,,TREN_DE_POTENCIA,TRANSMISION,BOBINA,NP ELECTRICA,Bobina quemada,Sobrevoltaje,cualquier subsistema,nuevo (específico)
+MF0599,,TREN_DE_POTENCIA,TRANSMISION,BOBINA,NP ELECTRICA,Bobina quemada,Humedad,cualquier subsistema,nuevo (específico)
+MF0600,,MOTOR_DIESEL,TURBO_COMPRESOR,CARCAZA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0601,,MOTOR_DIESEL,TURBO_COMPRESOR,CARCAZA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0602,,SUSPENSION,RIDE_CONTROL,VALVULAS SELECTORA,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0603,,SUSPENSION,RIDE_CONTROL,VALVULAS SELECTORA,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0604,,HIDRAULICO,GENERAL,SUMINISTRO HIDRAULICO,NP MECANICA,Falla del suministro hidráulico,Fuga,cualquier subsistema,nuevo (específico)
+MF0605,,HIDRAULICO,GENERAL,SUMINISTRO HIDRAULICO,NP MECANICA,Falla del suministro hidráulico,Bomba,cualquier subsistema,nuevo (específico)
+MF0606,,DIRECCION,DIRECCION_ASISTIDA,VALVULAS CONTROL DIRECCION,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0607,,DIRECCION,DIRECCION_ASISTIDA,VALVULAS CONTROL DIRECCION,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0608,,CHASIS_ESTRUCTURA,PANTOGRAFO,CILINDRO,NP MECANICA,Fuga o pérdida de fuerza del cilindro,Sellos gastados,cualquier subsistema,nuevo (específico)
+MF0609,,CHASIS_ESTRUCTURA,PANTOGRAFO,CILINDRO,NP MECANICA,Fuga o pérdida de fuerza del cilindro,Vástago dañado,cualquier subsistema,nuevo (específico)
+MF0610,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ARNES SISTEMA FRENO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0611,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ARNES SISTEMA FRENO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0612,,MOTOR_DIESEL,ELECTRICO_MOTOR,AISLADOR BATERIAS,NP ELECTRICA,Sin carga o sin partida,Componente eléctrico dañado,cualquier subsistema,nuevo (regla general)
+MF0613,,MOTOR_DIESEL,ELECTRICO_MOTOR,AISLADOR BATERIAS,NP ELECTRICA,Sin carga o sin partida,Conexión floja,cualquier subsistema,nuevo (regla general)
+MF0614,,FRENOS,SUMINISTRO_FRENOS,BOMBA FRENO,NP MECANICA,Baja presión de frenos,Desgaste interno de la bomba,cualquier subsistema,nuevo (específico)
+MF0615,,CHASIS_ESTRUCTURA,CABINA,SOPORTES OREJA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0616,,CHASIS_ESTRUCTURA,CABINA,SOPORTES OREJA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0617,,HIDRAULICO,CILINDRO_VOLTEO,SELLOS CILINDRO VOLTEO,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF0618,,HIDRAULICO,CILINDRO_VOLTEO,SELLOS CILINDRO VOLTEO,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF0619,,CHASIS_ESTRUCTURA,ILUMINACION,ESTRUCTURA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0620,,CHASIS_ESTRUCTURA,ILUMINACION,ESTRUCTURA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0621,,AIRE_ACONDICIONADO,ENFRIAMIENTO,C,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0622,,CHASIS_ESTRUCTURA,CABINA,ONE MINE,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0623,,CHASIS_ESTRUCTURA,CABINA,ONE MINE,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0624,,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,BASE,NP MECANICA,Base suelta o fisurada,Vibración,cualquier subsistema,nuevo (específico)
+MF0625,,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,BASE,NP MECANICA,Base suelta o fisurada,Pernos sueltos,cualquier subsistema,nuevo (específico)
+MF0626,,CHASIS_ESTRUCTURA,PROTECCIONES,CAMPANA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0627,,CHASIS_ESTRUCTURA,PROTECCIONES,CAMPANA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0628,,TREN_DE_POTENCIA,TRANSMISION,SENSOR PRESION TRANSMISION,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0629,,TREN_DE_POTENCIA,TRANSMISION,SENSOR PRESION TRANSMISION,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0630,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ENFRIADORES LATERALES,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0631,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ENFRIADORES LATERALES,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF0632,,TREN_DE_POTENCIA,DIFERENCIALES,TAPAS EJE OSCILANTE,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF0633,,TREN_DE_POTENCIA,DIFERENCIALES,TAPAS EJE OSCILANTE,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF0634,,TREN_DE_POTENCIA,TRANSMISION,ECM TRANSMISION,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0635,,TREN_DE_POTENCIA,TRANSMISION,ECM TRANSMISION,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0636,,CHASIS_ESTRUCTURA,CABINA,SOPORTES CABINA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0637,,CHASIS_ESTRUCTURA,CABINA,SOPORTES CABINA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0638,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SELLOS CILINDRO,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF0639,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SELLOS CILINDRO,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF0640,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ESTANQUE HIDRAULICO,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0641,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ESTANQUE HIDRAULICO,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0642,,ELECTRICO,ELECTRICO_GENERAL,FRONT FRAME ELEC,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0643,,CHASIS_ESTRUCTURA,BALDE,PUNO BALDE,NP MECANICA,Desgaste o fisura,Abrasión e impacto,cualquier subsistema,nuevo (regla general)
+MF0644,,CHASIS_ESTRUCTURA,BALDE,PUNO BALDE,NP MECANICA,Desgaste o fisura,Falta de engrase,cualquier subsistema,nuevo (regla general)
+MF0645,,CHASIS_ESTRUCTURA,PANTOGRAFO,CAIDA PANTOGRAFO,NP MECANICA,Desgaste o fisura,Abrasión e impacto,cualquier subsistema,nuevo (regla general)
+MF0646,,CHASIS_ESTRUCTURA,PANTOGRAFO,CAIDA PANTOGRAFO,NP MECANICA,Desgaste o fisura,Falta de engrase,cualquier subsistema,nuevo (regla general)
+MF0647,,ELECTRICO,ELECTRICO_GENERAL,MODULO DELANTERO,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0648,,ELECTRICO,ELECTRICO_GENERAL,MODULO DELANTERO,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0649,,MOTOR_DIESEL,COMBUSTIBLE,BOMBA COMBUSTIBLE,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0650,,MOTOR_DIESEL,COMBUSTIBLE,BOMBA COMBUSTIBLE,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0651,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,PERNOS ARTICULACION CENTRAL,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0652,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,PERNOS ARTICULACION CENTRAL,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0653,,CHASIS_ESTRUCTURA,CABINA,BOTONERAS,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0654,,CHASIS_ESTRUCTURA,CABINA,BOTONERAS,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0655,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,PASADORES INFERIOR,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0656,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,PASADORES INFERIOR,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0657,,CHASIS_ESTRUCTURA,CABINA,VCM,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0658,,CHASIS_ESTRUCTURA,CABINA,VCM,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0659,,SUSPENSION,RIDE_CONTROL,CONECTORES HIDRAULICO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0660,,SUSPENSION,RIDE_CONTROL,CONECTORES HIDRAULICO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0661,,TREN_DE_POTENCIA,MANDOS_FINALES,ACEITE MANDOS FINALES,NP MECANICA,Bajo nivel o aceite contaminado,Fuga externa,cualquier subsistema,nuevo (regla general)
+MF0662,,TREN_DE_POTENCIA,MANDOS_FINALES,ACEITE MANDOS FINALES,NP MECANICA,Bajo nivel o aceite contaminado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0663,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS PILOTAJE,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0664,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS PILOTAJE,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0665,,TREN_DE_POTENCIA,TRANSMISION,PERNOS TRANSMISION,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0666,,TREN_DE_POTENCIA,TRANSMISION,PERNOS TRANSMISION,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0667,,FRENOS,SUMINISTRO_FRENOS,NIPLE FRENO,NP MECANICA,Fuga u holgura en unión,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0668,,FRENOS,SUMINISTRO_FRENOS,NIPLE FRENO,NP MECANICA,Fuga u holgura en unión,Pernos sueltos,cualquier subsistema,nuevo (regla general)
+MF0669,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,INYECTORES,NP MECANICA,Inyección deficiente,Obstrucción,cualquier subsistema,nuevo (regla general)
+MF0670,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,INYECTORES,NP MECANICA,Inyección deficiente,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0671,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,MANGUITOS,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0672,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,MANGUITOS,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0673,,TREN_DE_POTENCIA,DIFERENCIALES,PERNOS EJE OSCILANTE,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0674,,TREN_DE_POTENCIA,DIFERENCIALES,PERNOS EJE OSCILANTE,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0675,,MOTOR_DIESEL,COMBUSTIBLE,SENSOR NIVEL,NP MECANICA,Bajo nivel o aceite contaminado,Fuga externa,cualquier subsistema,nuevo (regla general)
+MF0676,,MOTOR_DIESEL,COMBUSTIBLE,SENSOR NIVEL,NP MECANICA,Bajo nivel o aceite contaminado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0677,,TREN_DE_POTENCIA,TRANSMISION,BOBINA TRANSMISION,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0678,,TREN_DE_POTENCIA,TRANSMISION,ARNES TRANSMISION,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0679,,TREN_DE_POTENCIA,TRANSMISION,ARNES TRANSMISION,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0680,,FRENOS,ELECTRICO_FRENOS,ARNES PARQUEO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0681,,FRENOS,ELECTRICO_FRENOS,ARNES PARQUEO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0682,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,FAN VENTILADOR,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0683,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,FAN VENTILADOR,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF0684,,TREN_DE_POTENCIA,DIFERENCIALES,EJE TRASERO,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF0685,,TREN_DE_POTENCIA,DIFERENCIALES,EJE TRASERO,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF0686,,ELECTRICO,ELECTRICO_GENERAL,ARNES ECM,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0687,,ELECTRICO,ELECTRICO_GENERAL,ARNES ECM,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0688,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ARNES JOYSTICK,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0689,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ARNES JOYSTICK,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0690,,CHASIS_ESTRUCTURA,BALDE,COLLET BALDE,NP MECANICA,Desgaste o fisura,Abrasión e impacto,cualquier subsistema,nuevo (regla general)
+MF0691,,CHASIS_ESTRUCTURA,BALDE,COLLET BALDE,NP MECANICA,Desgaste o fisura,Falta de engrase,cualquier subsistema,nuevo (regla general)
+MF0692,,TREN_DE_POTENCIA,TRANSMISION,PROBLEMA MARCHAS,NP MECANICA,Síntoma reportado sin componente definido,Por diagnosticar,cualquier subsistema,nuevo (regla general)
+MF0693,,HIDRAULICO,SUMINISTRO_HIDRAULICO,LINEAS ENFRIAMIENTO HIDRAULICO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0694,,HIDRAULICO,SUMINISTRO_HIDRAULICO,LINEAS ENFRIAMIENTO HIDRAULICO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0695,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,LINEAS,NP MECANICA,Fuga o rotura de línea,Roce,cualquier subsistema,nuevo (específico)
+MF0696,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,LINEAS,NP MECANICA,Fuga o rotura de línea,Conexión suelta,cualquier subsistema,nuevo (específico)
+MF0697,,ELECTRICO,ELECTRICO_GENERAL,ARNES CABINA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0698,,ELECTRICO,ELECTRICO_GENERAL,ARNES CABINA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0699,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,EJE CARDAN,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF0700,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,EJE CARDAN,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF0701,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS CUT IN CUT OUT,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0702,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS CUT IN CUT OUT,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0703,,HIDRAULICO,SUMINISTRO_HIDRAULICO,FILTRO HIDRAULICO,NP MECANICA,Filtro obstruido o saturado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0704,,HIDRAULICO,SUMINISTRO_HIDRAULICO,FILTRO HIDRAULICO,NP MECANICA,Filtro obstruido o saturado,Cambio fuera de pauta,cualquier subsistema,nuevo (regla general)
+MF0705,,CHASIS_ESTRUCTURA,BARANDAS,BARANDA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0706,,CHASIS_ESTRUCTURA,BARANDAS,BARANDA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0707,,HIDRAULICO,CILINDRO_DIRECCION,CANERIAS DIRECCION,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0708,,HIDRAULICO,CILINDRO_DIRECCION,CANERIAS DIRECCION,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0709,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ELECTROVALVULAS PILOTAJE,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0710,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ELECTROVALVULAS PILOTAJE,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0711,,CHASIS_ESTRUCTURA,BALDE,TOPES,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0712,,CHASIS_ESTRUCTURA,BALDE,TOPES,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0713,,TREN_DE_POTENCIA,DIFERENCIALES,MACHON DELANTERO,NP MECANICA,Fuga u holgura en unión,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0714,,TREN_DE_POTENCIA,DIFERENCIALES,MACHON DELANTERO,NP MECANICA,Fuga u holgura en unión,Pernos sueltos,cualquier subsistema,nuevo (regla general)
+MF0715,,HIDRAULICO,CILINDRO_LEVANTE,CANERIAS CILINDRO LEVANTE,NP MECANICA,Fuga o pérdida de fuerza,Sellos gastados,cualquier subsistema,nuevo (regla general)
+MF0716,,HIDRAULICO,CILINDRO_LEVANTE,CANERIAS CILINDRO LEVANTE,NP MECANICA,Fuga o pérdida de fuerza,Pérdida de precarga,cualquier subsistema,nuevo (regla general)
+MF0717,,CHASIS_ESTRUCTURA,CABINA,CHAPA PUERTA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0718,,CHASIS_ESTRUCTURA,CABINA,CHAPA PUERTA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0719,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ENFRIADOR MOTOR,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0720,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ENFRIADOR MOTOR,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF0721,,SUSPENSION,RIDE_CONTROL,ARNES RIDE CONTROL,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0722,,SUSPENSION,RIDE_CONTROL,ARNES RIDE CONTROL,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0723,,SUSPENSION,RIDE_CONTROL,CANERIAS RIDE CONTROL,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0724,,SUSPENSION,RIDE_CONTROL,CANERIAS RIDE CONTROL,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0725,,AIRE_ACONDICIONADO,ENFRIAMIENTO,MOTOR A/C,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0726,,CHASIS_ESTRUCTURA,PROTECCIONES,PROTECCIONES CARDAN,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF0727,,CHASIS_ESTRUCTURA,PROTECCIONES,PROTECCIONES CARDAN,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF0728,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE BATERIA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0729,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE BATERIA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0730,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,LIMPIA RADIADOR,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0731,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,LIMPIA RADIADOR,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF0732,,CHASIS_ESTRUCTURA,CABINA,JOYSTICK QUEBRADO,NP ELECTRICA,Mando sin respuesta,Desgaste del mecanismo,cualquier subsistema,nuevo (regla general)
+MF0733,,CHASIS_ESTRUCTURA,CABINA,JOYSTICK QUEBRADO,NP ELECTRICA,Mando sin respuesta,Conector dañado,cualquier subsistema,nuevo (regla general)
+MF0734,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA PILOTAJE,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0735,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA PILOTAJE,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0736,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,BOMBA VENTILADOR,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0737,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,BOMBA VENTILADOR,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0738,,LUBRICACION,ENGRASE,INYECTORES GRASA,NP MECANICA,Inyección deficiente,Obstrucción,cualquier subsistema,nuevo (regla general)
+MF0739,,LUBRICACION,ENGRASE,INYECTORES GRASA,NP MECANICA,Inyección deficiente,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0740,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CANERIAS CILINDRO VOLTEO,NP MECANICA,Fuga o pérdida de fuerza,Sellos gastados,cualquier subsistema,nuevo (regla general)
+MF0741,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CANERIAS CILINDRO VOLTEO,NP MECANICA,Fuga o pérdida de fuerza,Pérdida de precarga,cualquier subsistema,nuevo (regla general)
+MF0742,,CHASIS_ESTRUCTURA,BALDE,PERNOS BALDE,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0743,,CHASIS_ESTRUCTURA,BALDE,PERNOS BALDE,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0744,,HIDRAULICO,CILINDRO_LEVANTE,SELLOS CILINDRO LEVANTE,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF0745,,HIDRAULICO,CILINDRO_LEVANTE,SELLOS CILINDRO LEVANTE,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF0746,,ELECTRICO,ELECTRICO_GENERAL,SENSOR NOX,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0747,,ELECTRICO,ELECTRICO_GENERAL,SENSOR NOX,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0748,,CHASIS_ESTRUCTURA,CABINA,AMORTIGUADORES,NP MECANICA,Amortiguador sin efecto,Fuga interna,cualquier subsistema,nuevo (regla general)
+MF0749,,CHASIS_ESTRUCTURA,CABINA,AMORTIGUADORES,NP MECANICA,Amortiguador sin efecto,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0750,,HIDRAULICO,CILINDRO_LEVANTE,FLANGES,NP MECANICA,Fuga u holgura en unión,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0751,,HIDRAULICO,CILINDRO_LEVANTE,FLANGES,NP MECANICA,Fuga u holgura en unión,Pernos sueltos,cualquier subsistema,nuevo (regla general)
+MF0752,,AIRE_ACONDICIONADO,ENFRIAMIENTO,CAJON A/C,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0753,,AIRE_ACONDICIONADO,ENFRIAMIENTO,CAJON A/C,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0754,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERNOS CARDAN TRASERO,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0755,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERNOS CARDAN TRASERO,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0756,,TREN_DE_POTENCIA,TRANSMISION,MOUNTING TRANSMISION,NP MECANICA,Fuga u holgura en unión,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0757,,TREN_DE_POTENCIA,TRANSMISION,MOUNTING TRANSMISION,NP MECANICA,Fuga u holgura en unión,Pernos sueltos,cualquier subsistema,nuevo (regla general)
+MF0758,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,BOMBA,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (específico)
+MF0759,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,BOMBA,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (específico)
+MF0760,,CHASIS_ESTRUCTURA,PANTOGRAFO,PERNOS PASADORES BIELA,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0761,,CHASIS_ESTRUCTURA,PANTOGRAFO,PERNOS PASADORES BIELA,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0762,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERNOS LINEAS CARDANICA,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0763,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERNOS LINEAS CARDANICA,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0764,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ACEITE HCO,NP MECANICA,Bajo nivel o aceite contaminado,Fuga externa,cualquier subsistema,nuevo (regla general)
+MF0765,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ACEITE HCO,NP MECANICA,Bajo nivel o aceite contaminado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0766,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,MANGUITO BOMBA,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0767,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,MANGUITO BOMBA,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0768,,LUBRICACION,ENGRASE,LUBRICACION,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0769,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA LEVANTE VOLTEO,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0770,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BOMBA LEVANTE VOLTEO,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0771,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS CONTROL IMPLEMENTO,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0772,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS CONTROL IMPLEMENTO,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0773,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS LEVANTE,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0774,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS LEVANTE,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0775,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ENFRIAMIENTO,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0776,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ENFRIAMIENTO,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF0777,,SUSPENSION,RIDE_CONTROL,VALVULAS CARGA ACUMULADOR,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0778,,SUSPENSION,RIDE_CONTROL,VALVULAS CARGA ACUMULADOR,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0779,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,YOKE,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF0780,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,YOKE,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF0781,,TREN_DE_POTENCIA,DIFERENCIALES,TAPON,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0782,,TREN_DE_POTENCIA,DIFERENCIALES,TAPON,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0783,,CHASIS_ESTRUCTURA,BARANDAS,ESCALA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0784,,CHASIS_ESTRUCTURA,BARANDAS,ESCALA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0785,,MOTOR_DIESEL,ELECTRICO_MOTOR,SWITCH STARTER,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0786,,MOTOR_DIESEL,ELECTRICO_MOTOR,SWITCH STARTER,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0787,,TREN_DE_POTENCIA,TRANSMISION,SOPORTES CARDAN,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF0788,,TREN_DE_POTENCIA,TRANSMISION,SOPORTES CARDAN,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF0789,,TREN_DE_POTENCIA,TRANSMISION,CANERIAS TRANSMISION,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0790,,TREN_DE_POTENCIA,TRANSMISION,CANERIAS TRANSMISION,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0791,,CHASIS_ESTRUCTURA,CAMARAS,CAMARA RETROCESO,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0792,,CHASIS_ESTRUCTURA,CAMARAS,CAMARA RETROCESO,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0793,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BLOCK RIDE CONTROL,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0794,,NEUMATICOS,MEDICION_DE_RODADO,RODADO,NP MECANICA,Corte o desgaste de neumático,Condición del piso,cualquier subsistema,nuevo (regla general)
+MF0795,,NEUMATICOS,MEDICION_DE_RODADO,RODADO,NP MECANICA,Corte o desgaste de neumático,Presión incorrecta,cualquier subsistema,nuevo (regla general)
+MF0796,,TREN_DE_POTENCIA,DIFERENCIALES,RESPIRADERO,NP MECANICA,Respiradero obstruido,Polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0797,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,RELAY CABINA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0798,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,RELAY CABINA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0799,,DIRECCION,DIRECCION_ASISTIDA,PROBLEMA DIRECCION,NP MECANICA,Síntoma reportado sin componente definido,Por diagnosticar,cualquier subsistema,nuevo (regla general)
+MF0800,,FRENOS,FRENOS_DE_EMERGENCIA,BOMBA PILOTO FRENOS,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0801,,FRENOS,FRENOS_DE_EMERGENCIA,BOMBA PILOTO FRENOS,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0802,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,MOTOR HIDRAULICO FAN,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0803,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,MOTOR HIDRAULICO FAN,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF0804,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,AFTERCOOLER,NP MECANICA,Pérdida de eficiencia de enfriamiento,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0805,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,AFTERCOOLER,NP MECANICA,Pérdida de eficiencia de enfriamiento,Fuga,cualquier subsistema,nuevo (regla general)
+MF0806,,ELECTRICO,ELECTRICO_GENERAL,AISLADOR MAGNETICO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0807,,LUBRICACION,ENGRASE,DEPOSITO GRASA,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0808,,LUBRICACION,ENGRASE,DEPOSITO GRASA,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0809,,ELECTRICO,ELECTRICO_GENERAL,MODULO,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0810,,ELECTRICO,ELECTRICO_GENERAL,MODULO,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0811,,TREN_DE_POTENCIA,TRANSMISION,MARCHAS,NP MECANICA,Síntoma reportado sin componente definido,Por diagnosticar,cualquier subsistema,nuevo (regla general)
+MF0812,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,POTENCIA MOTOR,NP MECANICA,Síntoma reportado sin componente definido,Por diagnosticar,cualquier subsistema,nuevo (regla general)
+MF0813,,TREN_DE_POTENCIA,DIFERENCIALES,MACHON,NP MECANICA,Fuga u holgura en unión,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0814,,TREN_DE_POTENCIA,DIFERENCIALES,MACHON,NP MECANICA,Fuga u holgura en unión,Pernos sueltos,cualquier subsistema,nuevo (regla general)
+MF0815,,FRENOS,SUMINISTRO_FRENOS,VALVULAS CARGA FRENO,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0816,,FRENOS,SUMINISTRO_FRENOS,VALVULAS CARGA FRENO,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0817,,CHASIS_ESTRUCTURA,CABINA,PERNOS CABINA,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0818,,CHASIS_ESTRUCTURA,CABINA,PERNOS CABINA,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0819,,MOTOR_DIESEL,LUBRICACION_MOTOR,BOMBA ACEITE,NP MECANICA,Bajo nivel o aceite contaminado,Fuga externa,cualquier subsistema,nuevo (regla general)
+MF0820,,MOTOR_DIESEL,LUBRICACION_MOTOR,BOMBA ACEITE,NP MECANICA,Bajo nivel o aceite contaminado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0821,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,CORREA BOMBA AGUA,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0822,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,CORREA BOMBA AGUA,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0823,,MOTOR_DIESEL,COMBUSTIBLE,REGULADOR PRESION,NP MECANICA,Presión fuera de rango,Componente desregulado,cualquier subsistema,nuevo (regla general)
+MF0824,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERNOS CARDAN CENTRAL,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0825,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERNOS CARDAN CENTRAL,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0826,,TREN_DE_POTENCIA,TRANSMISION,JOYSTICK TRANSMISION,NP ELECTRICA,Mando sin respuesta,Desgaste del mecanismo,cualquier subsistema,nuevo (regla general)
+MF0827,,TREN_DE_POTENCIA,TRANSMISION,JOYSTICK TRANSMISION,NP ELECTRICA,Mando sin respuesta,Conector dañado,cualquier subsistema,nuevo (regla general)
+MF0828,,MOTOR_DIESEL,ELECTRICO_MOTOR,MODULO FRONT,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0829,,MOTOR_DIESEL,ELECTRICO_MOTOR,MODULO FRONT,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0830,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERNOS CARDAN FLOTANTE,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0831,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERNOS CARDAN FLOTANTE,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0832,,TREN_DE_POTENCIA,DIFERENCIALES,PERIFERICOS DIFERENCIAL,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF0833,,TREN_DE_POTENCIA,DIFERENCIALES,PERIFERICOS DIFERENCIAL,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF0834,,CHASIS_ESTRUCTURA,PROTECCIONES,PROTECCIONES CILINDRO VOLTEO,NP MECANICA,Fuga o pérdida de fuerza,Sellos gastados,cualquier subsistema,nuevo (regla general)
+MF0835,,CHASIS_ESTRUCTURA,PROTECCIONES,PROTECCIONES CILINDRO VOLTEO,NP MECANICA,Fuga o pérdida de fuerza,Pérdida de precarga,cualquier subsistema,nuevo (regla general)
+MF0836,,CHASIS_ESTRUCTURA,PROTECCIONES,PROTECCIONES CARDAN FLOTANTE,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF0837,,CHASIS_ESTRUCTURA,PROTECCIONES,PROTECCIONES CARDAN FLOTANTE,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF0838,,HIDRAULICO,SUMINISTRO_HIDRAULICO,PRESION,NP MECANICA,Presión fuera de rango,Fuga,cualquier subsistema,nuevo (específico)
+MF0839,,HIDRAULICO,SUMINISTRO_HIDRAULICO,PRESION,NP MECANICA,Presión fuera de rango,Componente desregulado,cualquier subsistema,nuevo (específico)
+MF0840,,HIDRAULICO,CILINDRO_LEVANTE,PASADORES CILINDRO VOLTEO,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0841,,HIDRAULICO,CILINDRO_LEVANTE,PASADORES CILINDRO VOLTEO,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0842,,TREN_DE_POTENCIA,CONVERTIDOR,CORTE PERNOS CONVERTIDOR,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0843,,TREN_DE_POTENCIA,CONVERTIDOR,CORTE PERNOS CONVERTIDOR,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0844,,MOTOR_DIESEL,LUBRICACION_MOTOR,VARILLA NIVEL,NP MECANICA,Bajo nivel o aceite contaminado,Fuga externa,cualquier subsistema,nuevo (regla general)
+MF0845,,MOTOR_DIESEL,LUBRICACION_MOTOR,VARILLA NIVEL,NP MECANICA,Bajo nivel o aceite contaminado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0846,,LUBRICACION,ENGRASE,BOMBA GRASA,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0847,,LUBRICACION,ENGRASE,BOMBA GRASA,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0848,,TREN_DE_POTENCIA,TRANSMISION,RETIRO EQUIPO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0849,,CHASIS_ESTRUCTURA,PROTECCIONES,REJILLA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0850,,HIDRAULICO,SUMINISTRO_HIDRAULICO,RETENES CILINDRO VOLTEO,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF0851,,HIDRAULICO,SUMINISTRO_HIDRAULICO,RETENES CILINDRO VOLTEO,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF0852,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN CORTO,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF0853,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN CORTO,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF0854,,TREN_DE_POTENCIA,TRANSMISION,ASESOR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0855,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SISTEMA IMPLEMENTO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0856,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,BALANCIN,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0857,,TREN_DE_POTENCIA,TRANSMISION,SELECTOR MARCHAS,NP MECANICA,Síntoma reportado sin componente definido,Por diagnosticar,cualquier subsistema,nuevo (regla general)
+MF0858,,ELECTRICO,ELECTRICO_GENERAL,BOCINA,NP ELECTRICA,No funciona (señalización),Impacto,cualquier subsistema,nuevo (regla general)
+MF0859,,ELECTRICO,ELECTRICO_GENERAL,BOCINA,NP ELECTRICA,No funciona (señalización),Falla de alimentación,cualquier subsistema,nuevo (regla general)
+MF0860,,FRENOS,FRENO_DE_SERVICIO,FRENO SERVICIO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0861,,TREN_DE_POTENCIA,DIFERENCIALES,FILTRO ENFRIAMIENTO EJES,NP MECANICA,Filtro obstruido o saturado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0862,,TREN_DE_POTENCIA,DIFERENCIALES,FILTRO ENFRIAMIENTO EJES,NP MECANICA,Filtro obstruido o saturado,Cambio fuera de pauta,cualquier subsistema,nuevo (regla general)
+MF0863,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ARTICULACION CENTRAL SELLOS CIVO,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF0864,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ARTICULACION CENTRAL SELLOS CIVO,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF0865,,HIDRAULICO,SUMINISTRO_HIDRAULICO,TAPAS ESTANQUE HIDRAULICO,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0866,,HIDRAULICO,SUMINISTRO_HIDRAULICO,TAPAS ESTANQUE HIDRAULICO,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0867,,HIDRAULICO,SUMINISTRO_HIDRAULICO,TAPAS ESTANQUE,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0868,,HIDRAULICO,SUMINISTRO_HIDRAULICO,TAPAS ESTANQUE,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0869,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ACUMULADORES,NP MECANICA,Fuga o pérdida de fuerza,Sellos gastados,cualquier subsistema,nuevo (regla general)
+MF0870,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ACUMULADORES,NP MECANICA,Fuga o pérdida de fuerza,Pérdida de precarga,cualquier subsistema,nuevo (regla general)
+MF0871,,LUBRICACION,ENGRASE,ACOPLES,NP MECANICA,Fuga u holgura en unión,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0872,,LUBRICACION,ENGRASE,ACOPLES,NP MECANICA,Fuga u holgura en unión,Pernos sueltos,cualquier subsistema,nuevo (regla general)
+MF0873,,MOTOR_DIESEL,LUBRICACION_MOTOR,CARCASA DISTRIBUCION,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0874,,MOTOR_DIESEL,LUBRICACION_MOTOR,CARCASA DISTRIBUCION,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0875,,CHASIS_ESTRUCTURA,CABINA,ACC CABINA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0876,,AIRE_ACONDICIONADO,ENFRIAMIENTO,CONDENSADOR A/C,NP MECANICA,Pérdida de eficiencia de enfriamiento,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0877,,AIRE_ACONDICIONADO,ENFRIAMIENTO,CONDENSADOR A/C,NP MECANICA,Pérdida de eficiencia de enfriamiento,Fuga,cualquier subsistema,nuevo (regla general)
+MF0878,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS CONTROL FRENO,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0879,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS CONTROL FRENO,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0880,,AIRE_ACONDICIONADO,ELECTRICO_AC,CIRCUITO A/C,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0881,,CHASIS_ESTRUCTURA,CABINA,MODULO LUCES,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0882,,CHASIS_ESTRUCTURA,CABINA,MODULO LUCES,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0883,,ELECTRICO,ELECTRICO_GENERAL,MOTOR BOMBA HIDRAULICO,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0884,,ELECTRICO,ELECTRICO_GENERAL,MOTOR BOMBA HIDRAULICO,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0885,,HIDRAULICO,SUMINISTRO_HIDRAULICO,MOTOR HIDRAULICO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0886,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,TABLERO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0887,,HIDRAULICO,SUMINISTRO_HIDRAULICO,TOMA MUESTRA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0888,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CONECTORES ELECTRICO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0889,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CONECTORES ELECTRICO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0890,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,TENSORES,NP MECANICA,Corte o deslizamiento de correa,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0891,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,TENSORES,NP MECANICA,Corte o deslizamiento de correa,Tensión incorrecta,cualquier subsistema,nuevo (regla general)
+MF0892,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,JUNTA,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF0893,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,JUNTA,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF0894,,ELECTRICO,ELECTRICO_GENERAL,CAJA X3056,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0895,,CHASIS_ESTRUCTURA,CABINA,PERIFERICOS MOTOR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0896,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,LIMPIA EQUIPO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0897,,TREN_DE_POTENCIA,TRANSMISION,PERIFERICOS TRANSMISION,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0898,,TREN_DE_POTENCIA,TRANSMISION,SENSOR TRANSMISION,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0899,,TREN_DE_POTENCIA,TRANSMISION,SENSOR TRANSMISION,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0900,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,SOBRE TEMPERATURA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0901,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,SOLENOIDE CABINA,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0902,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,SOLENOIDE CABINA,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0903,,ELECTRICO,ELECTRICO_GENERAL,SIN ENERGIA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0904,,MOTOR_DIESEL,CAMBIO_MOTOR_DIESEL,ARMADO PERIFERICOS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0905,,CHASIS_ESTRUCTURA,CABINA,PISADERA S,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0906,,MOTOR_DIESEL,LUBRICACION_MOTOR,BOMBA ENFRIAMIENTO,NP MECANICA,Pérdida de caudal o presión,Desgaste interno,cualquier subsistema,nuevo (regla general)
+MF0907,,MOTOR_DIESEL,LUBRICACION_MOTOR,BOMBA ENFRIAMIENTO,NP MECANICA,Pérdida de caudal o presión,Cavitación,cualquier subsistema,nuevo (regla general)
+MF0908,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CANERIAS HIDRAULICO,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0909,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CANERIAS HIDRAULICO,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0910,,MOTOR_DIESEL,ELECTRICO_MOTOR,RELAY MAGNETICO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0911,,MOTOR_DIESEL,ELECTRICO_MOTOR,RELAY MAGNETICO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0912,,HIDRAULICO,CILINDRO_VOLTEO,BIELA VOLTEO DESGASTADA,NP MECANICA,Desgaste o fisura,Abrasión e impacto,cualquier subsistema,nuevo (regla general)
+MF0913,,HIDRAULICO,CILINDRO_VOLTEO,BIELA VOLTEO DESGASTADA,NP MECANICA,Desgaste o fisura,Falta de engrase,cualquier subsistema,nuevo (regla general)
+MF0914,,MOTOR_DIESEL,TURBO_COMPRESOR,PROTECCIONES TERMICA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0915,,MOTOR_DIESEL,TURBO_COMPRESOR,PROTECCIONES TERMICA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0916,,HIDRAULICO,CILINDRO_VOLTEO,SENSOR CILINDRO VOLTEO,NP MECANICA,Fuga o pérdida de fuerza,Sellos gastados,cualquier subsistema,nuevo (regla general)
+MF0917,,HIDRAULICO,CILINDRO_VOLTEO,SENSOR CILINDRO VOLTEO,NP MECANICA,Fuga o pérdida de fuerza,Pérdida de precarga,cualquier subsistema,nuevo (regla general)
+MF0918,,FRENOS,SUMINISTRO_FRENOS,SENSOR FRENOS,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0919,,FRENOS,SUMINISTRO_FRENOS,SENSOR FRENOS,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0920,,ELECTRICO,ELECTRICO_GENERAL,CHAPA CONTACTO,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0921,,ELECTRICO,ELECTRICO_GENERAL,CHAPA CONTACTO,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0922,,MOTOR_DIESEL,COMBUSTIBLE,SENSOR COMBUSTIBLE,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF0923,,MOTOR_DIESEL,COMBUSTIBLE,SENSOR COMBUSTIBLE,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF0924,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SELLOS BOMBA PILOTAJE,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF0925,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SELLOS BOMBA PILOTAJE,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF0926,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,BAJA POTENCIA,NP MECANICA,Síntoma reportado sin componente definido,Por diagnosticar,cualquier subsistema,nuevo (regla general)
+MF0927,,HIDRAULICO,SUMINISTRO_HIDRAULICO,REDUCTOR JIC,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0928,,HIDRAULICO,SUMINISTRO_HIDRAULICO,REDUCTOR JIC,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0929,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,RETIRO EQUIPO TALLER,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0930,,CHASIS_ESTRUCTURA,BALDE,RETIRO MARINA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0931,,MOTOR_DIESEL,LUBRICACION_MOTOR,PUNTOS CALIENTES,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0932,,MOTOR_DIESEL,COMBUSTIBLE,CEBADOR PORTA FLITRO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0933,,HIDRAULICO,SUMINISTRO_HIDRAULICO,RETENES,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF0934,,HIDRAULICO,SUMINISTRO_HIDRAULICO,RETENES,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF0935,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN SUPERIOR,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF0936,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN SUPERIOR,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF0937,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLE CORTA CORRIENTE,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0938,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLE CORTA CORRIENTE,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0939,,FRENOS,ELECTRICO_FRENOS,VALVULAS PROPORCIONAL,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0940,,FRENOS,ELECTRICO_FRENOS,VALVULAS PROPORCIONAL,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0941,,CHASIS_ESTRUCTURA,CABINA,MANILLA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0942,,TREN_DE_POTENCIA,DIFERENCIALES,TAPON DRENAJE,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0943,,TREN_DE_POTENCIA,DIFERENCIALES,TAPON DRENAJE,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0944,,TREN_DE_POTENCIA,TRANSMISION,TAPON ECOLOGICO,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0945,,TREN_DE_POTENCIA,TRANSMISION,TAPON ECOLOGICO,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0946,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,0,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0947,,SUSPENSION,RIDE_CONTROL,VALVULAS CARGA,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0948,,SUSPENSION,RIDE_CONTROL,VALVULAS CARGA,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF0949,,ELECTRICO,ELECTRICO_GENERAL,TRANDUCTORES,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0950,,ELECTRICO,ELECTRICO_GENERAL,TRANDUCTORES,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0951,,MOTOR_DIESEL,GENERAL,ADMISION ESCAPE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0952,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,TERMINALES,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0953,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,TERMINALES,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0954,,CHASIS_ESTRUCTURA,CABINA,LUNETA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0955,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLE MAL ESTADO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0956,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLE MAL ESTADO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0957,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLES,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0958,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLES,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0959,,MOTOR_DIESEL,TURBO_COMPRESOR,MANGUERA,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF0960,,MOTOR_DIESEL,TURBO_COMPRESOR,MANGUERA,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF0961,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE ENERGIA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0962,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE ENERGIA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0963,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLE TIERRA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0964,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLE TIERRA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0965,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,RUIDO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0966,,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,EXTINTOR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0967,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CIL VOLTEO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0968,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,REAR FRAME,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0969,,SUSPENSION,RIDE_CONTROL,RECARGA NITROGENO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0970,,TREN_DE_POTENCIA,TRANSMISION,REJILLA MAGNETICAS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0971,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ASPA FAN,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0972,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ASPA FAN,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF0973,,CHASIS_ESTRUCTURA,BARANDAS,COMPUERTA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0974,,CHASIS_ESTRUCTURA,BARANDAS,COMPUERTA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0975,,MOTOR_DIESEL,ELECTRICO_MOTOR,RELE PARTIDA,NP ELECTRICA,Sin carga o sin partida,Componente eléctrico dañado,cualquier subsistema,nuevo (regla general)
+MF0976,,MOTOR_DIESEL,ELECTRICO_MOTOR,RELE PARTIDA,NP ELECTRICA,Sin carga o sin partida,Conexión floja,cualquier subsistema,nuevo (regla general)
+MF0977,,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,BASE EXTINTOR,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0978,,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,BASE EXTINTOR,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0979,,CHASIS_ESTRUCTURA,CABINA,PISO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0980,,MOTOR_DIESEL,COMBUSTIBLE,TAPAS COMBUSTIBLE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0981,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ENCHUFE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0982,,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,SOPORTES EXTINTOR,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF0983,,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,SOPORTES EXTINTOR,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0984,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ASPA FAN PRINCIPAL,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF0985,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ASPA FAN PRINCIPAL,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF0986,,ELECTRICO,ELECTRICO_GENERAL,ILUMINACION,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0987,,FRENOS,ELECTRICO_FRENOS,INTERRUPTOR,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF0988,,FRENOS,ELECTRICO_FRENOS,INTERRUPTOR,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF0989,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,PORTA FILTRO ADMISION,NP MECANICA,Filtro obstruido o saturado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF0990,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,PORTA FILTRO ADMISION,NP MECANICA,Filtro obstruido o saturado,Cambio fuera de pauta,cualquier subsistema,nuevo (regla general)
+MF0991,,CHASIS_ESTRUCTURA,PANTOGRAFO,PASADORES PANTOGRAFO,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF0992,,CHASIS_ESTRUCTURA,PANTOGRAFO,PASADORES PANTOGRAFO,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF0993,,CHASIS_ESTRUCTURA,CABINA,PASAMANOS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0994,,HIDRAULICO,SUMINISTRO_HIDRAULICO,PASAMURO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0995,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,JUEGO ARTICULACION CENTRAL,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0996,,TREN_DE_POTENCIA,TRANSMISION,GRUPO MANIJA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0997,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,BOTON DESCANSO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF0998,,TREN_DE_POTENCIA,MANDOS_FINALES,NIPLE,NP MECANICA,Fuga u holgura en unión,Desgaste,cualquier subsistema,nuevo (regla general)
+MF0999,,TREN_DE_POTENCIA,MANDOS_FINALES,NIPLE,NP MECANICA,Fuga u holgura en unión,Pernos sueltos,cualquier subsistema,nuevo (regla general)
+MF1000,,AIRE_ACONDICIONADO,ENFRIAMIENTO,CIRCUITO REFRIGERACION,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF1001,,AIRE_ACONDICIONADO,ENFRIAMIENTO,CIRCUITO REFRIGERACION,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF1002,,MOTOR_DIESEL,ELECTRICO_MOTOR,CODIGOS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1003,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CONECTORES RIDE CONTROL,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1004,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CONECTORES RIDE CONTROL,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1005,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,TENSOR CORREA,NP MECANICA,Corte o deslizamiento de correa,Desgaste,cualquier subsistema,nuevo (regla general)
+MF1006,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,TENSOR CORREA,NP MECANICA,Corte o deslizamiento de correa,Tensión incorrecta,cualquier subsistema,nuevo (regla general)
+MF1007,,ELECTRICO,ELECTRICO_GENERAL,SWITCH PARTIDA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1008,,ELECTRICO,ELECTRICO_GENERAL,SWITCH PARTIDA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1009,,DIRECCION,DIRECCION_ASISTIDA,SWITCH TRABA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1010,,DIRECCION,DIRECCION_ASISTIDA,SWITCH TRABA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1011,,FRENOS,FRENOS_DE_EMERGENCIA,SWICHT PARQUEO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1012,,TREN_DE_POTENCIA,TRANSMISION,SWITCH PRESION,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1013,,TREN_DE_POTENCIA,TRANSMISION,SWITCH PRESION,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1014,,DIRECCION,DIRECCION_ASISTIDA,SPOOL,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1015,,TREN_DE_POTENCIA,TRANSMISION,INTERRUPTOR BLOQUEO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1016,,TREN_DE_POTENCIA,TRANSMISION,INTERRUPTOR BLOQUEO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1017,,CHASIS_ESTRUCTURA,BALDE,BUJES PUNO PANTOGRAFO,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF1018,,CHASIS_ESTRUCTURA,BALDE,BUJES PUNO PANTOGRAFO,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF1019,,OTROS,TALLER,LIMPIA TALLER,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1020,,TREN_DE_POTENCIA,MANDOS_FINALES,CORONA,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF1021,,TREN_DE_POTENCIA,MANDOS_FINALES,CORONA,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF1022,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CORTO CIRCUITO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1023,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ACELERACION,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1024,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,TUBO ESCAPE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1025,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,MASTER SWITCH,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1026,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,MASTER SWITCH,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1027,,MOTOR_DIESEL,COMBUSTIBLE,MANGUERA RETORNO,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF1028,,MOTOR_DIESEL,COMBUSTIBLE,MANGUERA RETORNO,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF1029,,RETIRO_DE_COMPONENTES,RETIRO_DE_COMPONENTES,CABLE FUERZA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1030,,RETIRO_DE_COMPONENTES,RETIRO_DE_COMPONENTES,CABLE FUERZA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1031,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,MASTER WSHICH,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1032,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,MANTAS TERMICA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1033,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,ABRAZADERA ADMISION,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF1034,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,ABRAZADERA ADMISION,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF1035,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLE CAN,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1036,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLE CAN,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1037,,TREN_DE_POTENCIA,TRANSMISION,CABLE DANADO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1038,,TREN_DE_POTENCIA,TRANSMISION,CABLE DANADO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1039,,TREN_DE_POTENCIA,TRANSMISION,CABLE NEGATIVO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1040,,TREN_DE_POTENCIA,TRANSMISION,CABLE NEGATIVO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1041,,CHASIS_ESTRUCTURA,CABINA,CABLE POSITIVO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1042,,CHASIS_ESTRUCTURA,CABINA,CABLE POSITIVO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1043,,HIDRAULICO,CILINDRO_VOLTEO,MANGUERA VOLTEO,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF1044,,HIDRAULICO,CILINDRO_VOLTEO,MANGUERA VOLTEO,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF1045,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLEADO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1046,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLEADO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1047,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLES PARTIDA,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1048,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLES PARTIDA,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1049,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLES PASAMURO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1050,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CABLES PASAMURO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1051,,ELECTRICO,ELECTRICO_GENERAL,CABLES QUEMADOS,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1052,,ELECTRICO,ELECTRICO_GENERAL,CABLES QUEMADOS,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1053,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLO SULFATADO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1054,,ELECTRICO,ELECTRICO_GENERAL,CABLE MASTER SWITCH,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1055,,ELECTRICO,ELECTRICO_GENERAL,CABLE MASTER SWITCH,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1056,,CHASIS_ESTRUCTURA,PROTECCIONES,CAJA CICLONICA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1057,,AIRE_ACONDICIONADO,ENFRIAMIENTO,CAJA ELECTRICAS,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1058,,AIRE_ACONDICIONADO,ENFRIAMIENTO,CAJA ELECTRICAS,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1059,,TREN_DE_POTENCIA,TRANSMISION,CAJA MODULADORA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1060,,ELECTRICO,ELECTRICO_GENERAL,CAJA RAIL X3522,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1061,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE TIERRA CORTADO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1062,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE TIERRA CORTADO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1063,,LUBRICACION,ELECTRICO_LUBRICACION,NAN,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1064,,HIDRAULICO,SUMINISTRO_HIDRAULICO,BRIDA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1065,,CHASIS_ESTRUCTURA,PANTOGRAFO,BRIDA PASA MURO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1066,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,BRIDAS MANGUERA,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF1067,,CHASIS_ESTRUCTURA,ARTICULACION_CENTRAL,BRIDAS MANGUERA,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF1068,,TREN_DE_POTENCIA,DIFERENCIALES,MANDOS,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF1069,,TREN_DE_POTENCIA,DIFERENCIALES,MANDOS,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF1070,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE AISLADOR,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1071,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE AISLADOR,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1072,,CHASIS_ESTRUCTURA,ILUMINACION,CABLE ALIMENTACION,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1073,,CHASIS_ESTRUCTURA,ILUMINACION,CABLE ALIMENTACION,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1074,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE ALIMENTACION PRINCIPAL,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1075,,MOTOR_DIESEL,ELECTRICO_MOTOR,CABLE ALIMENTACION PRINCIPAL,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1076,,ELECTRICO,ELECTRICO_GENERAL,CABLE CAM,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1077,,ELECTRICO,ELECTRICO_GENERAL,CABLE CAM,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1078,,MOTOR_DIESEL,COMBUSTIBLE,INYECCION,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1079,,MOTOR_DIESEL,CAMBIO_MOTOR_DIESEL,LLAVE DRENAJE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1080,,MOTOR_DIESEL,COMBUSTIBLE,LLAVE PASO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1081,,MOTOR_DIESEL,COMBUSTIBLE,LLAVE PASO CERRADO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1082,,MOTOR_DIESEL,COMBUSTIBLE,LLAVE RETORNO CERRADA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1083,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,INTERRUPTOR FLOTACION,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1084,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,INTERRUPTOR FLOTACION,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1085,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,INTERRUPTOR FLUJO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1086,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,INTERRUPTOR FLUJO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1087,,FRENOS,FRENO_DE_SERVICIO,INTERRUPTOR FRENO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1088,,FRENOS,FRENO_DE_SERVICIO,INTERRUPTOR FRENO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1089,,CHASIS_ESTRUCTURA,CABINA,INTERRUPTOR PARQUEO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1090,,CHASIS_ESTRUCTURA,CABINA,INTERRUPTOR PARQUEO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1091,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,INTERRUPTOR PRINCIPAL,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1092,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,INTERRUPTOR PRINCIPAL,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1093,,CHASIS_ESTRUCTURA,CABINA,BOTON ENCENDIDO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1094,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,BOTON PARADA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1095,,MOTOR_DIESEL,ELECTRICO_MOTOR,BOTON PARQUEO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1096,,TREN_DE_POTENCIA,TRANSMISION,BOTON STICK,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1097,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ORING LEVANTE,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF1098,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ORING LEVANTE,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF1099,,CHASIS_ESTRUCTURA,CABINA,PALANCA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1100,,FRENOS,SUMINISTRO_FRENOS,OPERADOR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1101,,AIRE_ACONDICIONADO,ELECTRICO_AC,PARTIDOR SUEVE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1102,,CHASIS_ESTRUCTURA,CABINA,PASA MURO IMPACTADO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1103,,HIDRAULICO,CILINDRO_LEVANTE,ORING MANGUERA LEVANTE,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF1104,,HIDRAULICO,CILINDRO_LEVANTE,ORING MANGUERA LEVANTE,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF1105,,HIDRAULICO,SUMINISTRO_HIDRAULICO,ORRING DOSIFICADOR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1106,,CHASIS_ESTRUCTURA,CABINA,PASADORES BLOQUEO,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF1107,,CHASIS_ESTRUCTURA,CABINA,PASADORES BLOQUEO,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF1108,,DIRECCION,DIRECCION_ASISTIDA,LANZADERA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1109,,CHASIS_ESTRUCTURA,PROTECCIONES,LEVANTAMIENTO REPUESTOS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1110,,FRENOS,SUMINISTRO_FRENOS,LIMPIA CPEDAL,NP ELECTRICA,Mando sin respuesta,Desgaste del mecanismo,cualquier subsistema,nuevo (regla general)
+MF1111,,FRENOS,SUMINISTRO_FRENOS,LIMPIA CPEDAL,NP ELECTRICA,Mando sin respuesta,Conector dañado,cualquier subsistema,nuevo (regla general)
+MF1112,,MOTOR_DIESEL,COMBUSTIBLE,BOMBIN CEBADOR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1113,,LUBRICACION,ENGRASE,GRASERA AUTOMATICA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1114,,CHASIS_ESTRUCTURA,PROTECCIONES,GUARDABARROS,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF1115,,CHASIS_ESTRUCTURA,PROTECCIONES,GUARDABARROS,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF1116,,MOTOR_DIESEL,ELECTRICO_MOTOR,POTENCIOMETRO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1117,,CHASIS_ESTRUCTURA,CABINA,PLACA INTERRUPTOR,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1118,,CHASIS_ESTRUCTURA,CABINA,PLACA INTERRUPTOR,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1119,,CHASIS_ESTRUCTURA,CABINA,PERILLAS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1120,,CHASIS_ESTRUCTURA,CABINA,PELDANO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1121,,HIDRAULICO,SUMINISTRO_HIDRAULICO,PORTA FITLRO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1122,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERIFERICOS CARDAN,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF1123,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,PERIFERICOS CARDAN,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF1124,,HIDRAULICO,CILINDRO_VOLTEO,PERIFERICOS CIVO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1125,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CAJA REAR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1126,,CHASIS_ESTRUCTURA,BALDE,PERSONAL,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1127,,AIRE_ACONDICIONADO,CALEFACCION,CALEFACCION,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1128,,HIDRAULICO,SUMINISTRO_HIDRAULICO,IMPLEMENTO LENTO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1129,,HIDRAULICO,SUMINISTRO_HIDRAULICO,INGRESO EQUIPO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1130,,SUPRESION_DE_INCENDIO,ESTRUCTURA_SDI,INTERFACE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1131,,HIDRAULICO,CILINDRO_VOLTEO,FITTING,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1132,,MOTOR_DIESEL,TURBO_COMPRESOR,PERSONAL SIGMA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1133,,ELECTRICO,ELECTRICO_GENERAL,PINES,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1134,,OTROS,PERFORACION,PIOLAS AVANCE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1135,,FRENOS,SUMINISTRO_FRENOS,BLOCK VALVULAS,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF1136,,FRENOS,SUMINISTRO_FRENOS,BLOCK VALVULAS,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF1137,,LUBRICACION,ENGRASE,PRESO SWITCH,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1138,,LUBRICACION,ENGRASE,PRESO SWITCH,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1139,,CHASIS_ESTRUCTURA,CABINA,PRESURIZADOR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1140,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,PROBLEMA PARQUEO,NP MECANICA,Síntoma reportado sin componente definido,Por diagnosticar,cualquier subsistema,nuevo (regla general)
+MF1141,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,PROBLEMA PARTIDA,NP ELECTRICA,Sin carga o sin partida,Componente eléctrico dañado,cualquier subsistema,nuevo (regla general)
+MF1142,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,PROBLEMA PARTIDA,NP ELECTRICA,Sin carga o sin partida,Conexión floja,cualquier subsistema,nuevo (regla general)
+MF1143,,DIRECCION,DIRECCION_ASISTIDA,PROBLEMA VELOCIDAD,NP MECANICA,Síntoma reportado sin componente definido,Por diagnosticar,cualquier subsistema,nuevo (regla general)
+MF1144,,ELECTRICO,ELECTRICO_GENERAL,PROFUNDIMETRO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1145,,HIDRAULICO,CILINDRO_LEVANTE,FLUIDOS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1146,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,FLUJOMETRO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1147,,FRENOS,SUMINISTRO_FRENOS,FRENO ESTACIONAMIENTO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1148,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,GABINETES,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1149,,TREN_DE_POTENCIA,TRANSMISION,FALLA PARQUEO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1150,,HIDRAULICO,SUMINISTRO_HIDRAULICO,FALTA PERSONAL,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1151,,MOTOR_DIESEL,GENERAL,FAN LATERAL,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF1152,,MOTOR_DIESEL,GENERAL,FAN LATERAL,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF1153,,CHASIS_ESTRUCTURA,ILUMINACION,FAROS DELANTERO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1154,,CHASIS_ESTRUCTURA,ILUMINACION,FAROS TRASERO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1155,,FRENOS,SUMINISTRO_FRENOS,PURGA D EFRENOS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1156,,CHASIS_ESTRUCTURA,PROTECCIONES,PROTECCIONES FOCOS,NP ELECTRICA,No funciona (señalización),Impacto,cualquier subsistema,nuevo (regla general)
+MF1157,,CHASIS_ESTRUCTURA,PROTECCIONES,PROTECCIONES FOCOS,NP ELECTRICA,No funciona (señalización),Falla de alimentación,cualquier subsistema,nuevo (regla general)
+MF1158,,CHASIS_ESTRUCTURA,BALDE,PUENTE GRUA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1159,,CHASIS_ESTRUCTURA,PROTECCIONES,PUESTE GRUA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1160,,MOTOR_DIESEL,COMBUSTIBLE,RETENCION CEBADOR,NP MECANICA,Fuga por sello,Desgaste del sello,cualquier subsistema,nuevo (regla general)
+MF1161,,MOTOR_DIESEL,COMBUSTIBLE,RETENCION CEBADOR,NP MECANICA,Fuga por sello,Montaje deficiente,cualquier subsistema,nuevo (regla general)
+MF1162,,CHASIS_ESTRUCTURA,CABINA,BARRA ROOF,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1163,,CHASIS_ESTRUCTURA,PROTECCIONES,CARCASA X3322,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF1164,,CHASIS_ESTRUCTURA,PROTECCIONES,CARCASA X3322,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF1165,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN INTERMEDIO,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF1166,,TREN_DE_POTENCIA,LINEAS_CARDANICAS,CARDAN INTERMEDIO,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF1167,,CHASIS_ESTRUCTURA,CABINA,ESCALERA ACCESO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1168,,ELECTRICO,ELECTRICO_GENERAL,CEBADOR MANUAL,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1169,,OTROS,PERFORACION,CENTRO PERFORACION,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1170,,MOTOR_DIESEL,ELECTRICO_MOTOR,EVALUAR CODIGOS ACTIVO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1171,,CHASIS_ESTRUCTURA,CABINA,SEGURO EMERGENCIA,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF1172,,CHASIS_ESTRUCTURA,CABINA,SEGURO EMERGENCIA,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF1173,,MOTOR_DIESEL,ELECTRICO_MOTOR,SELECTOR ACCIONAMIENTO AUTONOMO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1174,,CHASIS_ESTRUCTURA,BALDE,BAL,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1175,,TREN_DE_POTENCIA,TRANSMISION,SCI,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1176,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,EJE PEDALERA,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF1177,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,EJE PEDALERA,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF1178,,HIDRAULICO,SUMINISTRO_HIDRAULICO,DIRECCION EMERGENCIA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1179,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,DOWN PIPE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1180,,ELECTRICO,ELECTRICO_GENERAL,RUTEO CABLES,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1181,,ELECTRICO,ELECTRICO_GENERAL,RUTEO CABLES,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1182,,CHASIS_ESTRUCTURA,CABINA,SALIDA EMERGENCIA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1183,,MOTOR_DIESEL,TURBO_COMPRESOR,ASPAS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1184,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CHECK POINT,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1185,,CHASIS_ESTRUCTURA,PANTOGRAFO,CIL LEVANTE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1186,,TREN_DE_POTENCIA,TRANSMISION,STICK,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1187,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ALARMA DANADA,NP ELECTRICA,No funciona (señalización),Impacto,cualquier subsistema,nuevo (regla general)
+MF1188,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ALARMA DANADA,NP ELECTRICA,No funciona (señalización),Falla de alimentación,cualquier subsistema,nuevo (regla general)
+MF1189,,ELECTRICO,ELECTRICO_GENERAL,ALARMA SKF,NP ELECTRICA,No funciona (señalización),Impacto,cualquier subsistema,nuevo (regla general)
+MF1190,,ELECTRICO,ELECTRICO_GENERAL,ALARMA SKF,NP ELECTRICA,No funciona (señalización),Falla de alimentación,cualquier subsistema,nuevo (regla general)
+MF1191,,HIDRAULICO,CILINDRO_LEVANTE,ALMOADILLAS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1192,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ANTENAS,NP ELECTRICA,Señal errónea o sin señal,Componente electrónico dañado,cualquier subsistema,nuevo (regla general)
+MF1193,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ANTENAS,NP ELECTRICA,Señal errónea o sin señal,Conector suelto,cualquier subsistema,nuevo (regla general)
+MF1194,,TREN_DE_POTENCIA,TRANSMISION,SOFWARE TREN MOTRIZ,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1195,,AIRE_ACONDICIONADO,ENFRIAMIENTO,SIN CARGA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1196,,SUSPENSION,RIDE_CONTROL,SONDA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1197,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,SIN ESPACIO TALLER,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1198,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,SIN PARTIDA,NP ELECTRICA,Sin carga o sin partida,Componente eléctrico dañado,cualquier subsistema,nuevo (regla general)
+MF1199,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,SIN PARTIDA,NP ELECTRICA,Sin carga o sin partida,Conexión floja,cualquier subsistema,nuevo (regla general)
+MF1200,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SISTEMA LEVANTE VOLTEO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1201,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ARMADO PERIFERICOS FAN,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Obstrucción por polvo y barro,cualquier subsistema,nuevo (regla general)
+MF1202,,MOTOR_DIESEL,ENFRIAMIENTO_MOTOR,ARMADO PERIFERICOS FAN,NP MECANICA,Sobretemperatura o pérdida de eficiencia,Fuga,cualquier subsistema,nuevo (regla general)
+MF1203,,TREN_DE_POTENCIA,DIFERENCIALES,EJEJ OSCILANTE,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF1204,,TREN_DE_POTENCIA,DIFERENCIALES,EJEJ OSCILANTE,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF1205,,MOTOR_DIESEL,ELECTRICO_MOTOR,ELECTRICO MOT,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1206,,MOTOR_DIESEL,ELECTRICO_MOTOR,ELECTRICO MOT,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1207,,FRENOS,ELECTRICO_FRENOS,ELIMINACION CODIGOS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1208,,MOTOR_DIESEL,LUBRICACION_MOTOR,DILUCION,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1209,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ENCHUFE CEBADOR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1210,,SUSPENSION,RIDE_CONTROL,ENCLAJE RAILING,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1211,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,ENERGIA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1212,,CHASIS_ESTRUCTURA,CABINA,CINTA ANTIDESLISANTE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1213,,CHASIS_ESTRUCTURA,CABINA,TOPES GOMA,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF1214,,CHASIS_ESTRUCTURA,CABINA,TOPES GOMA,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF1215,,CHASIS_ESTRUCTURA,CABINA,TORNAMESA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1216,,MOTOR_DIESEL,ELECTRICO_MOTOR,TIMER,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1217,,TREN_DE_POTENCIA,DIFERENCIALES,SWITHS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1218,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SWING LEVER,NP MECANICA,Desgaste o fisura,Abrasión e impacto,cualquier subsistema,nuevo (regla general)
+MF1219,,HIDRAULICO,SUMINISTRO_HIDRAULICO,SWING LEVER,NP MECANICA,Desgaste o fisura,Falta de engrase,cualquier subsistema,nuevo (regla general)
+MF1220,,MOTOR_DIESEL,ELECTRICO_MOTOR,SWITCH CORTACORRIENTE,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1221,,MOTOR_DIESEL,ELECTRICO_MOTOR,SWITCH CORTACORRIENTE,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1222,,CHASIS_ESTRUCTURA,CABINA,SWITCH ENCENDIDO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1223,,CHASIS_ESTRUCTURA,CABINA,SWITCH ENCENDIDO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1224,,MOTOR_DIESEL,ELECTRICO_MOTOR,SWITCH MAGNETICO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1225,,MOTOR_DIESEL,ELECTRICO_MOTOR,SWITCH MAGNETICO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1226,,HIDRAULICO,CILINDRO_LEVANTE,SOSYEMA LEVANTE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1227,,CHASIS_ESTRUCTURA,BALDE,SPOOL ATORADO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1228,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,TERMINAL START SWITCH,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1229,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,TERMINAL START SWITCH,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1230,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,TEMPERATURA EJE,NP MECANICA,Desgaste u holgura excesiva,Falta de lubricación,cualquier subsistema,nuevo (regla general)
+MF1231,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,TEMPERATURA EJE,NP MECANICA,Desgaste u holgura excesiva,Sobrecarga,cualquier subsistema,nuevo (regla general)
+MF1232,,ELECTRICO,ELECTRICO_GENERAL,CIRCUITO ALUMBRADO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1233,,ELECTRICO,ELECTRICO_GENERAL,CIRCUITO FUERZA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1234,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CODIGOS ACTIVO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1235,,MOTOR_DIESEL,ELECTRICO_MOTOR,CODIGOS SISTEMA ADMISION,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1236,,CHASIS_ESTRUCTURA,ELECTRICO_ESTRUCTURA,CONEXIONES,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1237,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,CONTAMINACION ACEITE,NP MECANICA,Bajo nivel o aceite contaminado,Fuga externa,cualquier subsistema,nuevo (regla general)
+MF1238,,MOTOR_DIESEL,ADMISION_Y_ESCAPE,CONTAMINACION ACEITE,NP MECANICA,Bajo nivel o aceite contaminado,Contaminación,cualquier subsistema,nuevo (regla general)
+MF1239,,HIDRAULICO,SUMINISTRO_HIDRAULICO,CODO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1240,,TREN_DE_POTENCIA,MANDOS_FINALES,COJINETE,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1241,,CHASIS_ESTRUCTURA,BALDE,TOPES BALDE,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF1242,,CHASIS_ESTRUCTURA,BALDE,TOPES BALDE,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF1243,,DIRECCION,DIRECCION_ASISTIDA,TOPES DIRECCION,NP MECANICA,Daño mecánico o rotura,Impacto,cualquier subsistema,nuevo (regla general)
+MF1244,,DIRECCION,DIRECCION_ASISTIDA,TOPES DIRECCION,NP MECANICA,Daño mecánico o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF1245,,MOTOR_DIESEL,ELECTRICO_MOTOR,TERMINAL NEGATIVO,NP ELECTRICA,Circuito abierto o cortocircuito,Cable cortado por roce o impacto,cualquier subsistema,nuevo (regla general)
+MF1246,,MOTOR_DIESEL,ELECTRICO_MOTOR,TERMINAL NEGATIVO,NP ELECTRICA,Circuito abierto o cortocircuito,Conector suelto o sulfatado,cualquier subsistema,nuevo (regla general)
+MF1247,,MOTOR_DIESEL,ACCIONAMIENTO_MOTOR,ACCIONAMIENTO MOTOR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1248,,MOTOR_DIESEL,TURBO_COMPRESOR,ABRAZADERA TUBO ESCAPE,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF1249,,MOTOR_DIESEL,TURBO_COMPRESOR,ABRAZADERA TUBO ESCAPE,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
+MF1250,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS DRENAJE,NP MECANICA,Válvula pegada o sin conmutar,Contaminación,cualquier subsistema,nuevo (regla general)
+MF1251,,HIDRAULICO,SUMINISTRO_HIDRAULICO,VALVULAS DRENAJE,NP MECANICA,Válvula pegada o sin conmutar,Bobina dañada,cualquier subsistema,nuevo (regla general)
+MF1252,,CHASIS_ESTRUCTURA,CABINA,TRABAJOS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1253,,FRENOS,SUMINISTRO_FRENOS,TRADUCTOR FRENO,NP MECANICA,Fuga o rotura,Fisura por vibración o impacto,cualquier subsistema,nuevo (regla general)
+MF1254,,FRENOS,SUMINISTRO_FRENOS,TRADUCTOR FRENO,NP MECANICA,Fuga o rotura,Conexión suelta,cualquier subsistema,nuevo (regla general)
+MF1255,,MOTOR_DIESEL,ELECTRICO_MOTOR,ACELERADOR,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1256,,HIDRAULICO,CILINDRO_LEVANTE,VASTAGO QUEBRADO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1257,,CHASIS_ESTRUCTURA,PROTECCIONES,VISAGRA CHASIS,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1258,,HIDRAULICO,CILINDRO_VOLTEO,VIVO,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1259,,DIRECCION,DIRECCION_ASISTIDA,CONECCIONES,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1260,,TREN_DE_POTENCIA,CONVERTIDOR,V V ENTRADA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1261,,TREN_DE_POTENCIA,CONVERTIDOR,V V SALIDA,NP MECANICA,Falla funcional (por definir),Por definir,cualquier subsistema,nuevo (por definir)
+MF1262,,MOTOR_DIESEL,TURBO_COMPRESOR,ABRAZADERA TURBOCOMPRESRO,NP MECANICA,Soltura o rotura,Vibración,cualquier subsistema,nuevo (regla general)
+MF1263,,MOTOR_DIESEL,TURBO_COMPRESOR,ABRAZADERA TURBOCOMPRESRO,NP MECANICA,Soltura o rotura,Torque incorrecto,cualquier subsistema,nuevo (regla general)
