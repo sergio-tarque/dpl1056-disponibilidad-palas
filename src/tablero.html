@@ -1,0 +1,216 @@
+<section class="tab" id="tablero" aria-label="Tablero de disponibilidad y malos actores">
+<div class="cab"><div><h1>Disponibilidad y malos actores · flota de palas LHD</h1><div class="sub" id="t-sub"></div></div>
+<div><div class="sel">
+<label>Año <select id="s-anio"></select></label><label>Semana <select id="s-sem"></select></label>
+<label>Flota <select id="s-flota"></select></label></div>
+<div class="act"><span id="t-datos"></span><a class="btn2" href="__URL__" target="_blank" rel="noopener">↻ Actualizar</a></div></div></div>
+<div class="cards" id="t-cards"></div>
+<p class="big"><b>Big Idea.</b> __BIGIDEA__</p>
+<div class="tabs" role="tablist">
+<button class="on" data-p="p-pro" role="tab">Análisis __ANIO__<small>informe del proyecto · año completo</small></button>
+<button data-p="p-ger" role="tab">Gerencia<small>lo macro · 12 meses</small></button>
+<button data-p="p-sup" role="tab">Jefes de Turno<small>planificar la próxima semana</small></button>
+<button data-p="p-spv" role="tab">Supervisores<small>turno a turno · la semana</small></button></div>
+
+<div class="pg on" id="p-pro">
+__INFORME__
+</div>
+
+<div class="pg" id="p-ger">
+<div class="panel"><h3 id="g1-t"></h3><p class="d" id="g1-d"></p><div id="g1" class="gr"></div></div>
+<div class="dos"><div class="panel"><h3>Uso de lo disponible (utilización) por flota</h3><p class="d" id="g2-d"></p><div id="g2" class="gr2"></div></div>
+<div class="panel"><h3>Equipos disponibles promedio por día</h3><p class="d" id="g3-d"></p><div id="g3" class="gr2"></div></div></div>
+<div class="panel"><h3>Semáforo de cumplimiento de la meta (DF %, por flota y mes)</h3><p class="d" id="g4-d"></p><div class="tw" id="g4"></div></div>
+<div class="panel"><h3>Mantenimiento programado vs no programado</h3><p class="d" id="g5-d"></p><div id="g5" class="gr2"></div></div>
+</div>
+
+<div class="pg" id="p-sup">
+<div class="panel"><h3 id="eq-t"></h3><p class="d" id="eq-d"></p>
+<p class="d">Crónico: MTBF bajo el límite (falla seguido) · Agudo: MTTR sobre el límite (demora en reparar) · Agudo-crónico: ambos · Baja DF: solo bajo la meta.</p>
+<div class="tw lista"><table class="ma" id="eq-tb"></table></div></div>
+<div class="panel"><h3 id="co-t">Comentarios de las mayores detenciones</h3><p class="d" id="co-d"></p><div id="co"></div></div>
+<div class="panel"><h3 id="ue-t">Uso de lo disponible por equipo</h3><p class="d" id="ue-d"></p>
+<p class="d"><span class="dot" style="background:#E69F00"></span>Disponible y poco usado: DF sobre la meta y utilización bajo la de su flota en la semana. Los equipos en stand-by se muestran en gris. Fuente OneMine.</p>
+<div class="ue tw lista" id="ue"></div></div>
+<div class="dos"><div class="panel"><h3 id="jk-t"></h3><p class="d">Frecuencia de fallas vs duración; líneas punteadas = valores de la flota en la semana (escala log) · <span id="jk-sb"></span></p><div id="jk" class="gr3"></div></div>
+<div class="panel"><h3>Pérdidas no programadas por tipo</h3><p class="d" id="pe-d"></p><div class="sis" id="pe"></div></div></div>
+<div class="dos"><div class="panel"><h3>Sistemas malos actores</h3><p class="d" id="si-d"></p><div class="sis" id="si-g"></div></div>
+<div class="panel"><h3>Modos de falla con más horas</h3><p class="d" id="mo-d"></p><div class="sis" id="mo"></div></div></div>
+<div class="dos"><div class="panel"><h3>Razones de demora: dónde se va el tiempo disponible</h3><p class="d" id="de-d"></p><div class="sis" id="de"></div></div>
+<div class="panel"><h3>Empresas responsables</h3><p class="d" id="em-d"></p><div class="tw" id="em"></div></div></div>
+</div>
+
+<div class="pg" id="p-spv">
+<div class="panel"><h3 id="ev-t"></h3><p class="d" id="ev-d"></p>
+<input id="ev-q" type="search" placeholder="Buscar equipo, componente, modo o empresa…" aria-label="Buscar eventos">
+<div class="tw lista" id="ev"></div></div>
+<div class="dos"><div class="panel"><h3 id="re-t"></h3><p class="d">Mismo equipo y componente con 3 o más fallas en los 30 días que terminan con la semana: candidatas a análisis de causa raíz</p><div class="tw" id="re"></div></div>
+<div class="panel"><h3 id="lg-t"></h3><p class="d">Requieren seguimiento de repuestos o apoyo</p><div class="tw" id="lg"></div></div></div>
+<div class="panel"><h3>Turno A vs turno B</h3><p class="d" id="tu-d"></p><div class="tw" id="tu"></div></div>
+</div>
+<p class="d">Indicadores con tiempos reales (traslapes unidos), días productivos de 08:00 a 08:00 y semanas de lunes a domingo.
+Metas: DF ≥ 70 %, MTBF ≥ 27,1 h y MTTR ≤ 10,4 h. Utilización = horas operativas ÷ (operativas + demoras), fuente OneMine (solo 2026).</p>
+</section>
+<script id="datos-tablero" type="application/json">__DATOS__</script>
+<script>
+(function(){
+const D=JSON.parse(document.getElementById('datos-tablero').textContent);
+const AZ='#0072B2',RO='#D55E00',NA='#E69F00',VE='#009E73',GR='#BBBBBB',CF={'Flota 1':AZ,'Flota 2':NA,'Flota 3':VE};
+const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const num=(x,n=1)=>x==null?'-':x.toLocaleString('es-CL',{minimumFractionDigits:n,maximumFractionDigits:n});
+const pc=x=>x==null?'-':num(x*100)+' %';
+const $=id=>document.getElementById(id);
+const CL={'Agudo-crónico':0,'Crónico':1,'Agudo':2,'Baja DF':3};
+const fecha=s=>+s.slice(0,2)+' '+MES[+s.slice(3,5)-1];
+const mlab=m=>MES[+m.slice(5)-1]+' '+m.slice(2,4);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get=(o,f,id)=>((D[o]||{})[f]||{})[id];
+const LAY={margin:{l:48,r:12,t:8,b:34},paper_bgcolor:'#fff',plot_bgcolor:'#fff',font:{family:'system-ui,Segoe UI,Arial',size:12},
+ separators:', ',legend:{orientation:'h',y:1.16},yaxis:{gridcolor:'#eee'}};
+const CFG={displayModeBar:false,responsive:true};
+const plot=(id,tr,lay)=>Plotly.react(id,tr,Object.assign({},LAY,lay||{}),CFG);
+const tabla=(cab,filas)=>'<table class="ma2"><tr>'+cab.map(c=>`<th>${c}</th>`).join('')+'</tr>'+filas.map(f=>'<tr>'+f.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('')+'</table>';
+function barras(id,rows,umbral,color){const tot=rows.reduce((a,x)=>a+x[1],0),mx=rows.length?rows[0][1]:1;let acu=0,top=[];
+ let g='<div class="h">Nombre</div><div class="h">Horas</div><div class="h" style="text-align:right">% acum.</div>';
+ rows.forEach(x=>{const foco=acu/tot<umbral;acu+=x[1];if(foco)top.push(x[0]);
+  g+=`<div>${esc(x[0])}</div><div><span class="b" style="width:${x[1]/mx*78}%;background:${foco?color:GR}"></span><span class="n">${num(x[1],0)}</span></div><div style="text-align:right">${Math.round(acu/tot*100)} %</div>`});
+ $(id).innerHTML=rows.length?g:'<p class="d">Sin datos para esta selección.</p>';
+ const share=rows.filter(x=>top.includes(x[0])).reduce((a,x)=>a+x[1],0)/tot;
+ return {top,share,tot};}
+const junta=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' y '+a[a.length-1];
+
+const sA=$('s-anio'),sS=$('s-sem'),sF=$('s-flota');
+[...new Set(D.semanas.map(s=>s.anio))].forEach(a=>sA.add(new Option(a,a)));
+D.flotas.forEach(f=>sF.add(new Option(f,f)));
+function llenarSem(){sS.innerHTML='';D.semanas.filter(s=>s.anio==sA.value).forEach(s=>sS.add(new Option(s.n,s.id)));sS.selectedIndex=sS.options.length-1;}
+const ult=D.semanas[D.semanas.length-1];sA.value=ult.anio;llenarSem();
+sA.onchange=()=>{llenarSem();dibujar()};sS.onchange=dibujar;sF.onchange=dibujar;$('ev-q').oninput=()=>eventos();
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button,.pg').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');$(b.dataset.p).classList.add('on');window.dispatchEvent(new Event('resize'))});
+function card(k,v,m,ok,focus){return `<div class="card${focus?' focus':''}"><div class="k">${k}</div><div class="v">${v}</div><div class="m">${ok==null?'':`<span class="dot" style="background:${ok?VE:RO}"></span>`}${m}</div></div>`}
+
+function notas(M,graf,ys){return M.map((m,i)=>{const a=(D.anotaciones||{})[m[0]];if(!a||a.grafico!=graf)return null;
+ return {x:mlab(m[0]),y:ys[i]*100,text:a.texto,showarrow:true,arrowhead:0,ax:0,ay:-38,font:{size:11,color:'#444'},bgcolor:'#fff',bordercolor:'#bbb',borderpad:3}}).filter(Boolean)}
+function gerencia(f,s){
+ const fin=s.ini.slice(6)+'-'+s.ini.slice(3,5),M=(D.mensual[f]||[]).filter(x=>x[0]<=fin).slice(-12);
+ if(M.length<2){$('g1-t').textContent='Sin meses completos para esta selección';return}
+ const lab=M.map(x=>mlab(x[0])),df=M.map(x=>x[1]),dm=M.map(x=>x[2]),n=M.length;
+ $('g1-t').textContent=`Disponibilidad física y mecánica, últimos ${n} meses`;
+ const br=dm.reduce((a,v,i)=>a+v-df[i],0)/n;
+ const xs=df.map((_,i)=>i),mx=(n-1)/2,my=df.reduce((a,b)=>a+b)/n;
+ const b=xs.reduce((a,x,i)=>a+(x-mx)*(df[i]-my),0)/xs.reduce((a,x)=>a+(x-mx)**2,0),a0=my-b*mx,im=df.indexOf(Math.max(...df));
+ $('g1-d').textContent=`La DF pasó de ${pc(df[0])} a ${pc(df[n-1])}; la tendencia lineal ${b>=0?'sube':'baja'} ${num(Math.abs(b*100))} puntos por mes. La brecha con la mecánica (${num(br*100)} puntos en promedio) son esperas ajenas al equipo (EQAC e interferencias)`;
+ plot('g1',[{x:lab,y:df.map(v=>v*100),name:'Disponibilidad física',mode:'lines+markers+text',line:{color:AZ,width:3},
+  text:df.map((v,i)=>i==0||i==n-1||i==im?num(v*100):''),textposition:'top center',hovertemplate:'%{x}: %{y:.1f} %<extra></extra>'},
+  {x:lab,y:xs.map(x=>(a0+b*x)*100),name:'tendencia',mode:'lines',line:{color:AZ,dash:'dash',width:1.5},hoverinfo:'skip'},
+  {x:lab,y:dm.map(v=>v*100),name:'Disponibilidad mecánica',mode:'lines+markers',line:{color:NA,width:2},hovertemplate:'%{x}: %{y:.1f} %<extra></extra>'},
+  {x:lab,y:lab.map(()=>D.meta*100),name:'meta '+pc(D.meta),mode:'lines',line:{color:'#777',dash:'dot'},hoverinfo:'skip'}],
+  {yaxis:{ticksuffix:' %',gridcolor:'#eee'},annotations:notas(M,'disponibilidad',df)});
+ const flu=f=='Todas'?D.flotas.slice(1):[f],trs=[];let txt=[];
+ flu.forEach(x=>{const U=(D.mensual[x]||[]).filter(y=>y[0]<=fin).slice(-12).filter(y=>y[7]!=null);if(!U.length)return;
+  trs.push({x:U.map(y=>mlab(y[0])),y:U.map(y=>y[7]*100),name:x,mode:'lines+markers',line:{color:CF[x]||AZ,width:2.5},hovertemplate:x+' %{x}: %{y:.1f} %<extra></extra>'});
+  txt.push(`${x} ${pc(U.reduce((a,y)=>a+y[7],0)/U.length)}`)});
+ if(trs.length){const U0=(D.mensual[f]||[]).filter(y=>y[0]<=fin).slice(-12).filter(y=>y[7]!=null);
+  plot('g2',trs,{yaxis:{ticksuffix:' %',gridcolor:'#eee',rangemode:'tozero'},annotations:notas(U0,'utilizacion',U0.map(y=>y[7]))});
+  $('g2-d').textContent=`Promedio de horas disponibles en operación: ${txt.join(' · ')} · fuente OneMine`;}
+ else{Plotly.purge('g2');$('g2').innerHTML='';$('g2-d').textContent='OneMine solo tiene datos desde enero de 2026.'}
+ const fl=f=='Todas'?D.flotas.slice(1):[f];
+ plot('g3',fl.map(x=>{const S=(D.mensual[x]||[]).filter(y=>y[0]<=fin).slice(-12);return {x:S.map(y=>mlab(y[0])),y:S.map(y=>y[3]),type:'bar',name:x,marker:{color:CF[x]||AZ},hovertemplate:x+' %{x}: %{y:.1f}<extra></extra>'}}),{barmode:'stack'});
+ const last=M[n-1];$('g3-d').textContent=`En ${mlab(last[0])} hubo en promedio ${num(last[3])} palas disponibles de ${last[4]}`;
+ let h='<table class="sem"><tr><th>Flota</th>'+lab.map(l=>`<th>${l}</th>`).join('')+'</tr>',bajo=0,tot=0;
+ D.flotas.slice(1).forEach(x=>{const S=(D.mensual[x]||[]).filter(y=>y[0]<=fin).slice(-12);h+=`<tr><td><b>${x}</b></td>`+
+  M.map(m=>{const y=S.find(z=>z[0]==m[0]);if(!y)return '<td>-</td>';tot++;if(y[1]<D.meta)bajo++;return `<td class="${y[1]>=D.meta?'ok':'no'}">${num(y[1]*100,0)}</td>`}).join('')+'</tr>'});
+ $('g4').innerHTML=h+'</table>';$('g4-d').textContent=`${bajo} de ${tot} meses-flota bajo la meta · verde cumple, bermellón no cumple`;
+ const pl=M.map(x=>x[5]),np=M.map(x=>x[6]),sn=np.reduce((a,b)=>a+b,0),sp=pl.reduce((a,b)=>a+b,0);
+ plot('g5',[{x:lab,y:pl.map((v,i)=>v/(v+np[i])*100),type:'bar',name:'Programado (PL)',marker:{color:AZ},hovertemplate:'%{x}: %{y:.0f} %<extra></extra>'},
+  {x:lab,y:np.map((v,i)=>v/(v+pl[i])*100),type:'bar',name:'No programado (NP)',marker:{color:RO},hovertemplate:'%{x}: %{y:.0f} %<extra></extra>'}],{barmode:'stack',yaxis:{ticksuffix:' %',gridcolor:'#eee'}});
+ $('g5-d').textContent=`El ${pc(sn/(sn+sp))} de las horas de mantenimiento de estos meses fue no programado (correctivo)`;
+}
+
+function superint(f,id,eqs,malos,ac){
+ $('eq-t').textContent=`Equipos malos actores: ${malos.length} de ${eqs.length}; ${ac} ${ac==1?'es':'son'} agudo-crónico${ac==1?'':'s'}`;
+ const fl=f=='Todas'?D.flotas.slice(1):[f];
+ $('eq-d').textContent='Límites de la flota en la semana (solo fallas): '+fl.map(x=>{const l=get('limites',x,id);return l?(fl.length>1?x+' ':'')+'MTBF '+num(l[0])+' h · MTTR '+num(l[1])+' h':''}).filter(Boolean).join(' | ')+' · en bermellón, lo que no cumple';
+ let t='<tr><th>Equipo</th><th>Disponibilidad física</th><th style="text-align:center">Clasificación</th><th>DF</th><th>MTBF (h)</th><th>MTTR (h)</th><th>Horas NP</th></tr>';
+ malos.forEach(e=>{t+=`<tr><td>${e[0]}</td><td class="bar"><div class="b" style="width:${Math.max(e[1]*100,0.5)}%"></div><div class="meta" style="left:${D.meta*100}%"></div></td>`
+  +`<td style="text-align:center"><span class="chip c${CL[e[5]]}">${e[5]}</span></td><td class="${e[1]<D.meta?'r':''}">${num(e[1]*100)}</td>`
+  +`<td class="${e[6]?'r':''}">${num(e[2])}</td><td class="${e[7]?'r':''}">${num(e[3])}</td><td>${num(e[4],0)}</td></tr>`});
+ if(!malos.length)t+='<tr><td colspan="7">Ningún equipo es mal actor esta semana.</td></tr>';
+ $('eq-tb').innerHTML=t;
+ const C=get('comentarios',f,id);
+ if(C){$('co-t').textContent=C.length?`Comentarios de las mayores detenciones: ${junta(C.slice(0,3).map(c=>c[0]))}`:'Comentarios de las mayores detenciones';
+  $('co-d').textContent='Equipos con más horas detenidas en la semana (programadas y no programadas, 12 h o más) y sus eventos más largos, según el registro de mantenimiento';
+  $('co').innerHTML=C.length?C.map(c=>`<div class="co"><div class="co-h"><b>${c[0]}</b> · ${c[1]} · ${num(c[2],0)} h detenidas en la semana</div>`+
+   c[3].map(e=>`<div class="co-e"><span class="chip ${e[1]=='NP'?'c0':'c3'}">${e[1]=='NP'?'No programado':'Programado'}</span> <b>${esc(e[0])}</b> · ${num(e[2],0)} h · ${e[3]} → ${e[4]}<div class="co-t">${esc(e[5])||'<i>Sin comentario registrado</i>'}</div></div>`).join('')+'</div>').join(''):'<p class="d">Ningún equipo con 12 h o más de detención esta semana.</p>';}
+ else{$('co-t').textContent='Comentarios de las mayores detenciones';$('co-d').textContent='Los comentarios se guardan solo para las últimas 12 semanas.';$('co').innerHTML=''}
+ const UE=get('util_equipo',f,id);
+ if(UE){const ref=x=>get('util',x,id),fl_=e=>{for(const x of D.flotas.slice(1)){if((get('equipos',x,id)||[]).some(y=>y[0]==e))return x}return f};
+  const SB=D.stand_by||[];
+  const rows=eqs.filter(e=>UE[e[0]]!=null).map(e=>{const fx=fl_(e[0]),sb=SB.includes(e[0]);return [e[0]+(sb?' (stand-by)':''),UE[e[0]],e[1],!sb&&e[1]>=D.meta&&UE[e[0]]<ref(fx)]}).sort((a,b)=>a[1]-b[1]);
+  const nb=rows.filter(r=>r[3]).length;
+  let g='<div class="h">Equipo</div><div class="h">Utilización</div><div class="h" style="text-align:right">DF</div>';
+  rows.forEach(r=>{g+=`<div>${r[0]}</div><div><span class="b" style="width:${Math.max(r[1]*100,0.5)}%;background:${r[3]?NA:GR}"></span><span class="n">${pc(r[1])}</span></div><div style="text-align:right" class="${r[2]<D.meta?'r':''}">${pc(r[2])}</div>`});
+  $('ue').innerHTML=g;$('ue-t').textContent=`Uso de lo disponible por equipo: ${nb} equipo${nb==1?'':'s'} disponible${nb==1?'':'s'} y poco usado${nb==1?'':'s'}`;
+  $('ue-d').textContent=`Utilización de la semana: `+(f=='Todas'?D.flotas.slice(1):[f]).map(x=>`${x} ${pc(ref(x))}`).join(' · ');}
+ else{$('ue').innerHTML='';$('ue-t').textContent='Uso de lo disponible por equipo';$('ue-d').textContent='OneMine solo tiene datos desde enero de 2026.'}
+ // jack-knife: frecuencia = 100 / MTBF (fallas cada 100 h disponibles)
+ const tr=[];let qa=0;
+ const SB=D.stand_by||[];$('jk-sb').textContent=SB.length?`sin ${junta(SB)}, que están en stand-by`:'';
+ fl.forEach(x=>{const E=(get('equipos',x,id)||[]).filter(e=>e[2]&&e[3]&&!SB.includes(e[0])),l=get('limites',x,id);
+  if(l)E.forEach(e=>{if(e[6]&&e[7])qa++});
+  tr.push({x:E.map(e=>100/e[2]),y:E.map(e=>e[3]),text:E.map(e=>e[0].replace('Equipo ','E')),mode:'markers+text',textposition:'top center',textfont:{size:9},
+   marker:{size:10,color:CF[x]||AZ},name:x,customdata:E.map(e=>e[0]),hovertemplate:'%{customdata}<br>%{x:.2f} fallas/100 h · MTTR %{y:.1f} h<extra></extra>'})});
+ const shapes=[];fl.forEach(x=>{const l=get('limites',x,id);if(!l||!l[0])return;const c=fl.length>1?CF[x]:'#777';
+  shapes.push({type:'line',xref:'x',yref:'paper',x0:100/l[0],x1:100/l[0],y0:0,y1:1,line:{dash:'dash',color:c,width:1}},{type:'line',xref:'paper',yref:'y',x0:0,x1:1,y0:l[1],y1:l[1],line:{dash:'dash',color:c,width:1}})});
+ plot('jk',tr,{xaxis:{type:'log',title:{text:'Fallas cada 100 h disponibles'},gridcolor:'#eee'},yaxis:{type:'log',title:{text:'MTTR (h)'},gridcolor:'#eee'},shapes,margin:{l:55,r:12,t:8,b:45}});
+ $('jk-t').textContent=`Jack-knife semanal: ${qa} equipo${qa==1?'':'s'} agudo${qa==1?'':'s'} y crónico${qa==1?'':'s'}`;
+ let r=barras('pe',get('perdidas',f,id)||[],0.5,RO);$('pe-d').textContent=r.top.length?`${junta(r.top)} ${r.top.length>1?'suman':'explica'} ${Math.round(r.share*100)} % de las horas NP de la semana`:'Sin pérdidas NP en la semana.';
+ r=barras('si-g',(get('sistemas',f,id)||[]).slice(0,10),0.5,AZ);$('si-d').textContent=r.top.length?`${junta(r.top)} ${r.top.length>1?'suman':'concentra'} ${Math.round(r.share*100)} % de las horas NP por fallas`:'Sin horas NP por fallas en la semana.';
+ r=barras('mo',get('modos',f,id)||[],0.3,AZ);$('mo-d').textContent=r.top.length?`«${r.top[0]}» es el modo con más horas de la semana`:'Sin modos de falla en la semana.';
+ const de=get('demoras',f,id);
+ if(de){r=barras('de',de,0.4,AZ);const u=get('util',f,id);$('de-d').textContent=`${junta(r.top)} ${r.top.length>1?'suman':'explica'} ${Math.round(r.share*100)} % de las demoras · utilización de la semana ${pc(u)} · fuente OneMine`}
+ else{$('de').innerHTML='';$('de-d').textContent='OneMine solo tiene datos desde enero de 2026.'}
+ const em=get('empresas',f,id)||[],te=em.reduce((a,x)=>a+x[1],0);
+ $('em').innerHTML=em.length?tabla(['Empresa','Horas NP','Fallas','MTTR (h)','Horas-persona'],em.map(x=>[x[0],num(x[1],0),x[2],num(x[2]?x[1]/x[2]:null),num(x[3],0)])):'';
+ $('em-d').textContent=em.length?`${em[0][0]} concentra ${pc(em[0][1]/te)} de las horas NP de la semana`:'Sin eventos NP en la semana.';
+}
+
+function eventos(){
+ const f=sF.value,id=sS.value,E=get('eventos',f,id),q=$('ev-q').value.toLowerCase();
+ if(!E){$('ev-t').textContent='Eventos no programados de la semana';$('ev-d').textContent='El detalle de eventos se guarda solo para las últimas 12 semanas.';$('ev').innerHTML='';return}
+ const F=E.filter(e=>!q||e.join(' ').toLowerCase().includes(q));
+ $('ev-t').textContent=`Eventos no programados de la semana (${E.length} registros)`;
+ $('ev-d').textContent=q?`${F.length} coinciden con la búsqueda`:'Ordenados del más reciente al más antiguo';
+ $('ev').innerHTML=tabla(['Equipo','Inicio','Término','Horas','Turno','Componente','Modo de falla','Responsable','Tipo'],F.map(e=>[e[0],e[1],e[2],num(e[3]),e[4],esc(e[5]),esc(e[6]),e[7],e[8]]));
+}
+
+function supervisores(f,id){
+ eventos();
+ const E=get('eventos',f,id);
+ const R=get('repetidas',f,id);
+ $('re-t').textContent=R?`Fallas repetidas en 30 días: ${R.length}`:'Fallas repetidas en 30 días';
+ $('re').innerHTML=R?(R.length?tabla(['Equipo','Componente','Fallas','Última'],R.slice(0,12).map(x=>[x[0],esc(x[1]),x[2],x[3]])):'<p class="d">Ninguna esta semana.</p>'):'<p class="d">Solo para las últimas 12 semanas.</p>';
+ const L=(E||[]).filter(e=>e[3]>24).sort((a,b)=>b[3]-a[3]);
+ $('lg-t').textContent=E?`Detenciones de más de 24 h: ${L.length}`:'Detenciones de más de 24 h';
+ $('lg').innerHTML=E?(L.length?tabla(['Equipo','Inicio','Horas','Componente','Tipo'],L.map(e=>[e[0],e[1],num(e[3],0),esc(e[5]),e[8]])):'<p class="d">Ninguna esta semana.</p>'):'<p class="d">Solo para las últimas 12 semanas.</p>';
+ const T=get('turnos',f,id)||{A:[0,0],B:[0,0]},U=get('util_turno',f,id)||{};
+ $('tu').innerHTML=tabla(['Turno','Fallas NP','Horas NP','MTTR (h)','Utilización (OneMine)'],[['A','A (08-20)'],['B','B (20-08)']].map(([k,n])=>[n,T[k][0],num(T[k][1],0),num(T[k][0]?T[k][1]/T[k][0]:null),pc(U[k])]));
+ $('tu-d').textContent=`Fallas NP: turno A ${T.A[0]} · turno B ${T.B[0]}`+(U.A!=null?` · utilización: A ${pc(U.A)} · B ${pc(U.B)}`:'');
+}
+
+function dibujar(){
+ const f=sF.value,id=sS.value,s=D.semanas.find(x=>x.id==id),k=get('kpi',f,id);
+ const eqs=get('equipos',f,id)||[],malos=eqs.filter(e=>e[5]).sort((a,b)=>CL[a[5]]-CL[b[5]]||a[1]-b[1]);
+ const ac=malos.filter(e=>e[5]=='Agudo-crónico').length;
+ $('t-sub').textContent=`${f=='Todas'?'Todas las flotas':f} · ${eqs.length} equipos · semana ${s.n}, ${fecha(s.ini)} a ${fecha(s.fin)} ${s.fin.slice(-4)}`;
+ $('t-datos').textContent='datos hasta el '+fecha(ult.fin)+' '+ult.fin.slice(-4);
+ if(!k){$('t-cards').innerHTML='<p>Sin datos para esta selección.</p>';return}
+ $('t-cards').innerHTML=card('Disponibilidad física',pc(k[0]),'meta ≥ '+pc(D.meta),k[0]>=D.meta)
+  +card('MTBF',num(k[2])+' h','meta ≥ '+num(D.meta_mtbf)+' h',k[2]==null?null:k[2]>=D.meta_mtbf)
+  +card('MTTR',num(k[3])+' h','meta ≤ '+num(D.meta_mttr)+' h',k[3]==null?null:k[3]<=D.meta_mttr)
+  +card('Malos actores',`${malos.length} de ${eqs.length}`,`${ac} agudo-crónicos · ${k[4]} fallas`,null,true);
+ gerencia(f,s);superint(f,id,eqs,malos,ac);supervisores(f,id);
+}
+dibujar();
+})();
+</script>
