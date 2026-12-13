@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- proyecto integrador ---
+data/cache/
+site/
+.env
+privado/
+*.zip
+CLAUDE.md
